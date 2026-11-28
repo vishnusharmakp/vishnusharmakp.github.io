@@ -1,7 +1,56 @@
 {
-  "updated": "2026-11-27T21:29:54+00:00",
+  "updated": "2026-11-28T20:24:02+00:00",
   "source": "Google News RSS",
   "items": [
+    {
+      "title": "Tampa Woman Sentenced for Wire Fraud",
+      "source": "West Orlando News",
+      "date": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TcHBZMUpPbmVvaXVjWVF1NElvQmZsbGF5Ry1EaV85OUNTd1ctckVHbXRKY3lIWDVQcndLakc2QlF1cnRjTWg5RlRyVFpLWEtNQjBJWDY4T2EwOWFqQjN3eEw3dldOMTh5RG5udFA3OXdjSHc?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "Your AI Fraud Filter Might Be Flagging the Wrong Messages",
+      "source": "HackerNoon",
+      "date": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTM2d1FfMnpHM0tKSEk4ZWhaWWE2VFFhVzBwOGhsRGZyYzZ2SDUwckpDeVRJazNzc3cyak5QWFdCcElKZlFRR0lQaHlhMmlsN3NaYU4td1hucElJNzNoeHdWR0NUMXh4Y1dibkV4XzdhOTVobWhXTi1QanEzWHppY2RNaFFpd00?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "A data breach may leave identity theft risks long after the notice",
+      "source": "Mezha.net",
+      "date": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iZnV1RncxOUoxVElrZjNOa1pNZVJXR1hiZGNRaVA4eFIzRmpyR0w0a202TXRqRUg4QWhxQ0RsU1JDZzlPYzZPV2xReGdJWkw4eGFGT09BWG1UR2tUX3BBZUlaay1nTm1ESHM1MnZnczBZUTk4YXZ6dmREY2g?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Businesses Are More Vulnerable to Payment Fraud Than They Think",
+      "source": "Cater+Event",
+      "date": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNE5HRnhqTEppVWFPU3gwU2VqTWVtZ3llanNTYll5X3NLclNyQTRLWXlHMGpkUjZTTGJjQXB2d09xZE05a3gwVTdCQm1Mel9oNEZSUFpES3lKWklGb1YxOHJ6MnNVeWtscXVtb1A4VGhmaDhfb2ZDYlRSS1BWOHlVMXdBYVFjaElIeDcxd3RDTVNkZTJ2Tlh6TnVUR2tWdEFMdzhfNnMxUmNsb095UW0xMUpMV3RZOXhaT3diWmVFNGZ5Rm1CMUM2OU1Wc2dZcnZzN0E?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Steelers unite against identity theft",
+      "source": "The Morning After | Mark Whicker",
+      "date": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FckxlTjBoNnBGSlVMNXpwWEFBTWczeG9RY0h1Mm5XZzRzUGYzQVVlWk1lSUVOSi1Ub2NVLWpsUWY4U3cxVzloQjhvTGdxU09ka1k3UDMyNDlPN3BmWGR3R0xlcTY1VElSRUxsekMxNjh1Tk1feGJmZVdVSEk?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Ahmedabad Railway Employee Loses ₹1.29 Lakh In Credit Card Fraud Over Fake ‘Security Charge’",
+      "source": "Gujarat Samachar",
+      "date": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWEZlRGw3bVJueTVPZ1F6NVdiMTctUnpqVVFRMWRGVGhWWkdFU2plNk82ejZVY0d0SV8xcEhaNFpyT185YXE0MmxPV1lTeE8zNUszd2FQR0gwTVo2VkllLTZwa0ZNcVZHU21tQ2R4Z1ZfbmctUkN5Y0hJOWZuT3ByelBfYktmUDFCU044WmxtWV9GWkFCYzJteUFocVczSnBqLXBBYnRZcjRmYm1BWWJ5ZVBVbDVsMXA3R2M0MjVDSDNvTFdLMDlYbTJtNVl4c0pvYU1vaUtLNFFZY0UzdDM0Y2d6ZHdXRFV0bUE?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Credit Card Fraud and Suspicious Withdrawals Hit Three Kolkata Residents",
+      "source": "The420",
+      "date": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KWG9mVDMzQ2hVZDRBSzB5MXlUMEpYb3pjMHVrdEozNGJXdUJBNmFqeXlkWXV6VDhPNVA5cl9kYTR2bVFRQmJNSnh6Wm0yN21QZU5IT1dDdldVRm9UZGJBeWpFUVJhQQ?oc=5",
+      "topic": "Payment fraud"
+    },
     {
       "title": "Shopify Adds Payment Proof to AI Chargeback Responses",
       "source": "Wisevoter",
@@ -10,11 +59,11 @@
       "topic": "Chargebacks"
     },
     {
-      "title": "Worthington teen charged with card fraud, thefts totaling over $2,000",
-      "source": "The Globe | Worthington, Minnesota",
+      "title": "Cybercriminals use AI website builder to host phishing pages on Hugging Face",
+      "source": "SC Media",
       "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ2tjVldKenU3SHdkWlZ3NkdWSEl2bmtBd2lkZFo0ejVMUzFFaWVfQ2RYSzRkWERJTUl1UFJOeVJ6YzBycHhGZGdmY2U2Qnc4MGVvR2FzYk5LdGhKNnNfTW9GS3hyemdlYlVnNHphbVBIWmhibkE1QzkzU2xFbXQtUFBYVEs1TVZTVDNJaXU2aWZ1X1Q1WnBZa2VvM29BWm1YempR?oc=5",
-      "topic": "Payment fraud"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZXRaNFBjMXYwb2owMmxKQlh3MUNaemp0bEd3ZkNuWEt3dmRvYmdVT1JwenJGX3RlSnF0Qk1qMWlSd0ZCSmllYWlMeHB6eVVERmtweTBtN3lZckIzQWpram1pQThsWkFnU2FBYV9YSTlSOE05WlhaTnlSaV9XTFhLWlNnNVU2UDRNX3Q4aVFpSVNnUlMyNVNLRnBzWk4yQllPbmlqNVhVSnoxQQ?oc=5",
+      "topic": "Data & AI"
     },
     {
       "title": "Shopify Gives Merchants Proof to Fight Agentic Order Chargebacks",
@@ -31,59 +80,10 @@
       "topic": "Chargebacks"
     },
     {
-      "title": "Two Augusta-area men face federal charges in mail theft, identity fraud case",
-      "source": "WFXG",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT2l2NDAxV3VpSmJpdE9uQVoza0hzVzBGY1pBbS1MMWh3UVZEUEs2TExBYjMtTDg0V2dTcWpOdHV6MVhWYm01U1VhYy1xSDIycVhOLXAzZkRpZXotMlMzNk56WmRIZlhyRVlVdXhjOTRrRzNQVEhqN1o5QkRRd24zXzFjMkMyN1Jfd09pNUQwZ2wzWjdadDNnQjJMNHhQeHltalhmYjVtdDV6ekFBMjl6RXktZ3FQV0E5WUJXU3hwbWFBQWx0Y3dPU0VPSmx3UGhveXRQak1yZFE4bWxQYk5mNGpOSU0ydw?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Coimbatore man loses Rs 4 lakh to cryptocurrency investment scam",
-      "source": "The Times of India",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHVLT2RSLVhrLUVvTFd6WVB2dWp1dUtuVE9xMHVIcGloVnJzb29Vby1ydXJPVVpESnd4M0ozMkYtdGhkZDBZTFJ3aUZ5bUt2Z05fVm1BWVhhODZKbzQxUGF6Y2tpNGV0Wk5aQk9TX3BER28wWnV4aDNqZFZocTdVaF94eVlfWE14a1hSNTJyTloxR1pleVBTU1BhMUo1V09CT25RRXQwaE1PSmxFdzRVSVU5d3E5N2ctOG0xUFhGVU4wTjM3YWJuM2Vnd29LODUyeEtyU19Vdm91d9IB3wFBVV95cUxOU2VDTERkWnRaSXJzRHNtdXdSNnhWSUtpZ3NLeC11M2VlU3pxcjc4RHIwVXB2dFB5THJxSDZPaHhnbDl2TVZyNDRSYUFWNldpYllZYjNadEw5T0pNWnhMOC1JeGZrTk9wY0tQS1ItQmtPcXQxcDNoeHk1V0w4akVQeWpCZ1lFX2drSndBT0E4eExJZ3o1X0hpMkxFelFMNGg4V0dMaFNlSjhNczJITUdGRHF5T1ZGOTRCVmVsYXdsOV94N0Q0NGF0MTNZZXd5a09TOGZpTEpFU3g4NG1hU19R?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
-      "title": "AI-Powered Synthetic Identity Fraud Targets Canadian Banks",
-      "source": "varindia",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTm1vaHV6enJUcFhKYklMTThHMHk4VkluUGU2OUZJTk84YzZmN2tzd1VGVUt6aEdGZnJlZ0hacVNLWHF5aG54UGozSlE2N21jekZlWnAxUHlaLVNkNWRVRF91clZLQ0h6c0MtdFVZbDVJLUtpWERkckY1UFR3RW95dWRkZUZPOFRmVlJveUxZWlp5UQ?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Motus International Launches AI Platform for Financial Compliance and Fraud Prevention",
-      "source": "WJournalpr",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaTdCS1BDZ0xlMkU3MFBNTWdJejR2TFN2T1F6aUh5M0dpeU9ROEtnQXNVOU41UjNPeGhvaVBTNndSWjQ5WnhQVGpXMmw2WFctRVh1UHRZb0I0TGoya29BQndmdzFaSGxZMjJpTEZQVUFZZ2lSOHRDUnUyM0VucE4zQVZud0xFc2lJMWVjRWNwN2VveG1keTNoRnhpWTdlZnRnSFBUVnluMlZIU1VpZ2lUT0UybXd3TjZ0bDc2Z3RXWTFib0swQ29MQW9yZk9HaWdmamdMcWtES2ludE5Sa1NUZlhhWjh0dWpTMmZXTWdkRnBTb1pINEVCMXFTelhtdEVuRUlJdWNpTnNPck01?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "Retired CAG Officer Loses Lakhs in Fake Canara Bank Pension Card Fraud",
-      "source": "The420",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDWWJ0aDlQNHNXN0tEeXF6aGxCc3lIZm5BY2lqUXVCbUdWc3NESUlkRkhnV25jUU1nbGpIeXR2a0JQa3BjTy11Qm9CRXhsTkFoRFE2aXdXRlFXWG4tWUR5YTV1el9QTGM?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Black Friday or Black Fraud Day? 7 Cyber Traps to Watch Out for Before You Click ‘Buy’",
-      "source": "CyberSecurityNews",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51SGtJTG84TllDSUVaR2loN2xaYXdmME1ZRUsxN0kxMWRIQ0FIT0dkQVptaWNQYU5pLVdEdWR1OEZzUVdLMjNSRUhkaElZOWFTcVdlTWRLT04yS3hmOTJOVnNfWk1VRXJiRDd1VHM3UdIBdEFVX3lxTE5aYzhRVXhEd3lST2JKRnlFeExtaENnQXdIN1g4alZNeDU4NXd1aVlHd0swLTA4anUtV09WeDhvdGpZVFRIU3MwT1dMcGxDQlF4Z2hNN0c1VlpzV2RNQ3J5NV9LSkt4SUFKbTRsTFJFdWk4dVlS?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "Bank Card Fraud: How to Protect Your PIN and Avoid Full Liability for Losses",
-      "source": "upday News",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzhuN1g5a2dmLVRZaC00WmNiUVlrZERCYzR5elloc01JUURham1LSWZmcjBjUVNFajBIWGlyaVhSTS12LTN1N0xjZmJ3VlFWaTA1dUlKREVvTWtSOXZvbDRGMWU2MGFHbTd0dGRjR2dGU1dtZFNDRk1VUE5NemNNdGhoLXBJRTBrQ2h1TXJkbWlUOTFGMGJBYjNsdEpmSlNmX1dnd01jMy1nel82?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Long Island Man Accused of $36.7 Million PPE Investment Scam",
-      "source": "NewsBreak: Local News & Alerts",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ01IU0J6aTladFBuQUhINFNmS1BDcjNIaFhhdEVQZks1aElHa0NyTGlGLXBHMUpHVTl6SGtXeHZYTnlJNFV5U2hVUjJtRlNfaUU3RnpSTDM3UWl6QTM1eVFJck9aUGlLU3E2WTl5NzF4NVNKREUwbEwtZW1lT3dOaEpZUEFFSHdYejB1V0VCNVQ1X0M5bENyUnlFUUpaa21tX2FiRjhRVkxHTjFPNzFhSXhOSW02T1YwQ0NKYi1HMW8?oc=5",
+      "title": "SDNY Crypto-Fraud Acquittal Highlights Limits Of Wire Fraud Statute",
+      "source": "Legal 500",
+      "date": "2026-11-26",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMHZSbHpZcnZwcHlqc1dQWl9PU2tOT2prLWx1S1JyV1FuLUlqaGMySmphNG93NFdjbmQyOWZjcl9lZ3hVaC1abkstSWc3NG5fSVhIT1N6QUVTMl8wOXl5WHNLZXRlS0h3bVpteC05OFdxSXBwS2ZNNFc2OVctcmhsZ1lZX1hKZFo4R1UzMnhGMnNCU1doWjhRTTViMXhVSHp5cmhIOTJPSC1BUmF4QXd6NzRDdDJhVHUxT0c0WDZaNTJyOHBqRUQybGszZzQ?oc=5",
       "topic": "Scams & financial crime"
     }
   ]
