@@ -1,7 +1,28 @@
 {
-  "updated": "2026-11-28T20:24:02+00:00",
+  "updated": "2026-11-29T20:45:44+00:00",
   "source": "Google News RSS",
   "items": [
+    {
+      "title": "Norse Atlantic Airways flight cancellation: refunds, chargebacks and bankruptcy claims for U.S. travelers",
+      "source": "Hassan KOHEN",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNmZWaHFKSWlQemFGT3pQM3JBZnBuakppSVpQMHFPdS1tSnR0MTJzbWJfN3BWSERVenVWLXFoajdZNGtVdFliOFcyNGVLMGpsRzdzMzRuR1MtU2hhMjFEMXRJbllsaTBna1JvS2h1bTZfN2hobUlVNXFfeDhUc2Y4X2dGazNPU2FlOGhiTmFPQjRWVHo1YV9jazlNb0poOUhSSWF6OEpRMVFsblFkUWc?oc=5",
+      "topic": "Chargebacks"
+    },
+    {
+      "title": "Colorado Residents Face Identity Theft Concerns Following Government App Data Breach",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV0hUNFlaWVpOLUtnSEVRdnFvaWxXYmlTQWZVaTIyWkp3b0xlOVhnMjNhVkczMGNzZlBqUVpZM0IxY0JmNEFwQkhQNVJvek9tZ2h6czZoVGNkY3pQZlphcnA4NEZhdDh2MzB5bmMxTHdOdDZ1cEh5N28zT0ViYmhlWFpuOEVwaDRGcWZlTk1sanlsdTFvZExsZjNlUnFxZTY2WjRqSFpfV3E0NHRZa0YxRFZMdGtUVXdYY1luMjVWTzI5WFBJaW1NbENIOEpFbmJsaXoxUVk2UWZOdml0ZnduZnl6Z2N6cXZt?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Pickering Woman Charged After Alleged Identity Fraud at Ajax Bank",
+      "source": "SSBCrack",
+      "date": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkdVYWE0NmRRTkc3U3UxbDZGZFdQY3YxaUxnOGRDRXVTMVBMbmtfVHZ6YzVLTDJNbmpERzRnVkR3MWZyQmNlR2pKVTBOSDU5UkNkZVNDSWd6N05TMUEyRWlLbXlSbTgtUUtFaTU2QkE4cFBXenlEU2ZBOHFDMTR2NnJGdVNtOFJ2d3dYVXhvMERLRnItYmNv?oc=5",
+      "topic": "Identity & ATO"
+    },
     {
       "title": "Tampa Woman Sentenced for Wire Fraud",
       "source": "West Orlando News",
@@ -10,45 +31,17 @@
       "topic": "Scams & financial crime"
     },
     {
-      "title": "Your AI Fraud Filter Might Be Flagging the Wrong Messages",
-      "source": "HackerNoon",
+      "title": "Florida man jailed 47 months for $260K crypto scam using AI-cloned streamer voice",
+      "source": "FlipItMoney",
       "date": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTM2d1FfMnpHM0tKSEk4ZWhaWWE2VFFhVzBwOGhsRGZyYzZ2SDUwckpDeVRJazNzc3cyak5QWFdCcElKZlFRR0lQaHlhMmlsN3NaYU4td1hucElJNzNoeHdWR0NUMXh4Y1dibkV4XzdhOTVobWhXTi1QanEzWHppY2RNaFFpd00?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZnBuRjd4NlRpM2h3Tm5sUkwyMEZWTlQ4NkV2TVFEYnpEU3I5eXhtSm1qWG9kQ2lVdGxLaWwwX2cyUUU5SF8zRWcxTHhxbFVpY3dLQlVJWVZmYlJob3R4SXp4eU5RWTk2aFZhVEY0aDh4SUdQbDF5UEhHekNYMS1lclpUQzFoWDlfUXgyNWN1NG9PelhCR0JOU2VoTnZJaEVLTFlIQ0RXaWRlUzg?oc=5",
       "topic": "Data & AI"
     },
     {
-      "title": "A data breach may leave identity theft risks long after the notice",
-      "source": "Mezha.net",
-      "date": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iZnV1RncxOUoxVElrZjNOa1pNZVJXR1hiZGNRaVA4eFIzRmpyR0w0a202TXRqRUg4QWhxQ0RsU1JDZzlPYzZPV2xReGdJWkw4eGFGT09BWG1UR2tUX3BBZUlaay1nTm1ESHM1MnZnczBZUTk4YXZ6dmREY2g?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Businesses Are More Vulnerable to Payment Fraud Than They Think",
-      "source": "Cater+Event",
-      "date": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNE5HRnhqTEppVWFPU3gwU2VqTWVtZ3llanNTYll5X3NLclNyQTRLWXlHMGpkUjZTTGJjQXB2d09xZE05a3gwVTdCQm1Mel9oNEZSUFpES3lKWklGb1YxOHJ6MnNVeWtscXVtb1A4VGhmaDhfb2ZDYlRSS1BWOHlVMXdBYVFjaElIeDcxd3RDTVNkZTJ2Tlh6TnVUR2tWdEFMdzhfNnMxUmNsb095UW0xMUpMV3RZOXhaT3diWmVFNGZ5Rm1CMUM2OU1Wc2dZcnZzN0E?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Steelers unite against identity theft",
-      "source": "The Morning After | Mark Whicker",
-      "date": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FckxlTjBoNnBGSlVMNXpwWEFBTWczeG9RY0h1Mm5XZzRzUGYzQVVlWk1lSUVOSi1Ub2NVLWpsUWY4U3cxVzloQjhvTGdxU09ka1k3UDMyNDlPN3BmWGR3R0xlcTY1VElSRUxsekMxNjh1Tk1feGJmZVdVSEk?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Ahmedabad Railway Employee Loses ₹1.29 Lakh In Credit Card Fraud Over Fake ‘Security Charge’",
-      "source": "Gujarat Samachar",
-      "date": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWEZlRGw3bVJueTVPZ1F6NVdiMTctUnpqVVFRMWRGVGhWWkdFU2plNk82ejZVY0d0SV8xcEhaNFpyT185YXE0MmxPV1lTeE8zNUszd2FQR0gwTVo2VkllLTZwa0ZNcVZHU21tQ2R4Z1ZfbmctUkN5Y0hJOWZuT3ByelBfYktmUDFCU044WmxtWV9GWkFCYzJteUFocVczSnBqLXBBYnRZcjRmYm1BWWJ5ZVBVbDVsMXA3R2M0MjVDSDNvTFdLMDlYbTJtNVl4c0pvYU1vaUtLNFFZY0UzdDM0Y2d6ZHdXRFV0bUE?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Credit Card Fraud and Suspicious Withdrawals Hit Three Kolkata Residents",
-      "source": "The420",
-      "date": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KWG9mVDMzQ2hVZDRBSzB5MXlUMEpYb3pjMHVrdEozNGJXdUJBNmFqeXlkWXV6VDhPNVA5cl9kYTR2bVFRQmJNSnh6Wm0yN21QZU5IT1dDdldVRm9UZGJBeWpFUVJhQQ?oc=5",
+      "title": "Inside Visa's innovation center, where AI battles bots to combat payment fraud",
+      "source": "CBS News",
+      "date": "2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT20zdEZ6eEU5ZnBfTWgyWE9tS2xSX3dHc0RMSUNwVjktUjhQVTFUZWRKWGJMdmVpaXZ5WC16WUpIRk1SbmRjZVVhbVZ2Q254WE9QbUpyRUVNdVN0YnA5T3F2dzNPM0xWdnJFd19adjlrZUFEZ2RkS1p6SGFEQ3dzMVNMdTVMNWtVNFR5b3ZEVmNkWTZIMWY0LUNVZ3VGamZuMkRkV0pXeHpOdEJlZlNmNTVDOA?oc=5",
       "topic": "Payment fraud"
     },
     {
@@ -66,6 +59,13 @@
       "topic": "Data & AI"
     },
     {
+      "title": "Worthington teen charged with card fraud, thefts totaling over $2,000",
+      "source": "The Globe | Worthington, Minnesota",
+      "date": "2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ2tjVldKenU3SHdkWlZ3NkdWSEl2bmtBd2lkZFo0ejVMUzFFaWVfQ2RYSzRkWERJTUl1UFJOeVJ6YzBycHhGZGdmY2U2Qnc4MGVvR2FzYk5LdGhKNnNfTW9GS3hyemdlYlVnNHphbVBIWmhibkE1QzkzU2xFbXQtUFBYVEs1TVZTVDNJaXU2aWZ1X1Q1WnBZa2VvM29BWm1YempR?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
       "title": "Shopify Gives Merchants Proof to Fight Agentic Order Chargebacks",
       "source": "PYMNTS.com",
       "date": "2026-11-27",
@@ -73,17 +73,17 @@
       "topic": "Chargebacks"
     },
     {
-      "title": "When Weather Wins: Chargebacks911 Warns Merchants on Post-Thanksgiving Refund Disputes",
-      "source": "FF News",
+      "title": "Retired CAG Officer Loses Lakhs in Fake Canara Bank Pension Card Fraud",
+      "source": "The420",
       "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSzFYMmVtclBIM3dLeEFSY0tNdzhFX2Q2alBjYXdmTDVYQUZaX2FQckZhRnFKOGNsNVFFcVdST3JkRVRuUkdwaWFJaklGdWJITzhuZUFuak80WUdYTjBDN0lKWXdXU0hHbEg2TkJVTkhwcFdScnMwYmNNVmpaMXRxcmZoNmJtVFF5ZXdJeEY2Q0tNTW4wYjdkdWZIaDI?oc=5",
-      "topic": "Chargebacks"
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDWWJ0aDlQNHNXN0tEeXF6aGxCc3lIZm5BY2lqUXVCbUdWc3NESUlkRkhnV25jUU1nbGpIeXR2a0JQa3BjTy11Qm9CRXhsTkFoRFE2aXdXRlFXWG4tWUR5YTV1el9QTGM?oc=5",
+      "topic": "Payment fraud"
     },
     {
-      "title": "SDNY Crypto-Fraud Acquittal Highlights Limits Of Wire Fraud Statute",
-      "source": "Legal 500",
+      "title": "Oregon romance fraud suspect indicted for wire fraud",
+      "source": "KGW",
       "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMHZSbHpZcnZwcHlqc1dQWl9PU2tOT2prLWx1S1JyV1FuLUlqaGMySmphNG93NFdjbmQyOWZjcl9lZ3hVaC1abkstSWc3NG5fSVhIT1N6QUVTMl8wOXl5WHNLZXRlS0h3bVpteC05OFdxSXBwS2ZNNFc2OVctcmhsZ1lZX1hKZFo4R1UzMnhGMnNCU1doWjhRTTViMXhVSHp5cmhIOTJPSC1BUmF4QXd6NzRDdDJhVHUxT0c0WDZaNTJyOHBqRUQybGszZzQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjMwY0FYWEpxZ2VHaGtRcGJVWURUdGRFN1pGdm5tS3ljQWVZYnMycFVfU1RaMGVFeVlYWlZZZDN2dEJ4YWlnSDJEZVFCdkhvYzZ4RzFTaDJKTlFPTHpCUHkzcXFWZkRoQ2I4aGxuZjBlVFBFRFZiV1dIYlVpbmxDNmVjQ1VrdHN6UXc0MzlldUZlTThvaWYzY3hkYUczOEJSQWNJWk85S19rbldJZnBQV2dZc0ZpZy1tcS00WV9PUGJzT0V4?oc=5",
       "topic": "Scams & financial crime"
     }
   ]
