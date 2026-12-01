@@ -1,29 +1,33 @@
 {
   "current": {
-    "id": "ato-2026-11-23",
-    "title": "Account takeover",
-    "date": "2026-11-23",
-    "what": "Account takeover is when someone other than the customer gets into an existing account and uses it. Public descriptions of the pattern usually point to stolen passwords, phishing, credential stuffing, SIM swap, or malware, followed by a change to the phone, email, address, or payout destination.",
+    "id": "delivery-text-scams-2026-12-01",
+    "title": "Delivery text scams",
+    "what": "Delivery text scams are messages that pretend to come from a shipping carrier or the postal service and claim a package is delayed, held, or needs a small fee. The link leads to a fake site that collects card details, login credentials, or personal information, and spikes are common around the holidays when people expect deliveries.",
     "redFlags": [
-      "A login from a new device or an unusual network, then a contact or payout change in the same session",
-      "A password or multi-factor reset immediately before a new payee, shipping address, or phone number",
-      "Many failed sign-ins, then one success, on accounts that share a device or IP address",
-      "Profile changes clustered with a payment, transfer, or high-risk order"
+      "A text about a package you don't remember ordering, often from an unknown or international number",
+      "Urgent language such as a final notice, an address problem, or a package being returned today",
+      "A request for a small redelivery or customs fee paid by card",
+      "A link with a misspelled or unusual domain instead of the carrier's official site"
     ],
     "protect": [
-      "Use a different password for every account. A password manager makes this practical.",
-      "Turn on multi-factor authentication, ideally an authenticator app or passkey instead of text messages.",
-      "Never share a one-time code. Your bank or a real company will not call or text asking for one.",
-      "Ask your mobile carrier for a port-out PIN or SIM lock to make SIM swaps harder.",
-      "Turn on login and account-change alerts, and act quickly on any you don't recognize."
+      "Don't tap links in unexpected delivery texts. Open the carrier's app or type its website yourself and enter the tracking number.",
+      "Real carriers rarely ask for payment by text to release a normal package.",
+      "If you entered card details on a suspicious site, call your card issuer and ask for a new card.",
+      "Report the text to your carrier by forwarding it to 7726 (SPAM), then delete it."
     ],
     "detect": [
-      "Join login events (time, IP, device) to account-change and payment events on the same customer",
-      "Look for short sequences: failed logins, a success, a contact change, then a payment",
-      "Compare the session with that customer's usual device, network, and time of day",
-      "Group attempts that share a device or IP across many accounts, which is the shape of credential stuffing",
-      "Review velocity of password resets and authenticator changes before money movement"
-    ]
+      "Watch for bursts of small card-not-present charges to unfamiliar merchants shortly after holiday shipping peaks",
+      "Flag cards whose first use after a period of inactivity is a small fee followed by larger purchases",
+      "Group new fraud claims by shared merchant descriptors or landing-page domains to find a common phishing source",
+      "Track spikes in login attempts from new devices right after a known phishing campaign is reported"
+    ],
+    "date": "2026-12-01"
   },
-  "past": []
+  "past": [
+    {
+      "id": "ato-2026-11-23",
+      "title": "Account takeover",
+      "date": "2026-11-23"
+    }
+  ]
 }
