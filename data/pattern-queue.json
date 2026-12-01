@@ -1,29 +1,6 @@
 {
   "queue": [
     {
-      "id": "delivery-text-scams",
-      "title": "Delivery text scams",
-      "what": "Delivery text scams are messages that pretend to come from a shipping carrier or the postal service and claim a package is delayed, held, or needs a small fee. The link leads to a fake site that collects card details, login credentials, or personal information, and spikes are common around the holidays when people expect deliveries.",
-      "redFlags": [
-        "A text about a package you don't remember ordering, often from an unknown or international number",
-        "Urgent language such as a final notice, an address problem, or a package being returned today",
-        "A request for a small redelivery or customs fee paid by card",
-        "A link with a misspelled or unusual domain instead of the carrier's official site"
-      ],
-      "protect": [
-        "Don't tap links in unexpected delivery texts. Open the carrier's app or type its website yourself and enter the tracking number.",
-        "Real carriers rarely ask for payment by text to release a normal package.",
-        "If you entered card details on a suspicious site, call your card issuer and ask for a new card.",
-        "Report the text to your carrier by forwarding it to 7726 (SPAM), then delete it."
-      ],
-      "detect": [
-        "Watch for bursts of small card-not-present charges to unfamiliar merchants shortly after holiday shipping peaks",
-        "Flag cards whose first use after a period of inactivity is a small fee followed by larger purchases",
-        "Group new fraud claims by shared merchant descriptors or landing-page domains to find a common phishing source",
-        "Track spikes in login attempts from new devices right after a known phishing campaign is reported"
-      ]
-    },
-    {
       "id": "gift-card-scams",
       "title": "Gift card scams",
       "what": "Gift card scams pressure people into buying gift cards and sharing the card numbers and PINs with someone pretending to be a government agency, utility, boss, tech support, or family member. Once the scammer has the numbers, the balance can be drained in minutes and is very hard to recover.",
