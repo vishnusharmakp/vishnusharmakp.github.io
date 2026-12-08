@@ -1,29 +1,6 @@
 {
   "queue": [
     {
-      "id": "gift-card-scams",
-      "title": "Gift card scams",
-      "what": "Gift card scams pressure people into buying gift cards and sharing the card numbers and PINs with someone pretending to be a government agency, utility, boss, tech support, or family member. Once the scammer has the numbers, the balance can be drained in minutes and is very hard to recover.",
-      "redFlags": [
-        "Anyone asking to be paid with gift cards for a bill, fine, tax, or emergency",
-        "Instructions to read the card numbers over the phone or send a photo of the back of the card",
-        "A message that seems to come from a manager or relative asking you to buy cards quickly and keep it quiet",
-        "Pressure to stay on the phone while you buy the cards"
-      ],
-      "protect": [
-        "Gift cards are for gifts. No real agency, utility, or company will demand payment with them.",
-        "Never share the numbers or PIN on the back of a gift card with someone you don't know.",
-        "If a boss or family member asks for gift cards by text or email, call them on a number you already know.",
-        "If you already paid, contact the gift card company right away and keep the receipt and the card."
-      ],
-      "detect": [
-        "Flag unusually large or repeated gift card purchases on accounts that rarely buy them",
-        "Look for several high-value cards bought in one visit or across nearby stores in a short time",
-        "Monitor gift card redemptions from IPs or devices that redeem many unrelated cards",
-        "Compare purchase and redemption timing, since drained balances often move within minutes of activation"
-      ]
-    },
-    {
       "id": "card-testing",
       "title": "Card testing",
       "what": "Card testing is when fraudsters run stolen card numbers through small online purchases or authorizations to find out which ones still work. The valid cards are then used for larger purchases or sold, and the testing itself can create chargebacks, processing fees, and declined-transaction noise for merchants.",

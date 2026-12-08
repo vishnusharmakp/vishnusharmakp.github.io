@@ -1,29 +1,34 @@
 {
   "current": {
-    "id": "delivery-text-scams-2026-12-01",
-    "title": "Delivery text scams",
-    "what": "Delivery text scams are messages that pretend to come from a shipping carrier or the postal service and claim a package is delayed, held, or needs a small fee. The link leads to a fake site that collects card details, login credentials, or personal information, and spikes are common around the holidays when people expect deliveries.",
+    "id": "gift-card-scams-2026-12-08",
+    "title": "Gift card scams",
+    "what": "Gift card scams pressure people into buying gift cards and sharing the card numbers and PINs with someone pretending to be a government agency, utility, boss, tech support, or family member. Once the scammer has the numbers, the balance can be drained in minutes and is very hard to recover.",
     "redFlags": [
-      "A text about a package you don't remember ordering, often from an unknown or international number",
-      "Urgent language such as a final notice, an address problem, or a package being returned today",
-      "A request for a small redelivery or customs fee paid by card",
-      "A link with a misspelled or unusual domain instead of the carrier's official site"
+      "Anyone asking to be paid with gift cards for a bill, fine, tax, or emergency",
+      "Instructions to read the card numbers over the phone or send a photo of the back of the card",
+      "A message that seems to come from a manager or relative asking you to buy cards quickly and keep it quiet",
+      "Pressure to stay on the phone while you buy the cards"
     ],
     "protect": [
-      "Don't tap links in unexpected delivery texts. Open the carrier's app or type its website yourself and enter the tracking number.",
-      "Real carriers rarely ask for payment by text to release a normal package.",
-      "If you entered card details on a suspicious site, call your card issuer and ask for a new card.",
-      "Report the text to your carrier by forwarding it to 7726 (SPAM), then delete it."
+      "Gift cards are for gifts. No real agency, utility, or company will demand payment with them.",
+      "Never share the numbers or PIN on the back of a gift card with someone you don't know.",
+      "If a boss or family member asks for gift cards by text or email, call them on a number you already know.",
+      "If you already paid, contact the gift card company right away and keep the receipt and the card."
     ],
     "detect": [
-      "Watch for bursts of small card-not-present charges to unfamiliar merchants shortly after holiday shipping peaks",
-      "Flag cards whose first use after a period of inactivity is a small fee followed by larger purchases",
-      "Group new fraud claims by shared merchant descriptors or landing-page domains to find a common phishing source",
-      "Track spikes in login attempts from new devices right after a known phishing campaign is reported"
+      "Flag unusually large or repeated gift card purchases on accounts that rarely buy them",
+      "Look for several high-value cards bought in one visit or across nearby stores in a short time",
+      "Monitor gift card redemptions from IPs or devices that redeem many unrelated cards",
+      "Compare purchase and redemption timing, since drained balances often move within minutes of activation"
     ],
-    "date": "2026-12-01"
+    "date": "2026-12-08"
   },
   "past": [
+    {
+      "id": "delivery-text-scams-2026-12-01",
+      "title": "Delivery text scams",
+      "date": "2026-12-01"
+    },
     {
       "id": "ato-2026-11-23",
       "title": "Account takeover",
