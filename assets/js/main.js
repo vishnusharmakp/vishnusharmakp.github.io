@@ -780,3 +780,22 @@ if (!reducedMotion && "IntersectionObserver" in window) {
 
 loadNews();
 loadPattern();
+
+/* Fade the network background once the hero scrolls away, so lines don't sit behind body text. */
+(function () {
+  var net = document.querySelector(".decor-net");
+  if (!net) return;
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var hero = document.querySelector(".hero");
+    var fadeEnd = hero && hero.offsetHeight ? hero.offsetHeight : window.innerHeight;
+    var progress = Math.min(Math.max(window.scrollY / fadeEnd, 0), 1);
+    net.style.setProperty("--net-opacity", (0.5 - progress * 0.4).toFixed(3));
+  }
+  window.addEventListener("scroll", function () {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+  }, { passive: true });
+  window.addEventListener("hashchange", update);
+  update();
+})();

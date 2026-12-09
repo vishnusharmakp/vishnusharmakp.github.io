@@ -37,6 +37,36 @@ REQUIRED_TITLE_TERMS: tuple[str, ...] = (
     "account takeover",
 )
 
+# Local crime-blotter, events, and listicle headlines read as noise on a
+# professional site, so titles containing any of these are dropped.
+EXCLUDED_TITLE_TERMS: tuple[str, ...] = (
+    "arrest",
+    "charged",
+    "charges",
+    "sheriff",
+    "police",
+    "extradited",
+    "indicted",
+    "sentenced",
+    "pleads",
+    "pleaded",
+    "suspect",
+    "wanted",
+    "jail",
+    "prison",
+    "court",
+    "media release",
+    "press release",
+    "awareness on",
+    "library",
+    "tax bill",
+    "county",
+    "obituary",
+)
+
+# Appended to every news query so Google News leans toward industry coverage.
+QUERY_EXCLUDES = " -arrested -sheriff -police -indicted -sentenced"
+
 # Date windows keep a thin news week from emptying the page. Newest items are kept.
 TOPICS: tuple[tuple[str, str], ...] = (
     (
@@ -111,7 +141,7 @@ STOPWORDS = {
 
 def fetch_xml(query: str) -> bytes:
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"}
+        {"q": query + QUERY_EXCLUDES, "hl": "en-US", "gl": "US", "ceid": "US:en"}
     )
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=25) as response:
@@ -194,6 +224,10 @@ def title_ok(topic: str, title: str) -> bool:
     if lowered.startswith("how to "):
         return False
     if "correction" in lowered or "top picks" in lowered or "our top" in lowered:
+        return False
+    if any(term in lowered for term in EXCLUDED_TITLE_TERMS):
+        return False
+    if re.match(r"^\d+\s+(top|best)\b", lowered):
         return False
     if not looks_english(title) or not has_required_keyword(lowered):
         return False
