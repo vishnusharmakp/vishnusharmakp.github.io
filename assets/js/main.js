@@ -799,3 +799,28 @@ loadPattern();
   window.addEventListener("hashchange", update);
   update();
 })();
+
+/* Experience: show the top bullets of each role, with a button to reveal the rest. */
+(function () {
+  document.querySelectorAll(".roles ul[data-show]").forEach(function (list, index) {
+    var keep = parseInt(list.getAttribute("data-show"), 10) || 3;
+    var items = Array.prototype.slice.call(list.children);
+    var extra = items.slice(keep);
+    if (!extra.length) return;
+    if (!list.id) list.id = "role-list-" + index;
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "role-more";
+    button.setAttribute("aria-controls", list.id);
+    function render(open) {
+      extra.forEach(function (item) { item.hidden = !open; });
+      button.setAttribute("aria-expanded", String(open));
+      button.textContent = open ? "Show less" : "Show " + extra.length + " more";
+    }
+    button.addEventListener("click", function () {
+      render(button.getAttribute("aria-expanded") !== "true");
+    });
+    list.after(button);
+    render(false);
+  });
+})();
