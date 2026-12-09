@@ -8,6 +8,7 @@
   --text: #e8f2fb;
   --muted: #c5d7e8;
   --accent: #9ad8ff;
+  --alert: #ffc46b;
   --ink: #07111c;
   --focus: #ffffff;
   --tab-on: #07111c;
@@ -25,6 +26,7 @@
   --text: #102033;
   --muted: #2f4960;
   --accent: #0a6480;
+  --alert: #9a5700;
   --ink: #f4fbff;
   --focus: #08364c;
   --tab-on: #ffffff;
@@ -85,7 +87,8 @@ body,
 
 .decor-net {
   background: url("../images/network.svg") center top / 100% auto no-repeat;
-  opacity: 0.5;
+  opacity: var(--net-opacity, 0.5);
+  transition: opacity 0.25s linear;
 }
 
 main,
@@ -396,13 +399,14 @@ h1, h2, h3, h4 { line-height: 1.12; letter-spacing: -0.03em; }
 
 h1 {
   margin: 0;
-  font-size: clamp(3.2rem, 7vw, 6.5rem);
+  font-size: clamp(2.6rem, 5vw, 4.6rem);
   font-weight: 700;
 }
 
 .role {
-  margin: 0.8rem 0 0;
-  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  margin: 0.9rem 0 0;
+  font-size: clamp(1.3rem, 2.5vw, 1.95rem);
+  line-height: 1.25;
   font-weight: 600;
 }
 
@@ -1491,3 +1495,17 @@ h1 {
 
 .pub-dates { color: var(--muted); font-size: 0.92rem; }
 .contact-place { margin: 0; font-size: 1.25rem; font-weight: 600; }
+
+/* Phones keep the original, smaller role size so the name stays dominant */
+@media (max-width: 768px) {
+  .role { font-size: 1.15rem; }
+}
+
+/* Amber alert accent: used sparingly for fraud signals and the headline number */
+.hero-pattern .kicker,
+#pulse-title,
+#pattern-card .kicker,
+#pattern-card h4:first-of-type { color: var(--alert); }
+.hero-pattern { border-color: rgba(255, 196, 107, 0.35); }
+[data-theme="light"] .hero-pattern { border-color: rgba(154, 87, 0, 0.3); }
+.impact-list li:first-child .stat { color: var(--alert); }
