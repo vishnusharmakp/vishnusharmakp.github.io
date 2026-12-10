@@ -1,89 +1,89 @@
 {
-  "updated": "2026-12-09T00:44:00+00:00",
+  "updated": "2026-12-10T03:25:37+00:00",
   "source": "Google News RSS",
   "items": [
     {
-      "title": "Texas Workforce Commission Systems Remain Offline Amid Unconfirmed Account Takeover Reports",
+      "title": "Weighing Identity Theft Protection: The Data, the Gaps, and How OmniWatch Approaches the Problem",
+      "source": "San Mateo Daily Journal",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUEpYTTVnNVJOVHJuSEU1bk1nT2RVRzRGaFlCLTN6V3Nudndya2lqcWl0UjJWSkZaaE5JM1NibFlQTWh0aHlDc1FsR2V5aGY5YmVxMUp0Q0Qwd0puVFlZd0xUZXBURktPaXJZR0JfeVllVlByaHNONXJ6TUdubExlRlE5Ry13ZWx0MTNhTlBXVHBnQnU0VDNneE9TZ0JZUkNudTFETmZxMDcwUHhhS19DNDNxSllWSTZkZWpsdmdGTmMtbEFNTjI4emtCQVp5Sy10a2tOLW9KTkVJNFJ1VU5QbnNoXzB2SmxUUlNjWlBGLVl2b2p1RVRPcDBRN3BtV0JEUS0tOFEzUVRsQWxaTjFhVTh3?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Malik Beasley to plead guilty to wire fraud conspiracy, earns $28 per Cameo video",
+      "source": "懂球帝",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53UU5xV25CaXdLem53Z2VQMjdEamp3MHlsUFVUNFN3aWxULW9RVWJUVWlacHl2eFhkb05RTURvbDQ2Nkk0cGlmWFB2QXJ1a0E?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "Caribbean financial crime watchdog to study how fraud schemes operate",
+      "source": "TCI SUN Newspaper",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWxPd3Jub3J1WUdFbUN2NkhmeG9CV3Y1MHhZbWJZc0R4ZHloTFZDbkxaUVRfZXNZWmdfanNQNFc0Q2hmWF9jRjEyS1NJNl9zeEtlNk81bDI5ck9ubkFSd1BUdUVJY19OeXpnSXdQUHNmQldDb2lqMk5yZ2RvSHRRRF9CUWoyYW9Ld09wZjZ2eHJ6OGloUVVzdWs2eWNIdFpnbnB1MDJ3?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "Unexpected identity theft in bagging area. Do you wish to go back to pen and paper?",
+      "source": "شبكة تواصل الإخبارية",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vWWRVNG0yblAweHdyTVd6TndQMUstUnlsVFNlcG1IVzdJYVhUTk5kX2pabXJFOU5JNWhqTWlmMS1FR0lHcDVpeUlJYnBXbnBUSC04?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Gov. Whitmer signs bills into law aiming to crack down on gift card fraud",
+      "source": "WZZM13.com",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVDI4NFV5Uk10dVl5WDVkQmRzaW5EOHVCVG51bDF0Zml1YmFxejhpX3BZVmo1QURURFRsREtDZl9udEpxYXFtRHRyM0gyTHdjX1otR0N5Q2hhUUZQMUdOMTJ3Q216RFVTaE15OUh4eHVrQS0xRUhoQ3JxZWlDckhoTzIxMHRnUEpOWDNrTnJLU01sSGVUUzNNSmlOVHpza1lxd0FJR0RJOTFGVllLeFVzRWpPUF9nZGswdENiN0tDMWx0WDlxMkZXM1VUUml4Qk4zelp5LWRRNEIxWGxFanJ1eFpzRnpRVVdqaG9XQ1VqeXc4cGxGWkMyVg?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Record Cyber Week sales at risk from chargeback losses",
+      "source": "Direct Commerce Association",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51YmdLVU5EekVLVmRZRTZXSEpOSVIyQTZ6YU5vcm5GVWY2dTl4bHdrS05JQ0dPR2tBaV9oVXg0MTBHODJqVjlsOUs3Q0piTE9VYWx6T3lveUlxbzAyTWstbmV3YnEzdWMyNG9GZEF5ejg0QVk4NlNoZGdmN2RjZw?oc=5",
+      "topic": "Chargebacks"
+    },
+    {
+      "title": "RBI Payments Board Reviews Measures To Curb Digital Payment Fraud",
+      "source": "BW Businessworld",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb0huT2Z4WjAxYXVRclhub01jYXJUOUxwNEVXRjM2MlV5NWNSNDRsZHRpYXU1NnlhME5lZU5sTTV1WlVRMHh0eEJhR09YWUZDQXdaWlVlR21LVGk5N3B6NTFiVnplSERaYnFFZzYxckFXSGg1cXhCbktxT2RwQkt6dy0xXzUwSGg0R2RPMWNVXzhSMjFCWTNFRHJmTUx4WS1oanJtdm9YQzJTSmdnS1E?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Airwallex uses Zipline AI & Bigtable for fraud models",
+      "source": "IT Brief New Zealand",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbFVXWGt3Vlpxc1puSEdNTTd6cktHYU5pdkp3eDM1R3IybDhPZnBVYnJsdnpjWHhBUjJKb3laM3JYaGpDSUw1enlTUTNibnFDMkZ6NHk2TDljUTVWUXNEbXh4dzRHcTJ6MEZnQ3JlOGVKa21TS2FVaGRIVTNFU3VyaGlMa1N6UQ?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Mollie builds AI model that detects 27% more payment fraud",
+      "source": "Finextra Research",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDFIMVZkSVlaWTdhS3lSa0psaFBUT2xNa3hwSjVPR0UzMFdEWm1ST01NUWNMeDR6LTNVNnY3XzNLeHR3MDBHRU4xNG5VRFZKYm9ZT2N5MGEzQXVpUWR5bUZ4Sy02cGYzYkpHdTBXcGlSaXZrQTBkZ0p5LTRBcmJ5dlVzN2lXb1lJa3A5UjN2aGZOV1VfVVd0Zm93TXJTaFFtd2c?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Cyber Week Breaks Sales Records, but January’s ‘Holiday Hangover’ of Chargebacks Could Eat Into Those Gains",
       "source": "Howl.Link",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5RVTlROXBraXJBYVcwVTVBakprZE94bFBWOVBNMGgxUjkwbFFHVjM4YTd3a3ZCNlc1b1Nj?oc=5",
-      "topic": "Identity & ATO"
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RREppVXJvTFN4QVJCV2lxNTVyNE5TeXlmd0hBWDJIbWVJR3lWYURUcGU0d2F1eS1xeFVF?oc=5",
+      "topic": "Chargebacks"
     },
     {
-      "title": "Meta Launches On-device WhatsApp Scam Alerts In Beta",
-      "source": "Dataconomy",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1pEd001TkJMZFN3TjBKNzBEd0dtcjNHdF84RWE0bm1KRm9rbGg4dmMyb0NuSFIzWG1rbGhwMGVSWVNIMGExZnpmVXhvR2hEUXBmUkpHWnQ5U1pGSWljTlJKVkVoLUFYZkY0T0tyNEpiVC1QTjVnTjVkYi0waVVsSmdDQ0lRRE1nOVJLMURhamU?oc=5",
+      "title": "SEBI, Meta launch WhatsApp ‘Scam Alert’ feature to warn users about fraudulent investment messages",
+      "source": "Vartha Bharati",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVkFfWEpvYzREWFpoTm03RHJNVGFENUh6bFZKZGxTWEp0NDA1MWRZV05ienpDLUppcWE5bTVjR3I4OW9WeHBiTno2OElpTUV0bEZTSWdTakx2YmhWbHBVM0x2R3B5N0pxZEd0VXV1clNLNWR4QU9zWXZYeDQ5TklzVUUwZWVWSzYxYzRISnJvc2ZGVFJqYzl6MDFkZXRjV2ZGcHVKakc5UFdOU3dWSUtuaWJGQkk5a05RLUNZY0V3NVNseE54RFBnQ21kMDNCNFV6VURpLTNwTnFEQdIB3wFBVV95cUxNZDZOcDZXY0NnVjgzeWhUbUd5cmNKQy1mVTNzMnpldk4ycy1pUWdlaFd4YUMwMTdIQTBjWEN3bkRjLXlHa0hReFZzX01qa1VXN21sVy1NR1dqYlBtcjQxV1lkaWp4Mjd5dTJDSjlzd2FFQWdvS05Ob1JETzZPR0xoSXZQS1ZwVmN6dHlacDNYdW9zZktCWFhkYmxWSklaXy0tV3JSVFNYODJtVkVMa19OelVMMWM4Rk1QTlBFamQ0ZlR4LW03WFJ3NWpZMzRCMkdYb0E2SFVnWFgwUlZNeV9j?oc=5",
       "topic": "Data & AI"
-    },
-    {
-      "title": "Android 18 Beta Released, Featuring NFC Payment Fraud Defenses and Rust-Based PNG Codec",
-      "source": "BigGo Finance",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42VUZXSHFyRmttNWRYNjZSNUxCUU9OZ0NOQ1Z5ZXJKMTdkQmJpbng2RHJud0lEMXNLdk56VXdRTDZKdW05amlDTDNfTDN2a0hDbFcxdDVKS0NvVmlpSGdJaFVYeHlZRXd2SDd4THFXT1RkZldCZmc?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "WhatsApp's Scam Alert can now warn you about fraud from unknown senders",
-      "source": "MakeUseOf",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXeGZWOVk5ZzZPS2hvS3BHUXZfYVh4QUVfOGNhcDNCY1J1bXVQZGdIQWhHeVlkYkN2dC1ZeDREdHFYdURYeFBlZ0VUaGtmQlV6b3kyWjFZSV93d1FPcEtoZEpOR0FYMmtJVXJB?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "Ad of the Day: Visa shows even the Avengers need card fraud protection",
-      "source": "The Drum",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQmdhT1ZzM2NJSTBxMXhvYWNjRVA4OGlvcm8wd0JoUllwb0cxR2Z2M1ZmSnphY1NlYzZqNk1ydHI5dF9USTR4UkJQZ1B5RGRDbXpPZXBoLWFBR1JHNDlKdnJoOUF1UnMycWJSdWl1bC1OczhKSWJvQ0tKT2VFMnJ6cmFYV0htTmhJcTZDb3BVWGZobHU5VE1Rcjk2QVY1UjZ3QWxzRjVsME5MRnlJLVlQQ1dmSDFRQ1B3Rm9kSkd5R1NHMTNsbWM1NWRGWVhmY3J0Vm0yNlhNcw?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Alderman Still Seeking Answers to Questions in TBI Wire Fraud Probe (View Videos Here)",
-      "source": "WJLE Radio",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRWYyZTV4ZEFLa0kwTEdiR3ltdVpzM1paTjZvUFU3Q2owMVBBZWd0Z1didGFBM0ZPNFV6M3hHZUtRR1Y3VVlZU1lyRG1BVXJxc0FGajR1ejhROU5zVVJsYk00ckhCMU9fU0dQdGc0S29GUVRDME5CNHBENjVaTFVnVFJKLW1rVEtJSWRwTEVINjJYMGs?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
-      "title": "Payment Fraud’s $3.5 Billion Price Tag Hides an Even Bigger Cost",
-      "source": "PYMNTS.com",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUTdEYVJlX01NOWZPTm1YNndCZGE0amZ6NkNZbGJNMDN5b29DX1pkeDJKX1ZCTWFpRHFZTDJYNEcyNzFtbXFJaFRlSmdSRGh6SGhBYU1BcGg1LXRmR0o5S2ExY1FObmVqb1N1Mm5UbkRkMlpMaENPNVVZWERWRWc3bWdmSG9wMVNHQnNMSGNVb3NDZnhxNXNDS2ROUUc3RWh3c0hnSmZoWFFjb2N5ZnpkWHhhQ09DUGRxVENwUmMybw?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "India markets regulator partners with WhatsApp on investment scam alerts",
-      "source": "Reuters",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzBXQ1VheEZjT1JWY21pRUV0a3hlR09hMWZTZUpxckVKSkJjYm91WmFQS2haTWJ0RjF3aUw1RjJlcTRWa3lLZjl1d0FLcS1RdjZlajR1d0ZLVVQ3ZHdtelBfbFpFblotRDVyRnl5SFZQelowd3NWUGRxV1ZYOGdKVHNEQUlRN1lWM0RwbHZLbWdNSk1rV1ZrRWpnWHJ0TTFzLXBJR2dwQmw?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
-      "title": "New Jersey Ranks Among The States Most Vulnerable To Identity Theft, Are YOU At Risk?",
-      "source": "NewsBreak: Local News & Alerts",
-      "date": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaW55OF96eXhaY2s4M2wwdGlBSXFCTUJTcDJNZ1RqVVcxUy0ybzg5ZW83N0tHcGkzMjdNZWJqYjFKMldyanNZRTRza1FraFRodW1BeEtkZ0NtYm1hcTNaY0VIMEN5MldSSU1GR082Y3dxeUFlT0t0VjdsdnEyRFJ1b1hXQnMyM3hoc1J3cGs2WUlVUExjdWtqa2hzME1pcTRCcExCelp6cUJQdzNxaXhQaEJxWHFFLVRZQ0V6MWxDSDN1dmlpNUNRWFRpVVNtYmdIeElacDBSNA?oc=5",
-      "topic": "Identity & ATO"
     },
     {
       "title": "Merchants are losing millions to chargeback fraud. Blink by O3 offers a way forward",
       "source": "Techpoint Africa",
       "date": "2026-12-01",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZHp1WTNYUTBIUldyYnJhaXRFQjZVdlNwNjhuLVlZQ3hpdkNBQmszQU85LTc5R3I4eUxNV3BQb0UtaUdCNlRSc0taREhQcXpnY21XQjFEQ2wyaHNtb2thUmJQSTlzQXE4WmlRNVI0YzNIdFJPR2xQaXdMSGVyOV9KbFJGd1dUTHhnLV9xR1J0cHY1QkY4NHZFOXdkYmlJZmEtX2tlY0FrWF9rV0tJamZvRENmZUxPS0RxMmVZ?oc=5",
-      "topic": "Chargebacks"
-    },
-    {
-      "title": "Chargeback Statistics 2026: 261 Million Chargebacks and the Rules That Decide Who Pays for Them",
-      "source": "CoinLaw",
-      "date": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4WURDMmdyd01OTjdhRDA3UmhLNzdQQy1mNmlfWXhCeHZkQmZna1AyTkowZ0ZnaGdndi1DR09qd01RRTFCb3R4TG9fLVROT0dGcXdr?oc=5",
-      "topic": "Chargebacks"
-    },
-    {
-      "title": "Shopify Gives Merchants Proof to Fight Agentic Order Chargebacks",
-      "source": "PYMNTS.com",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDdwQ1NGZjhQZDdJeUlXXzRSdTJJQWI0UklPOHZzR1FiUFVKek5hZnAwUnV4WG4tdC1pODFlTGMxQ1EtNHZ5WHlFMEFqZmlhRzVhM3IzMVpHa05oVGY2c0dlbnptR1NQR1V4Z3RnOHNwU1NvWVJGM3VNaDQ2d09qdmtzTE1HanAyRDR3VkdzYUdEUXFBai1ZZURXVnhRcXE0VHVDRV9nRkpBTHVwTXBEYmhn?oc=5",
       "topic": "Chargebacks"
     }
   ]
