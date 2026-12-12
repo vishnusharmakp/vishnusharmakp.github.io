@@ -1,62 +1,69 @@
 {
-  "updated": "2026-12-11T06:00:32+00:00",
+  "updated": "2026-12-12T05:59:20+00:00",
   "source": "Google News RSS",
   "items": [
     {
-      "title": "Uganda: Govt Adopts Blockchain, Artificial Intelligence (AI) to Combat Land Sale Fraud",
-      "source": "Social News XYZ",
+      "title": "Sardine Named Leader in Financial Crime Management as New Banking Fraud Benchmark Reveals Industry Strain",
+      "source": "FF News",
       "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0NhSTUxSGxvZHB6NHVrdGRUVHBEUC1sNkVhWmxNdnV6azcxbUtZb2l1UFRnRzVoQnNXSno1elZrd0pESmE5bmJRZi1WeEtBakw3NFRuekZkOFJiVzJ6ZEFoXzFTOXM5Mk9kSjFVRHpYQTEzV3B4TDZ2cE9OX1A4dFY1NnJkWFo2SGlFLUpvTnpCVkkxb3FOV1c4c29SQjdIeWlIWDVEWE1wZGQ5emlmdUJmQ2ZNbGpEQUNpeDB30gG-AUFVX3lxTE5PQ2FJNTFIbG9kcHo0dWt0ZFRUcERQLWw2RWFabE12dXprNzFtS1lvaXVQVGdHNWhCc1dKejV6Vmt3SkRKYTluYlFmLVZ4S0FqTDc0VG56RmQ4UmJXMnpkQWhfMVM5czkyT2RKMVVEelhBMTNXcHhMNnZwT05fUDh0VjU2cmRYWjZIaUUtSm9OekJWSTFvcU5XVzhzb1JCN0h5aUhYNURYTXBkZDl6aWZ1QmZDZk1sakRBQ2l4MHc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRXNWTFN6Y1J4TzBfdkhHUXA3aUpWVTFsc19jTGxXQzhvSFFCZjB3RWtxNUR2SDN2cHJNeDhIY1ZaNzFIb0lLckZULTZwY1g1eTUtRGhQdW44OTVveWxlMW54VmZyWlh6VU1Bak1ua3ZCM2lXWlJLODBkaEhSZlJvSkJTLWVjejBzT0dJeHBR?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "Practical steps to harden your cloud against machine-speed account takeover",
+      "source": "Google Cloud",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPckFJZ0dtSjRhOC1sc0NFUUJtd3VkUDgzQXVTelZ3cVJHcS1PWUJSLTZJNlIxTWdJc1NjY0JlNEM4aXljNG00RExsU1lQYUxYTlNQNGsxRE9rVGxQc1RiZWg0MlB4SE1EaGtrNUNOTXgwNjRPc3FCUFZmVWRCSHBJMW5mckM2Z0Q0WnBfc3NIb0JLLWtKSDNCRW9peGZ2cXNlZnRabXY2b3pmLXJGTHJUTUVQY1IybE16LXRwVGRwZXItM0F0eHc2YUpYZkU?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Florida Retail Federation warns shoppers of holiday scams, counterfeit goods and gift card fraud",
+      "source": "Florida’s Voice",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeEVvRS1WT3BuRmFfYUR1Q2lBM2ZUbTNfd29sUXVqTm5ISEtPNHlyVXN4MmtEZllyVUc1aDhkYmszWm1CRV9qSnV5UzhIbGZ4YVl1LTh6XzFlMlZkNm84SkxBM0hVSUltV0pJMXc3UVpEbHJWVVgteVZtMVY5R3AyNFNvNXo3aHFCamhYTWVGMW80MmxwRG1uUjg1QmFxeFZObHR3TWt2YjBXWlJhX1JwQmZNQVdLLWpna29YbA?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Kroger (KR) Faces U.S. Probe over Potential Green Card Fraud",
+      "source": "TipRanks",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNk5XWkdBUFZ1U1hqMVlTdTJ1UktqUXFRQmpSSW1uX1Fvc0RMb3o4MmVTaWJsclR5enNmLUtKWnlFclN4Z0UtOXhWaUxjRDZKY09OUnJ6elZYeTRMOXNrN2R1VDZUajktQnQ2dkFZamtkSUhNbklDVEhBVFB2QTVhNXlNX3U0VElfQ0xxSHdlSmI?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Credit card fraud complaint reported at District 3, Waldorf MD",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU2N4NXRUdXV3UjJGUXphRmVYVS0zOWlLS0NXTThHcndQY0pJRzdtUENKRkhBS3hoZ2pXS0FxdWVBVUQtbzJwcmFEZG8wc3VYNlZhTzE0TUhQOEl5M1I5MGZmdGkwbVhlTnhFWTRkdG13TEh5dHlFOWlUdjJLWWlGMDhVTDNRLUprOXRxOG1YOUdqQmJJWjNRY1pISzdWT3ZfV29VRGZZdTI3djdPcjRaZjFfMzRMZm1jUmpn?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Shanghai regulator summons Bilibili over telecom fraud risks",
+      "source": "Reuters",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0Yxb3NjMTlTQ3VGeXhXcmNpY25UMmR5QnhrQmxTOUotUmp0WllHa0lqbjlxN3Rqazc5R29MeEthaGd2elVtbDVoazVURXg4aHRfLW95SkNTM1lGTlRmN2tEb2MzOHNRN0RMbEJfWUhQSzhHYTBLYlFiZTExMHhUNFBNaUJaWVVkbjZWQmhKNW95b0Y5SzB2NUlTLXpkWGEwQjcyTXc5b3hMRG8?oc=5",
       "topic": "Data & AI"
     },
     {
-      "title": "Meta leaving users to fend for themselves against identity fraud and scam ads, Which? claims",
-      "source": "Tech Digest",
+      "title": "AI-assisted online scams: how can you protect yourself?",
+      "source": "Safeonweb",
       "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHdLRGg0STRLbWpIVDNJcUd6c2NDdldJN2Z3YnBWdHdIQ3FtQlB0UmJvZThZNi1EU3UyNmxvay1uN2Z0NWxyUVV3VXZ1bVQtVWctZ2N5dldnTG45ejlKbzFDSUxSV0VjeUJ5UnhCRklJcWJpY0lya0pqSWQ1VEFXSGpKbTB4Tm80bUh3dFh6dHNDdnJfOWJ0djF3T0ZVenhZdGdMNkJ6S2l4eEFqWFVsMGV0WkhwYTBqUzBIVEdqT21zaG9yTkFfZg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTk1MZFpaV05GRmR0Um9ZMVhmbE1YTnM5cFYzWnYzUS1TSVZBbVZQU2c2N0xQS0lURDJJUDFxVUQ0Mi1IWWJIQlRydlJkM2NCekhmRUdzQWltOFNkaXVISTVLc0RXQWdvNjJUOHY4QzFKMWFrUU4ycEt2aWl5NEhSVy1Hbw?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Sydney News | Australian’s Warned They Could Be Victims Of Identity Theft Amid Cybersecurity Crisis | 10 News",
+      "source": "10 News First",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95WEk1SHFwX2tEV1piWDhkQXdybzkzOUYxRWV0LS1IS1JUcldDdkVNLTR2VmNCcHMzLU1TMW9nRzFMU1VkWWtvR3JaMzg5UFJJck5SREExZmp3SFNnUTR4NGNQaUFyZw?oc=5",
       "topic": "Identity & ATO"
     },
     {
-      "title": "ADO Den Haag files report over identity fraud, warns clubs",
-      "source": "Tu Futbolero",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM3pqVkc0Rm1BTGRFRVdOenlOSHlsSTMybEZEQlR6Y3ZxLUxmZGotb09iNmVjMFVxZURMSXptN1JpYTZUNVRRQU9GSks0Y3R5c2tUMkQ1TFFqeXJyUlZRVHRpUGxtVEFpc3JyQlYwSF9sUWZPYkpQRUFiclBEMnFjOW9ZUmE4QXJNelRNcm0yQU5wX0hfb1dxc21BZzBxTXZtanc?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Pedro Sánchez TikTok investment scam: fact-check",
-      "source": "NeoTeo",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcU9qV2stVW1zTEtBOGoyQm5EQS1pdjdmMEN6M3F3Rm1nMHUxVDZKQVpCSkFPQ1NzSy1fQ3NiYjU1TThRblFsOFlpejh3U3djallFMEU1Nkp6YUlUaEpvYnBrc0N0R285Z2hjZHQ4eDZMTnJhX2lMV1hSN0NrSW9MUGJDdklrSkQtQjZENA?oc=5",
+      "title": "Sensitive victim information stolen in ‘sophisticated’ phishing scam on Qld government",
+      "source": "SMH.com.au",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb2l4THJoNHVjdVhGcUkxMHh3RFFueGpxUHUwbHdFa0pLSmFNVXRJS3o4ak9nODV4aExpUmp1WkNOaDFfcXdWM1pCS19HUW9QV3IzczMzUDF0clRVcnFvQkxvOWZfc3lFNHQ3WkFVRGUteVgtTTdiNGFULWh3SmRoeDljOERSNGZ0all3Mlc3V2MxWXFuR0RWdXJBYlZCY21iVHFlM25oMDU4OHVhdWJIRFlhaW5PLUZ1cENYNS1Hb0VtQ3AwUDZ0MlN4N1dpRmtQ?oc=5",
       "topic": "Scams & financial crime"
-    },
-    {
-      "title": "Queensland Department of Justice hit with phishing scam breach",
-      "source": "7NEWS",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlg2OTg0VkVQbHhHMVlTd1g2ZG90NWlQeUlBZ1VUMjR0dnJ4TkVfUlpaV0g5Z1o5NW13RHVLaE1pbFVpV2pUaE0zU2ZHeGV5Z0N4MmNQd3N4OXFpci1fMnBsN2VHZUU2cEI1NTI3Z1FrSWlpankxRUJJV0hXS0VydWZRZjVQcFVtNzhQU2NiWC1KRHhGcWpEck9kdDRTTl9iYnYwbWZXSGh2UHdjTkJOSg?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
-      "title": "Payment Protection: The Hidden Operational Cost of Payment Fraud",
-      "source": "PYMNTS.com",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSThuMTgyUEtwV1BRV19lU3B6Y1k2bzQtczQtLURCSmxaeXIzNGtSRjd5Y3gzdWltNTZ5MW5ZdHBjSGVQVEd2WG9pbmdxYkxRRlBsVXFrbVFWNVNjVHNWVkZpOUJ3RGFxUS1hWmowSzRSbDdaWjhOLS1qTnZMMXREd3pDNEFieUlCYlJOMU01a0VnVm9DNkNDT255U1V2eDJEZVNVUzBB?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "BISP Warns of Strict Action Against Illegal Deductions and Digital Payment Fraud",
-      "source": "TechJuice",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjBCZEVzdmNuY1hnOEJOTV9pRlk0b09PNFU2TF9VWll6YnQ5ZUtZeTNuT3ZIcTlQRUdvNGJKTW5tcFBYOGxoekRxLVgyUXBaa2VRZVBUSzNlWjFCY2x6VGdCdFFuenJXTnU5RWJuenRSSm80TlpMNWdOY1BZWFlmOWlDaFk0djM3UE5rZS03bDVjRHRNNGVFYUhJNFJWOER1eTlGaEs0ZjRSdw?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "RBI’s Payments Board reviews measures to tackle digital payment fraud",
-      "source": "FlipItMoney",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY2I1ZmZVSWZ5dHR1clFlZF9LWnV5MlhRQ2lqOXpUS1VNZnRWWXJGdldOZE5jYjJnRUU0dXJTTDZOTHYxUUp2cGtfSFdiekNENjFzZm8ydnpubGtXQkdIZjBMTGpsRE40RUxfU29aRGxMdi0tcnZjY0dMSi1TRnZZa2tRQWw5eS1PSnFnWXQwODhZNFd2NDVQT1hhNA?oc=5",
-      "topic": "Payment fraud"
     },
     {
       "title": "Record Cyber Week sales at risk as chargebacks threaten new-year profits",
@@ -66,17 +73,10 @@
       "topic": "Chargebacks"
     },
     {
-      "title": "Airwallex uses Zipline AI & Bigtable for fraud models",
-      "source": "IT Brief Australia",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMm5TY3d0RjFpQmJhLWE0T2hVd3ZiUzcyeWxDT01scGJhOW1zMFVZVWVOa245VVpaUWx3NmVRQ0hwRnRvLVNyUGs3c2htbU1Pc3BJeGlZSGtwNmo2Z0RCX3ZmR1hieWswdDhUaU54eHBVY3ZFYzUxbWcxSU05QnpwZzNBdC1tYjQ?oc=5",
-      "topic": "Data & AI"
-    },
-    {
       "title": "Chargeback Management Software: 2026 Guide for Retailers",
       "source": "Shopify",
       "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHUFJHa2p3OGdlcXVjWkZOX3JmdW5FZl8zUElyNGNBTkh4Nl9ua21Ya0Y1OERVTm9TUFpHd1NyemVwX2JTNzJHUlREQzJnakhCcFd5Y2JpX2VQU01McU5tcjlnblpiOWhQaHgwZWJFOA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IZUc2ektmUGlrUTB2MFQxSThMNTdDcC1pazZhemdta1c5MTJsaVhtS2tqRE5jWndmc25KNi1zU2xudlVWaTNNVG01MWV3a3NtZVdJWmVFM0hBVm5pekhWVTBtRGVjMXplNndj?oc=5",
       "topic": "Chargebacks"
     },
     {
