@@ -1,34 +1,62 @@
 {
-  "updated": "2026-12-14T03:54:11+00:00",
+  "updated": "2026-12-15T10:12:35+00:00",
   "source": "Google News RSS",
   "items": [
     {
-      "title": "AI scams target Australian Christmas shoppers & firms",
-      "source": "IT Brief Australia",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0d3SEttd2RVdlZMZnVLV1E0UHhWb2F2TTkyYXVuOHFqY0dKWVJCaUttX0NES0V4LW51Q0RTZy1GSUZxX1ZNeXR6Vy0wRC1zRWVlYTVudlA3Z3QzbFpyZDZ6UGZucGRfRkVnVmZEWXdKQTNTdTFQSGowNkd6SmtqYng4UnMwMFk?oc=5",
+      "title": "Payment Protection: The Hidden Operational Cost of Payment Fraud",
+      "source": "PYMNTS.com",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSThuMTgyUEtwV1BRV19lU3B6Y1k2bzQtczQtLURCSmxaeXIzNGtSRjd5Y3gzdWltNTZ5MW5ZdHBjSGVQVEd2WG9pbmdxYkxRRlBsVXFrbVFWNVNjVHNWVkZpOUJ3RGFxUS1hWmowSzRSbDdaWjhOLS1qTnZMMXREd3pDNEFieUlCYlJOMU01a0VnVm9DNkNDT255U1V2eDJEZVNVUzBB?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "E-governance agency gets nod to link CAN & Aadhaar to curb identity fraud",
+      "source": "The New Indian Express",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZVNqQVJ3YmNnalZ1UmdQWWs3Um1ja2FuVmJTYnMzUTJCUmVxUlBma3ZPUFBNaW1TcTZxMGxPYXpVVUxxbHNocTFIV1pMM1VCbkZMLVZjSUpNTm1YY1dJNjBtZ1FiM2NpWm9fa3dlb3NNdmlnVTRSQ2hHS0F5cmQzNVFydWs4aXBFM2VpSDJpUG4tNFl1bC1wSktxNTQwQzVqYXlDSUstNTZyd3VKYzRmelMxZkRKWDBvdURTSGIyV3d3Rl9Gb0pENEF2MWU5UkHSAdwBQVVfeXFMUFJEb1RyU3pkVVdmMHpOY19tLUN6S1R1aDJMUE9ZOXN4NXQySWhXejRDRG9wM0NoN1ozTy1VeWFPZC1McVpSdzREQ3FJWFRZUDM3Wl9qSDFDZzI3RU1UaU13SnBLV3QzeW1CUjJvendFc1dKVGRVWXJoYWFUMjFBMGh6Ty1PX0M2ZHVRUVQ3TU54aFVBVm9TUl9DUUFjWkJuWU9wOE92OXg5RTlJSHdDQXdPaGVNTFNUa1k3VWdVOER5WExRSDNjS0ZYM0NsQmkwZDV2WGlfWVlWS1BQZA?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Rising job scams target professionals through artificial intelligence",
+      "source": "SC Media",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmhpTmZPUUc0RmlkVGx2OWNnSzRuOFVXTnVLWUFyZ3g2c09EYmNJc1BoRVFtX0wzaFhFdW1nZklFSFdhdGpfMmNEc2x2akdydUZ1cXQzSm1YdGtQVmxqQjJJV0NjNWZwc2VUVVNvNnJLUWxxY2Y0SmlXUFdMcWpYWlJpVlZQc2xWMmlHZHFYbFZVOVF1NXpmTWNRdWpVMW9C?oc=5",
       "topic": "Data & AI"
     },
     {
-      "title": "WhatsApp Rolls Out Scam Alert to Flag Suspicious Messages",
-      "source": "POLITIS - To the point",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaHhtamhYb3lpUUh0QXp5aFZtSGtKWlZ0X1lJMjNUS2x6dU5VbGNGVVJNNDdxWmFtUTlMWFI0TkJ0Y044UGFvZlZwWi0wVTRHa0FjTWVyb2RZaTVSWHFJbHc4SWFIQ0N3TkNNVExzbXBzOUxDbENlT1lXcGZGYUV2XzRxcFY2QjREc2JyT2tJRjhCdVVYWTRJdVBOeUFSNTQ2bjN3?oc=5",
+      "title": "Senior Fraud Losses Surge 59% as Senate Warns of AI Threats",
+      "source": "MyChesCo",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOODFGMklrX0R0eXhpRFMtVjh5Yl8xUWNxUVBtbVdlVkh3Z1owejlXZzNUOF82cnJfcnFXN3NMVENzM2FRN1lzem54cGpJT3o2WGNxRlk3RFdmSHBUdDNTVzhWb1Z2Y3F4a0hSbDI3QlRUbVAweGo1RGVncFBabWh2ZUlXNEJtVElUT212elZkNnVYTDdkUnlPX3l5RzAwczNaRlZsM0hoSQ?oc=5",
       "topic": "Data & AI"
     },
     {
-      "title": "WARNING: Hotel Booking Confirmation Phishing Scam Via WhatsApp Messages",
-      "source": "LoyaltyLobby",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVmxhNUFDREpoTFYyRXJkcEVMS0hOMzhtbTUzaXRwaFlNZXl3ZVZHWkJ6X01fSmJ2X2d3SUZjRzFWWW5oWEV3NngzRG05Z3ZtYlpvaDRzYk9aMVhlT1laejVTaXpzM01BdkdQUFl1RjBnQTRGYTZ5akFnRk9YdVpENjI1bXlOem8zVU9sMFEyY0l2NkVnZWxtZk1NVm5JSmhYTWd1eDdkS1FJekU?oc=5",
+      "title": "Public-private financial crime partnerships are combating soaring global fraud says FATF report",
+      "source": "Compliance Week",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ3c2OEVBMjF6ajRjemlkdXVKOElhZFljR1pyS2FKcDAtODRVRzRZUFhvLUNXTVZYdENxR0hhQURxdmNhLUdrY3BLYnFFcTRmelZ1X3Bza25kZmhjejczQnhKTHdDTGVTTVFMclJHRkEtQlUzeGVibTVYdTgxY3IyVEg0RmVPTlBrSG5XcEVGX3hPMTVNdENPek44eFJzVl85MTczaWtvWmZkSW5LZmZ0N1BocE9RdFlreWVfakdQQlBhSHlaTFRHekotQQ?oc=5",
       "topic": "Scams & financial crime"
     },
     {
-      "title": "Column | Freezing your kid’s credit can prevent identity theft. Here’s how to do it.",
-      "source": "The Washington Post",
-      "date": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOC1yQ2k1MnQyczBZeE9iNWhlVmRjYWxTV3A4SVQzSXJ3VWJZQ2FQODJzSWh3UTk3Ni1WUmJHLVRwd001Y0ZaUXVLZFhBNG45V0tUMzB2dEJhUVROUGZVbUdLOE91cGIxdzdvMVppRHRfREdaZDRfU3BJQm1JVkxyemM5bElRQWZiUVBBbFZCQXBlOVVxbUJfZU1PWjdvbzdpWUVXd3V5SG5aSnJVdm9IM0FVSlNPalBu?oc=5",
+      "title": "Easier Access to Credit Freezes for Children Could Help Families Avoid $5,800+ in Losses from Child Identity Theft",
+      "source": "U.S. Congress Joint Economic Committee | (.gov)",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeTlrLWQxSG9PSHlMWWZIblBpc1Y3cnB6dnZ0Z2I0S3lFaDJTNlF6SC1ycTg2a0I1blkyb1BZX3c5VHRfWW1CZlJxUXpmUVRUMW9OYmtSQ0d1cFhiWGladFdWS084VExId1JJMEJ3NTZRX2psdGwyeFM0MHNLU2VkMXp2WU1aS2htUVNwaHBhWjNlR0RMRHpraUhnVGZuX1ZrVEQ3M212ZnRLQUVhXzZYRjBabm8zQ1Q4NWdoQ19oSVFYRjN0WWRwUEFRT0JnV3Rhd3NCaG5NVTBRak5vUEI0TmRjQQ?oc=5",
       "topic": "Identity & ATO"
+    },
+    {
+      "title": "MyChart health portal name being used as phishing scam attempt",
+      "source": "NBC Connecticut",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU2lkMnFrbTBVZ3hIVnM3WlBVNFk4Q2ItTUpGS2dhcXBuUmRtY2lJNnVhZDB1YXpvNFdQTWFVZ1RzM01hTjdPWmV2eF9JekZoaEdCdHQ2Qmg5SExvd0Z4dEhQRXVqQmpaQzMtcDdaakJleDVZUVo5R3FpRHplRlpWajMtdU01VWo5N0hQYkJNZDR1d2FpMWIyWGFvalNJZHdNcGFiZC1ieUVCMkJZS1Noa2RDZjU1NEY1alpoSFBmUDJhZ01rd0JzYkJZellKTHRlUEZTYUJ30gHeAUFVX3lxTE0tcUk3dWU0QkQ0MG9EUWFxTnJSd2hfQ2Vzb1pmZUdqMU1LWm1QOG1TZWlfVV9UM2Y5WE9GYjlZUEd3RFlBQkNCODZBZUQyUUszT19BREo5b1BpSGpmYWo0ejJaeU5WSUxiaEZSZlNCckRCOUM1Rk5QdHJVeGprWEplMVdPNW05N0EzN2ZRUHZBZVRvR0l5TEUwalc1ZjgzMVBXQmRVd2dYV1dDSXZQb3V2MnB0TDRkb0I4N0J0RmdzV1JWQ21CV2xyOEJaWEpYQndKVFBEeUJ1S1EtWTctUQ?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "NTT Docomo Financial Group introduces AI to speed up d-card fraud investigations",
+      "source": "Telecompaper",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1o1ZkhkWE9ST090QVJ0dTFXcUhBRE9XOGdtc3B2SU5yUlhOZktlTFozaTU5Q1JRc0RTeXRSN1VTbjU5b0JLQmJEbHRkclJZM2p3bktfSnl0c0xwOWFqV0Y1dTRIdnpUZlFfajhEbWdfV1ZGT1BoOFdpX25nZmNLR0RhSVdGMjY3M3BsZEZSbEJGc056a01uSGprNy0wTGczWkZ1b2NzeFRIRXBQamItYkdrbkhnS1JnYXROQ3pkdFE?oc=5",
+      "topic": "Payment fraud"
     },
     {
       "title": "SpiceJet Refunds: Here’s How to Get Your Money Back Through a Credit Card Chargeback",
@@ -42,34 +70,6 @@
       "source": "India Today",
       "date": "2026-12-12",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQVN1bmJLYkhxRW1QUGpzd1A4ZGhLTUxhVE5TQW1tSjZLMGFfcVB0Vk5iblJJaHk5ampFV1FhQmdvZzhFSThHQlRQbUdKUXByMXFhVWZGOUp2MGZnX2xBbDdaejRDekFvcnpoMGs3Y3hiYjRSWFpDbWlnamtaNGdHRHB4MHB3NXphU1R5M2wtUnYzNFYxY05UdzBnRzZmR0hLdGk4VU9JQWFpV0RIX3A5NFFXbDU1eUJmRDAtZ05xSWhHcXo2Rm1mLUxIS281cmo2SV9WdTE3LVk1VHBqN3B0bHNtRlB0U2RWOHF0dE5mdGZpQdIB9wFBVV95cUxNLXh5ZUEwQlExZHQ4blZPczl2b3htZjEzS1hfeUVJa1hLdTJhUl9wWFRZb3B3VnRpZE9aTkFPbjJGaDg2cFRRbVJJRXhySW8xelRpREVrcUhVbll3Ym4wMktHTEktYnRKZWYtTzVTeWp6UmZCODVtSE1kVjM2ek9iR2kwRXZhZUdRYk1Nc1pKWlFDUUQ1U25UU3VvVGQ1dXFBU0tlbk11LUFxdTdzdEpsRGM0S3BaYUZBS25wbUV2dG42dkJXV0c0NmhHRjQ1SmtwLWtvV0JTUExKTVFSRDlMbnlCcno3Q3ZRTEt2eVIzS0lnSmN3UTJr?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Identity fraud reported on NE 33rd Street, Pompano Beach FL",
-      "source": "NewsBreak: Local News & Alerts",
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQnBvdkN1TG5leWY3Vl93bWVRdlZUT0dPajhnaFVTLVZERjNNVUYtTXAxbWsybFVWSDVfU29Wb1BmaGNNRHBzVktESlE4TUxrOEc5ZFFWdnFiU2RGd3h0WWo5alZuRkpjX3VEalBJeXYwS29vOUNkOWNNZVhVamRtMWlPOVFqM0tVOWRRdGotM083aGxQWjBXdUN2Zkc4cFoyYWVTVTZqRE9IZ3Q0OG1qQ2tuNWY2Q09pUVNDTWlaYw?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Sardine Named Leader in Financial Crime Management as New Banking Fraud Benchmark Reveals Industry Strain",
-      "source": "FF News",
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRXNWTFN6Y1J4TzBfdkhHUXA3aUpWVTFsc19jTGxXQzhvSFFCZjB3RWtxNUR2SDN2cHJNeDhIY1ZaNzFIb0lLckZULTZwY1g1eTUtRGhQdW44OTVveWxlMW54VmZyWlh6VU1Bak1ua3ZCM2lXWlJLODBkaEhSZlJvSkJTLWVjejBzT0dJeHBR?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
-      "title": "FNB issues ATM card fraud warning for December 2026",
-      "source": "Zaim.com",
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN21PaVZhczVDR2dISThvMy1mQXlnYlV6UXRHVlpTQllqRExJQ01GNHRoQVlKYmVTNG5jcnJKQlNTcWZYdTJIOUFTLUdaY3ZrUkFmTlhVSmlXY2xPUU80RWlxYW1KVzgzYWxlNVVmdXRKYWQwSGh2MDdIWW8zc2lDZk10WV9hYUFaWmNsdFpR?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Florida Retail Federation warns shoppers of holiday scams, counterfeit goods and gift card fraud",
-      "source": "Florida’s Voice",
-      "date": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeEVvRS1WT3BuRmFfYUR1Q2lBM2ZUbTNfd29sUXVqTm5ISEtPNHlyVXN4MmtEZllyVUc1aDhkYmszWm1CRV9qSnV5UzhIbGZ4YVl1LTh6XzFlMlZkNm84SkxBM0hVSUltV0pJMXc3UVpEbHJWVVgteVZtMVY5R3AyNFNvNXo3aHFCamhYTWVGMW80MmxwRG1uUjg1QmFxeFZObHR3TWt2YjBXWlJhX1JwQmZNQVdLLWpna29YbA?oc=5",
       "topic": "Payment fraud"
     },
     {
