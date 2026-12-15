@@ -1,29 +1,34 @@
 {
   "current": {
-    "id": "gift-card-scams-2026-12-08",
-    "title": "Gift card scams",
-    "what": "Gift card scams pressure people into buying gift cards and sharing the card numbers and PINs with someone pretending to be a government agency, utility, boss, tech support, or family member. Once the scammer has the numbers, the balance can be drained in minutes and is very hard to recover.",
+    "id": "card-testing-2026-12-15",
+    "title": "Card testing",
+    "what": "Card testing is when fraudsters run stolen card numbers through small online purchases or authorizations to find out which ones still work. The valid cards are then used for larger purchases or sold, and the testing itself can create chargebacks, processing fees, and declined-transaction noise for merchants.",
     "redFlags": [
-      "Anyone asking to be paid with gift cards for a bill, fine, tax, or emergency",
-      "Instructions to read the card numbers over the phone or send a photo of the back of the card",
-      "A message that seems to come from a manager or relative asking you to buy cards quickly and keep it quiet",
-      "Pressure to stay on the phone while you buy the cards"
+      "Many small authorizations or $0 or $1 checks in a short window",
+      "High decline rates with mismatched CVV, ZIP, or expiration dates",
+      "Sequential or similar card numbers tried from the same device, IP, or session",
+      "A sudden spike in guest checkouts or donation-page payments at odd hours"
     ],
     "protect": [
-      "Gift cards are for gifts. No real agency, utility, or company will demand payment with them.",
-      "Never share the numbers or PIN on the back of a gift card with someone you don't know.",
-      "If a boss or family member asks for gift cards by text or email, call them on a number you already know.",
-      "If you already paid, contact the gift card company right away and keep the receipt and the card."
+      "Check your statements for small charges you don't recognize. They can be a sign your card is being tested.",
+      "Turn on transaction alerts in your banking app so you see every charge as it happens.",
+      "Report unfamiliar charges to your card issuer, even small ones, and ask for a replacement card.",
+      "Use virtual card numbers for one-off online purchases if your bank offers them."
     ],
     "detect": [
-      "Flag unusually large or repeated gift card purchases on accounts that rarely buy them",
-      "Look for several high-value cards bought in one visit or across nearby stores in a short time",
-      "Monitor gift card redemptions from IPs or devices that redeem many unrelated cards",
-      "Compare purchase and redemption timing, since drained balances often move within minutes of activation"
+      "Measure authorization velocity per device, IP, and session, and alert on bursts of attempts",
+      "Track decline rates by reason code and flag sudden increases in CVV or AVS mismatches",
+      "Look for many distinct cards tried from one device fingerprint or one checkout session",
+      "Watch low-value, high-volume traffic on pages that accept payments without login"
     ],
-    "date": "2026-12-08"
+    "date": "2026-12-15"
   },
   "past": [
+    {
+      "id": "gift-card-scams-2026-12-08",
+      "title": "Gift card scams",
+      "date": "2026-12-08"
+    },
     {
       "id": "delivery-text-scams-2026-12-01",
       "title": "Delivery text scams",
