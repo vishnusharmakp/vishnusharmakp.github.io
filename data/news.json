@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-16T06:01:45+00:00",
+  "updated": "2026-12-16T21:17:31+00:00",
   "source": "Google News RSS",
   "items": [
+    {
+      "title": "Conduit Security Secures Growth Investment to Combat Rising Wire Fraud in Alternative Investments",
+      "source": "FF News",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOXVMeEx6OWt3S0F3R0xPVFVmVVV1cmdVME5UamoxM3AzdUZBY2Y4ZFFVN055cXhMeFg3YW5CLWlCMFpRN3RTVGN1VE1ZN1BEcGZZM2JwemdMemU5YTdYcUhjUmdIT1UxM2pCdXJ1d29wQ1ZtRG1ORnA3Z0QxakxpTDhPNnlkOGJreUtBYWN2Zlhoa29PUUtwal9TMEdVTE5xeUVzTEZWNVh1S09WaU0tS3RB?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "Account takeover passes fake identities as top financial fraud, Alloy finds",
+      "source": "PPC Land",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHlkMFJYMGdKRGYwS1JJMVVrVnpTSHhyQUNueGNlSVVTR2t5bHhxYnRPSVU5dG1ja2pJbDl2SWkyWmlKa3QtUF9YS0JrTEVFTUF6UXpYNWROdkJIbzRWLUt2QXdnbzE4bGw1SUl2cU5uVjlTRTVodDFHbDJ1R3Uwa1kxUTJWakVIdEYzdGFCWTV2X3hEcmdZ?oc=5",
+      "topic": "Identity & ATO"
+    },
     {
       "title": "Salem Lakes residents seek transparency after $1.3 million phishing scam",
       "source": "TMJ4 News",
@@ -10,11 +24,32 @@
       "topic": "Scams & financial crime"
     },
     {
-      "title": "Federal Watchdog Warns AI Can Accelerate Online Fraud Against Government Programs",
-      "source": "USA Herald",
+      "title": "Researchers Say They've Used AI to Identify Evidence of Errors — and Possibly Scientific Fraud — in Hundreds of Published Research Papers",
+      "source": "Futurism",
       "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMG9YNTY2aVYzZHczOW5SZ2NMOUg0TW5hRTRQdzJhTkpkU0pfOE1iTE8wSUJwbTg3eUduVVhXdk1aVEd2b0lmOTJVbmpFMmxVa0JKeDJ5akxmX1JZaVF5cm8zY095ektWSGREeWxKVHdONXJRMHMxWjNtLWE4S3FKbk8xNjJSX2Z0Wk5FaWR4NVhoamZ6M0kxN1VOOXV5czhRRU1SYVdBOA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRXd5X3B1bnpUSlFMbW5HTWM1cDZ0N2FuMHBtd1ZxeXo3ZWFWeWlRS0w5ZEpkMVE4LTVfZFFCQVI5MFZmNjEta3FiM3E5MGFVRmZxYThOOUhMREpQLTVPcWQtelBMWHJKVzIxT1JsQVJSVmVvbXZmMXR1QTBzUmxYd3dCTktxbE1yU3o2NTRR?oc=5",
       "topic": "Data & AI"
+    },
+    {
+      "title": "AI Has Moved Payment Fraud Upstream. Banks Need to Move With It.",
+      "source": "Unite.AI",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wcllyWnh3TFRDMWxDOVUzVWJ5blhrNG1PYmRPN2paUTlUY0FnQnBSSVRxYkRudk9SUGEtc1I3WFBsNDJGZUlEZTEyenVkVG5Md0pnVGJINGRfYUd2UHMzMl91UXdYQVQzU2lzZVZmS0RnZWRFZkE4?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "How Russian recruitment scam used AI, social media to lure men into Ukraine war",
+      "source": "The Indian Express",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeURoaG02a2JkaHpmQUtpT2tDQWJ1amNCWEU2NHR4YU1QdWV6bHpPeXlfUnJZdU9Yb1pkenhoYkdyNTY4akh5VTdlc3lmU0RDLVB5d1pUNFM5SFBXeUlTQjdxTnRldWJHNDlIUV9WODIyc0JYUkh6aWstYzZEQWdPTzB4dGU3UjR0LXRiNkVKVzNFVDRNdXhGVkdqemx2OUZyLTFqV2xveExFOVh2NlgyQkZNNnNaU3FHaFRkclFSMTZyQ21yQUHSAcwBQVVfeXFMTUVodDRkUTJXbE56aXRlMGdhMzNHNV9ZNTJLc21tUUR3Y0pObmtVb1JDTUUxUTlGR2prUlo2RExwWUFhMDZUSkhqUWg3MXBKeGVVcGhvNlRibkRTa2VBeFJMQXVnYTV2ZU0zTV9hYnFFZ3RZbzl5QTZrX0tYV0h6VUdJSmROOFRwUjFxQ1Z2RjY1VENmang5M0Fmb2dnVmZJMFE1WEdxckczbEhxanROaGRWTTdqTjVZYlpSUzdKbk1pMzltZzZoenpBaW9m?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Recieving Overdue Bills for Millions of Won Without Signing Up? Identity Theft Used to Open Telecom Accounts",
+      "source": "SBS 뉴스",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UUW9GTXJXTjBaWUNaUHBrM0RDaFpDVXdGWTVCOG13NnpKLUVLVkRjTE9ERFA3YW5XajRGdktUTTh0U1h0Q2d3S0dTTEEteGFYb29CMHZkcFhROF9Vd1FCODZ1TnlYUktraVBNQnhR0gFmQVVfeXFMTUZwYVFmTXpwSmlLdkVzZnF4NUt6NGxQT3YtcFNRRzNCZ1NWNVV0MlZKdzl3TTRzMUY5U1pKSFkwYmo2amdydkxJQW1ralVBY1dwbURPZWVzTVcwQ3h6cU90SVNWNUhR?oc=5",
+      "topic": "Identity & ATO"
     },
     {
       "title": "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash",
@@ -31,39 +66,25 @@
       "topic": "Payment fraud"
     },
     {
-      "title": "investment scam syndicate amar singh",
-      "source": "CILISOS",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa1VFWU9ORXFTa3VCN2h4XzFuV3YzV2hfNE95WUZTMVlRX0xfMnQyc3V1bk80Rm9jVUJTN0pQU1hfaHdsSHhadjNBRW1vZjFLclFXajV5bGFDbGhfeHJ1Qk5GeTNMdEU2MTd3bVdLU19NdFE2MXA1bXRNZUcybWUxTlMwdkVuZzdYUHU3VFB0SzBodU5OSUVORTRzaGVfMXBjWFI5alBER2llV2pOUElKRl9VbVBPUkpwdG8yQmZ3cGp3VDlZU3lZ0gHMAUFVX3lxTE1yNkZhYnJQaUwtWVprSkFVWTZrLXd4MVF4ZVdjT0NuRWN3Nkt0QnVRbTBUalYtOGEzWUY4QU54aGwzV1RBQ3Q5LU02TWQzWjNTeTFJVlkxWlp0VjBoUDN2S3JDN3pxcEtfMm1tNE96Ty11M01GZnEycEgtejZiYlplYlA2azQ4Y1pHblpjR045dGp6VUwzTE1uZWJQdk42VmhzSklrcmQ2VWcyQ2N4WExmbER3MEZXOWdKNU1hOWxKdXlrUDM2TE5hdHJYOQ?oc=5",
-      "topic": "Scams & financial crime"
+      "title": "Chargeback Management Software Market to Reach USD 7,638.1 Million by 2033 at 14.1% CAGR | Metastat Insights",
+      "source": "openPR.com",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWEgwejFWVlFMV0dZOHItbGNuN2FuZ0x0dV9mTUtUVkwtRlJmZnZERW5YNmZKUXp2akdFRFpxVEZUaTZoMUExXzVmMlFkR2tTbEFodHFXdnpCZHd3Y1Q0SnpZYi1fcExQWEdhZzE4aTNVWHZhS1VaaW1fOUtCSVJ5Z2FUTl9QNHlkWXZEOGRjUENDSnJVbHJSaWxB?oc=5",
+      "topic": "Chargebacks"
     },
     {
-      "title": "Credit card fraud reported on Clyde Road, Howell MI",
-      "source": "NewsBreak: Local News & Alerts",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWpVOVEweGxjT3lSNndhQy1NU1lyN2FPcThYcDczQ1dmYUx5Z3Z3ZUpXRE81bHlNQ3hTanczRi0yOWNYd1l6d2c0c081Y1JOMFN4clBhcTlEbVZmUlpsZXBZWlRjQklCNjQ3al9UcGRzVURsUWFHSTlIck9BdThzaUxLa0JFRDh5dkNaSktxeDBZX1lNNGM0bUx5MUZvZ3V3WFA1UUFZS2hIYnVWX3plbA?oc=5",
-      "topic": "Payment fraud"
+      "title": "Top 10 In Law Blogs: Chip Cards: Less Fraud, More Chargebacks",
+      "source": "Legal 500",
+      "date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObExWUlZPMFd4eDZGdC15bU1sb2NCZWdteTZCdkhWUTRlb2kyb0pLQVhWMDV0Rm9KbmhvckR0ci0zZlEtQ0ZpSHJhX2E2TXUyV1R5YzdYcTFOZGd0S2FPYlRDU1hjWWhfQXVGZXBjWk15UHo0T25aUlM0S2VRcnkzUmcyUjh5TG5FTFJPZFVSQUtDTHpGVWU4MXVKN01qUmdNMHYteVJnZFBKSW45V3lEU1ZiNWlvQlg5TjAyY243X0RyX0pZUjdiQ2g4XzNBaXdE?oc=5",
+      "topic": "Chargebacks"
     },
     {
-      "title": "OpenAI, Meta and Anthropic uncover Russian recruitment scam using AI to target poor job-seekers",
-      "source": "Firstpost",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXpCR3FUMGhuZkxtcE1EQ0hQZEZjbGZFMzdvWHE5UWhjdHlFeE5zVzRraEJ0dGNINHItSjdpWmJlbV9EVTBfRUMtSVlnVGRncXBucENvRUNKM0cxWGlFVXU5bkN5akNvNHdMSGR1OUR1dHBlY2dLVnhza3ByelVVTEVUd0xPQkNoeS1tNXpodFFiOTZlWkdRNGZPM0JtRGlweXQtRDMxV2VmWWxOdjViOHpYbVJLZTgtbi1LVUFUMWhmbk16QXpKdk9DbVFIQTY0WFRUb3h30gHbAUFVX3lxTE13U2lIYzRVY1lYOVM2UEFQQmtERDZ5Um01ZnM5SkVzTlVsakN6elpWcjFVV1Bna01ZVk9SNzBiaFZtUUlfZHBKTjNKZXZxY29Oa0R1NnZNVVdVOGNWMGhPUldaYzJJdnVILWcyOUtDbUd2SE51SjZvLVZpeXpaUnpQbDVTT0FZZUZOVnM4VjRmNlFyNnlMZ0F0Y3hHMUU0Y2I5a2lDeVBCUkE2UDY5VzV4TDlNbklVRVRfaC1oTEwyOWVJUUhwdEZQcF9keDI2WUVaWndtRmhTZWxyMA?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "Deferred Secures Industry-First $25 Million Wire Fraud Coverage for 1031 Exchanges",
-      "source": "TMCnet",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ0xVcER2ZFhmX3BTWkpHcENIRmw2MkFrSjRGRU1MV1c1a2pZNWFHZFhEYS1sTUpVZk5IdDJPTVY1UE0zNVN3QTluYU5GVDBWbE55WlRwOUJnLW50X1NZWWlLai1WalM4QVJCeGxSeGpHbXkweElfMVZ2QmNXS0hwc1gyVHI3clJJcEtRTGFiNWRhNnpaNVVaWU5JenRSU25tMEdVTGxUdjJNMlU3YWJr?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
-      "title": "Rising job scams target professionals through artificial intelligence",
-      "source": "SC Media",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmhpTmZPUUc0RmlkVGx2OWNnSzRuOFVXTnVLWUFyZ3g2c09EYmNJc1BoRVFtX0wzaFhFdW1nZklFSFdhdGpfMmNEc2x2akdydUZ1cXQzSm1YdGtQVmxqQjJJV0NjNWZwc2VUVVNvNnJLUWxxY2Y0SmlXUFdMcWpYWlJpVlZQc2xWMmlHZHFYbFZVOVF1NXpmTWNRdWpVMW9C?oc=5",
-      "topic": "Data & AI"
+      "title": "SpiceJet Refunds: Here’s How to Get Your Money Back Through a Credit Card Chargeback",
+      "source": "Live From A Lounge",
+      "date": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWhGVlFtRy1lM3RKdV9wNmkzNncwd0dJV0d3OVltR29JbEs0aFpOVzU2dVVoaG0wOW1BcWVKaUVQZlU1MzJ1cnZ1b1BFa1VUc2U3d2lIaDhkWENnaHFSSHNQWDZBM1FXSEhRajFLMk9hT3BaaFVEaWpONHpGeXktUmJJX202MkxwWDlzOEFSYi1sS3BSMWdyVWl6YXcwRUpUZXk5RGlONXZCMVdZTWFJYg?oc=5",
+      "topic": "Chargebacks"
     }
   ]
 }
