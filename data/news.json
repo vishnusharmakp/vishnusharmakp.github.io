@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-16T21:17:31+00:00",
+  "updated": "2026-12-17T17:58:49+00:00",
   "source": "Google News RSS",
   "items": [
+    {
+      "title": "Veridas, Fourthline Group Closes the Circle on Identity Fraud With End-to-End Certified Protection ahead of Regulatory Deadlines",
+      "source": "TMCnet",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTmEteEtQV19fVWJMelJoUkVrdUpHMTR0NWsxQ3Z2QjllWE9FZWZBNFBOeC1EQk5TX0ZvVElQajJRWHA2Y3RkZkZwNlN6bXUzZk44VXc1TjFpUWVkQlh3RXZNdkZzdzd2NXdRVE5MUlNOcnZrNzRrY2hwdlVJTUNQVWVFMUJwSEJXQ3c2cVhPNWhDZTlqTGlMQUZiNmdDVm9TV09Ea05OVzNEdUxnQmI4Q3FwNXN1dw?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "AMCM Urges Vigilance Over NFC Bank Card Fraud",
+      "source": "澳門廣播電視股份有限公司",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS2ZkdnZMbWJRUmxLbzJCSHdtSEI2TERqcUNZSzhFalk3R1g1SjZGSXJxTEVMY05KSWh1R2pFMUhDdGd4eTNpdGJ6bUJ1X2dKSDY4VS1JVWxmYVhQZDdmMDNHUkNTYmFvUVBRVUVDQzM4Y2ppby1oV2RST1lwZFZaRzlqaEtkb3JQeTJobTQ0WXNRUDYzbG1iZzF5X1laQQ?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Identity theft, AI-written scams put APAC shoppers on guard: report",
+      "source": "marketech apac",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHNwX19EMnBxNDJFMDIwdURVV3R3OTVDaGJjZm9vczJES19RSDZPeW84NWRxNjhxdXVrQ3FtdkRkY1pSMVNMX0dUaE8xYV9oRDFzMm93Nm03eWVQeWhsUzVHOUhicWRpMnVtZmpDVml1dTZFaWNsQzllRjRHWHZQNHFEQVo4OHRXZ09sYTRwWHdlWi1IU1dDTA?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "New AI alliance targets payment fraud and financial crime in West Africa",
+      "source": "GhanaWeb",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS0trRFJJeEpqRmpiSXlJY2NXbTg1MUZ6MkViM09RYXRLaGtiRnNaNjdkYWNlVkQ4MHpfT3M3cENfcV9yMUhLbGRRbWZNVHcyQVA5VXBLTFZPX3E3RGhlWU1OWjVSaTdlOU5jNjB0bkRQS2htWGVEX2RYeUZmd1NGLXNjM2tsZHB5b3RpY2tOaUhNRGd5MWM3SnFleVVlSWlBa2NyUnMzdUdSUWhzLTFkVk91bHhqWXJRd0JaNm5WZEJIZFVaMGZPZmlLVE1VUHZ6aFE?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "AI Companies Expose Russian Recruitment Scam Using Artificial Intelligence",
+      "source": "News Mobile",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQajhxNHFFdzR0UjJkeUNPREJmVEFaYVJCOWtoMlZ4WXhuNG84WVpJWmZoX3diZ1hURUoyWVVFbG95RGVfVk5TN05XcXdlNVU1YmNZcUlmcjZCU3RlTS1vcTMyOExEMjRxMUJrMXF2enB5TlJQTHhZdzlQNW83QmtfNXRLdUJvVTA4anpFQkdFdk1YczdKZHkyQkJzRF9xcEVDX2pDal9DN19sWXlPRVVyaFJtdUk3aDQ?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Open Banking fraud falls to GBP £543 as scams evolve",
+      "source": "IT Brief UK",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcDkxczZmcjBrTlVDc1dmT1oxQ2ZuQm5wODBSQnhmMFZ4RG9uWVBCRHVnX1pobzBiLTk2R0NxbmI2SHE3ZUJxSDVVd2gxOFVIOHY2OFpFSF9tTmpTX01QZlZ5ZW9fdmpIaFduaGE3cTJIUGgtYmkwdTNrRzd4NXJMbkVvdzlZZw?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Push Payment Fraud: CBN Draft Promises Victims Refunds In 16 Days - Brand Spur",
+      "source": "Brand Spur",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2YVVrR2FyZ0ZCbkNlaWZ4Q2t1TU9STU5TcWJ5bTlSMERPbi1TUmw3bWpPTlhOdmFhZjUzMmdnV2J1RnM4UE1MZG9yTmJtVHNrQW1BRXJ0MEQ1QVZkVHpRTnRzZHlNSW9IeXlPNURoLVcwb0xxRllWeDJycmnSAYIBQVVfeXFMUEFlNWZDZ3dNdGJwQ013a001S1RuTXVDYnlnaXM0Nkl5T0xBNjMzV1Zrb19NTXhBb3QzeGtRMERWNmhfaDJYOHpCcE5sOC1wMWNuZUlETlRXcGt0ZUpYT3oxSkhhQnNlMW9LbVVYeFZEZndjTGtqY1hxVVgxdWxWWVNSdw?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Mollie’s Proprietary AI Model Delivers 27% Improvement in Payment Fraud Detection",
+      "source": "Payments Industry Intelligence",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2htYWgyYVRnT1BHSV92YnpzRE8yUWxQTDFjSFdqbUEwVDZNbDNkaGppVUVuY3hBaGt3SXg0Qm9DbHdlZ2JobUQ4MVVWa05xWXpiWHRJZ2wzQW1mR1NqU3NUcmdEbVQ5M1hYdndRLWVCM3dsWXdXX18wMzI5NzNISE9ienRIT2VZak9hOGgwb1pDRFdZRTRmdW9wbw?oc=5",
+      "topic": "Payment fraud"
+    },
     {
       "title": "Conduit Security Secures Growth Investment to Combat Rising Wire Fraud in Alternative Investments",
       "source": "FF News",
@@ -10,66 +66,10 @@
       "topic": "Scams & financial crime"
     },
     {
-      "title": "Account takeover passes fake identities as top financial fraud, Alloy finds",
-      "source": "PPC Land",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHlkMFJYMGdKRGYwS1JJMVVrVnpTSHhyQUNueGNlSVVTR2t5bHhxYnRPSVU5dG1ja2pJbDl2SWkyWmlKa3QtUF9YS0JrTEVFTUF6UXpYNWROdkJIbzRWLUt2QXdnbzE4bGw1SUl2cU5uVjlTRTVodDFHbDJ1R3Uwa1kxUTJWakVIdEYzdGFCWTV2X3hEcmdZ?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Salem Lakes residents seek transparency after $1.3 million phishing scam",
-      "source": "TMJ4 News",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZEcydjlFc3dGY3FPbjdteUFzYWFtQzUwcS1TbHdhQlpyRkRsMy1Vb1BST0F0cW5hc2VVUWxQczBkSjZQaXF6WVBrcV85UzFjQ1hSaHU3S1FDSW1DZGlWZDl4Q2ZvaVh2dzVkLWxZd1FUWXNscHB0cG9aZHp4VVpTb2FzUUlIU21uaEFZOXd0UEh3cXFHQWh3ZVZ3WUVBd05DcnN2VHR3ejdKTklVa3JNX2Z6WFJWc0tTN2xESU1iNFp0RGhqMUJndnNYSHNqR3c3UFZfME9icw?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
-      "title": "Researchers Say They've Used AI to Identify Evidence of Errors — and Possibly Scientific Fraud — in Hundreds of Published Research Papers",
-      "source": "Futurism",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRXd5X3B1bnpUSlFMbW5HTWM1cDZ0N2FuMHBtd1ZxeXo3ZWFWeWlRS0w5ZEpkMVE4LTVfZFFCQVI5MFZmNjEta3FiM3E5MGFVRmZxYThOOUhMREpQLTVPcWQtelBMWHJKVzIxT1JsQVJSVmVvbXZmMXR1QTBzUmxYd3dCTktxbE1yU3o2NTRR?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "AI Has Moved Payment Fraud Upstream. Banks Need to Move With It.",
-      "source": "Unite.AI",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wcllyWnh3TFRDMWxDOVUzVWJ5blhrNG1PYmRPN2paUTlUY0FnQnBSSVRxYkRudk9SUGEtc1I3WFBsNDJGZUlEZTEyenVkVG5Md0pnVGJINGRfYUd2UHMzMl91UXdYQVQzU2lzZVZmS0RnZWRFZkE4?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "How Russian recruitment scam used AI, social media to lure men into Ukraine war",
-      "source": "The Indian Express",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeURoaG02a2JkaHpmQUtpT2tDQWJ1amNCWEU2NHR4YU1QdWV6bHpPeXlfUnJZdU9Yb1pkenhoYkdyNTY4akh5VTdlc3lmU0RDLVB5d1pUNFM5SFBXeUlTQjdxTnRldWJHNDlIUV9WODIyc0JYUkh6aWstYzZEQWdPTzB4dGU3UjR0LXRiNkVKVzNFVDRNdXhGVkdqemx2OUZyLTFqV2xveExFOVh2NlgyQkZNNnNaU3FHaFRkclFSMTZyQ21yQUHSAcwBQVVfeXFMTUVodDRkUTJXbE56aXRlMGdhMzNHNV9ZNTJLc21tUUR3Y0pObmtVb1JDTUUxUTlGR2prUlo2RExwWUFhMDZUSkhqUWg3MXBKeGVVcGhvNlRibkRTa2VBeFJMQXVnYTV2ZU0zTV9hYnFFZ3RZbzl5QTZrX0tYV0h6VUdJSmROOFRwUjFxQ1Z2RjY1VENmang5M0Fmb2dnVmZJMFE1WEdxckczbEhxanROaGRWTTdqTjVZYlpSUzdKbk1pMzltZzZoenpBaW9m?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "Recieving Overdue Bills for Millions of Won Without Signing Up? Identity Theft Used to Open Telecom Accounts",
-      "source": "SBS 뉴스",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UUW9GTXJXTjBaWUNaUHBrM0RDaFpDVXdGWTVCOG13NnpKLUVLVkRjTE9ERFA3YW5XajRGdktUTTh0U1h0Q2d3S0dTTEEteGFYb29CMHZkcFhROF9Vd1FCODZ1TnlYUktraVBNQnhR0gFmQVVfeXFMTUZwYVFmTXpwSmlLdkVzZnF4NUt6NGxQT3YtcFNRRzNCZ1NWNVV0MlZKdzl3TTRzMUY5U1pKSFkwYmo2amdydkxJQW1ralVBY1dwbURPZWVzTVcwQ3h6cU90SVNWNUhR?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash",
-      "source": "Reuters",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUC04QWRCSG5DakhqMTctV1BLbWRSQzBtdE1OamNYQzJmWnpqWmp4MlVLRHR4Z1VqNVc4VEp4VFlfbWhSdnhuc2RjcEV6a2RodXU0aTV3c21sQmg2Smw1OExGWFRaUHhoN3h2MGRqVGg5WlRzUjhQeTU1dUcyLVZlTlhXdDFZUjJLWm9pYUhaNTJCeTJNOF9uTk9ieEJlU0d3?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Six Controllers Fired for Time Card Fraud",
-      "source": "AvBrief.com",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1clRwNGNhSHExVl9qRGRwQWNDS1cxR0ViZjlJNnQwUzJwLXByTVlVR3ZfTElaUEU3ci15c3RQTlFINDZVemtpMnpHR1NDMTNrLXlyWFZuMlJPVVhIRVlkbGJXWmp6YW1GcjF1Y0gtTQ?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Chargeback Management Software Market to Reach USD 7,638.1 Million by 2033 at 14.1% CAGR | Metastat Insights",
-      "source": "openPR.com",
+      "title": "Management - The Christmas chargeback trap",
+      "source": "Business Reporter",
       "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWEgwejFWVlFMV0dZOHItbGNuN2FuZ0x0dV9mTUtUVkwtRlJmZnZERW5YNmZKUXp2akdFRFpxVEZUaTZoMUExXzVmMlFkR2tTbEFodHFXdnpCZHd3Y1Q0SnpZYi1fcExQWEdhZzE4aTNVWHZhS1VaaW1fOUtCSVJ5Z2FUTl9QNHlkWXZEOGRjUENDSnJVbHJSaWxB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcHoxWW91SGNkcXBSSm5PU1hfb1E0RmFXeU1LejlHYmxtTHVqc2RNOXgwbWkzRDdBX0lKbmhzeld3Z3hIN3VacFowQ19oN21aaEpzVHhBdElMSmpTalNyb0JBTkppTmJoRmtTX3I0Y0xoT3dZdUszcjd4M2R4THdaUERn?oc=5",
       "topic": "Chargebacks"
     },
     {
