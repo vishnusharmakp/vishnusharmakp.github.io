@@ -1,27 +1,41 @@
 {
-  "updated": "2026-12-18T17:46:31+00:00",
+  "updated": "2026-12-19T17:13:31+00:00",
   "source": "Google News RSS",
   "items": [
     {
-      "title": "EVS Launches AssureFaceMatch to Help Prevent Account Takeover Through Biometric Authentication",
-      "source": "PR Newswire",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRDF0OFh6dnU1RUk2NExaQzRPaElVRnRRR1g2ZHZWdUlTZDZheEZsVldwRGpnVml6RzllNWc4SmY0dTF4TWs0ZnpocHA5d2Z4cmtCWlZHelNVTzR5RFBXWWF3QlQ3MmRnZFhJTUUyS2NsMmc0SUNoMElYZ0hSODIyV2EwSC0yVG1mTHRtMVI0a3gxZk0tSVNHS0FPQjZ4Y2tfSkV6bWZpbTZ6SEZmdndSTzg1c3lwTTFJWFBpLTlrMkQ5b0xRYzNFeWxmOHZPQi05NDZiTmZ1Q1hBZkx0am44QlRJQUU?oc=5",
+      "title": "That harmless-looking alert could be a sign of identity theft",
+      "source": "Fox News",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV3pFU2dHWEpFQ3JaNVpmdkJJOE52Z0NBRnVtZjlCMlhWZDJuLWtVZXV2eEJuUjRMZEdPd3BWc3pRVkowTVhQM0tfZzdHQ3hEaXdUS05lczM1X3I0NkRYYUR3eG55Y3l0dkI0V1pUcFlwVDM2S1dncEktdjJCbHdUR0NiSng0MWvSAYwBQVVfeXFMTjhWTThiYVhLRDVURnk0emZRNDdqb0V4eUlNZlNsUFRSaDljTWNuV0NUaDgtNnJacWlZTWxjV1BxZzNQUjEyeE9tNi1OaDhIcmc5X28xalFTNjhXdjNtMjJUNlBnSXd2S2pIdG5RMENwaDJvRUFBczdXcU1YTWVnWHFsX2Jkb2gtZjF6MmI?oc=5",
       "topic": "Identity & ATO"
     },
     {
-      "title": "DATCP shares identity theft prevention tips for holiday season",
-      "source": "Tomahawk Leader",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWNvOG44c3BId2JRRjh3OU16R2t4c2diNW5JUGtEQlFOOHc0cDlPOHcwb3BvMUZ2TG9ULUxObER0VTJDbXV4cVpVS19DSlJDVXY2YmZ6SGtBOEF2TE9kWU5QY2lqTDBpbEoyN044b2EwX1pOdTFBbGhEcXJKNENVTmk0YlRCd0VYX3ZpZlpiQXRKYVFyRnQydTVXbGtETkQ5blBVeDN1NnpmQTdo?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Lucas Mirtl found guilty of wire fraud in Lawrence brothers trial",
-      "source": "NBC Sports",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbWlfS29wYkczdHFCZC1Wcncyb2p2V09UZkZ0dElpc1Jrcm5fLTZJMGtrLThEcUhXanJPVTVRMlQxRDRQNjZrbU9PQjUtMnBXVFJETjREazRJWHJpNmZtU01Ob0NxUXlmeEJaMk8wTUp5QVpObFlfUFM0S3ZNb0NyNHNxeG5sRVFfeWNSMGlQQm9DRXlxcHMtZUxfRFVYMHJ4dUwzdVBQQ3lJamw1Tmc?oc=5",
+      "title": "US Soldier Convicted of Wire Fraud in Case Involving Polymarket Bets on Maduro’s Ouster in Venezuela",
+      "source": "Military.com",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXVnMzBQX1Z2bWJtWVZvQmUza3E0blYzbWhGZ2RoT3VkWjd0dVJpajZLc2ozQW9uejBHQW9CWWhSeEZGRFdVMUlMNG92b1Z2SmdaTTRlX0JzZ25ELUk4WlR4T2dTRDVOclZPWWVlNEhJQ1Z4YXRSLWpXLUpZVVl5YTJqTkJnMDM5X09vZFlaZjNIU00yQUZaeEFyNUo4eTZVVVNfWnd3UGRMNEQ4T2RLanZnYWNiTXNaMzl4ZS1VWHdGbHQwRmV2M2t0Yw?oc=5",
       "topic": "Scams & financial crime"
+    },
+    {
+      "title": "Soldier Who Bet on Maduro’s Capture Convicted of Wire Fraud, Acquitted on Four Counts",
+      "source": "International Business Times",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4QW40NDN5UTJFM05TOFdSQmNjV0c0VUcwQk1zS2k5SGc2dGxkNmF5b3pvQzRYVWdoY2ZKQWlWam5tR2wyc3lBZ1JOM012ejM2TExyUG1YQWZXREdtOTVtMVMxVlVFUzVYSXkxeVVEaDRLOGJM?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "$5,800 chargeback delayed his StubHub refund",
+      "source": "MoneyWise.com",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblJ4bmJmR1lQenNSZ2dMV2N4WWpMc1g4bXhtOHMwNm5CR29XR3p3QUNVYTZtXzFmbzlCSXprYWJfRlk1QUVGaC1KS3BDTjdQbS1mbllzNWZEdjFTaXlfejduUEdFdUxndk9ITHRIVWdQTk42Sk5VSTNzT0QwaVFoa3lhUFktVGU2cnJQa05oY3Q1Yjhud2ViWVhR?oc=5",
+      "topic": "Chargebacks"
+    },
+    {
+      "title": "Deepfake fraud surges 203% in Morocco despite sharp decline in overall identity fraud",
+      "source": "HESPRESS English - Morocco News",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXc4bkpJQmVBNWtpNTBVdUQ2anFDMDFnRV9KcTRwOWJINW1rcnhEYVJIVldFcEQ0NWhDMUt2WUQyeEllekczQTdQcmhYdVZTTkxia29TZGRqM1ZOVnppQ1paYzE1UW53U2VtRG5JWG80SG1UVktBUW12c1NmMFloaHRXei1JaHJQVVpUNlBuS0NiZjByT0I4b3J3MUplSzM2SExva0VjaGJyeDUxTldIQnhVelk5TkRwZXFpMg?oc=5",
+      "topic": "Identity & ATO"
     },
     {
       "title": "Stopping Automated Card Testing and Virtual-Gifting Chargebacks in Digital Platforms: A Layered Security Architecture",
@@ -31,10 +45,10 @@
       "topic": "Chargebacks"
     },
     {
-      "title": "Buyers Brokers Only Warns Greater Boston Homebuyers About Increasingly Sophisticated Real Estate Scams",
-      "source": "The Detroit News",
+      "title": "Singapore Fintech Festival 2026: IDWise's Baha Arab on GenAI Fraud and Trust",
+      "source": "FF News",
       "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYWQtcnNQeG9DX212X0hPVHh6N3lMRWlmMVhsYVgxejhzU0ZkNWJEaW5FZm55RjE3TVpWNG1FVnlKcmJjTldvYVh4OFVEZEtWemNmVGdoMzJERTBEOXB3YkZidmpFV0RmbnJpdTUzMjFidktrLWtzM2VMa1VSRl9rM2wzV3NZMlV1V2JKY2tNWDEzUTB4TWh0MXZJYmF5eGtjY2NSQmNQX01HaGtmcmVSc2QtMFhyZXotdVpoUGhuTFRCNGNDb1ZZOG9ocUxjTlNHQ2Y3Q0x3cERLVEdPZ3VkZFBwRi0yOFlJQm5yQ3dIZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGhUNXhJQU9WUUVtVFhlOF9sZ3hTYUViUWdzMW9DZk1HWE12TTdiYnJBSXNqOWI1WFgyd3RuVXkzVEZ6TnhEcDc2OW1RTHdYSzFiVzVRZFhnWnpGZE5neUROU0hXRi1iZmFrbmtNbjlDUEI0TUlUWGQ0T0JoR1lRY24tM19qTFJ3YlFsaXl0VGJJTWswd2NXNXBMNDdDcWhLRlE?oc=5",
       "topic": "Data & AI"
     },
     {
@@ -70,20 +84,6 @@
       "source": "Legal 500",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVTNpRmh2dk14Nk40ZVFxU1czcnRkTHR3VUVYR2pMT1BnbDdaLTR3X0dYR1pia29YbzFmUzJTVWZPLXNBZTlZSDJWZ2NYenhMbFBNVjNNb0U5NG95TTBkdm9TRHJCUzV4MWlRUGpiQWVhRUtQN3JUajBKQTlwTHAtUThMdDNWM1JzU3dUWDJpNkhMMmRWWnUtelhfd2ZZWmtQSGxmZHVYTUVPMlFDeWlxeTBUdUxwMmNkTi1iNW9qRnBZbjZHQWJrcHVTSDZjZk5GUGdfNTlOTU5KMlplN2FScENKYTlJRndqSUVzbnF4cVNDeWYxajJNWC1IcnkxdGpnOWw1Qk5R?oc=5",
-      "topic": "Chargebacks"
-    },
-    {
-      "title": "Calif. Trader Cops To Wire Fraud In $43M Ponzi-Like Scheme",
-      "source": "Law360",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNzBMeTJuN0k3djQ1ZnZVbFZ1MTc1YzhodzBRVFU2V1ZSNnl5YW1UcUVOMWdqa0VvWWFFcE1SZXJVT2M1eS1qLVp4R0Faak4tWVROcG5FVW1TX2RvWHJJU3M2VnpCZWZ3YWtHUjRWQzNvRlhiMmtXVXVsMURCWnBJZDhVVmF3ZkJWcVBiR25SdUNYQVBrSEMxU25aSHLSAVZBVV95cUxPeHV5b2gtYnFqeERGR0Y5dUtqZWtDV25TaE1GTzhpV2JUdWR6V2JJdkN3Unpfb19yVUVOOFV5Wlh4dTZPVktOZzJMOERqeVhnUDhqX3FGUQ?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
-      "title": "Paystack and Flutterwave chargeback deadlines",
-      "source": "TheRadar",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb3M4MEFtcTQ4a0dJbVFZNnBtRjVkVUsxX3dqNTlVVGpoX1pQaWhIc0k3SXZfU0lzeTMybEkySEdiT2g1amJ6VkMzNGcyX0x3WDB0UXdJR0F0Uk1ST0RHMmhBekFqTGVWN19zTUVKczBhWnROSkN0QzJiMlJ3cE1UVUF5N3dBVEQ1N3ZBZ25NVFl4NV9aMXkzQUlkN2poRmZlWFNoUGF3cE9RbmpiZGltYmtOcjY?oc=5",
       "topic": "Chargebacks"
     }
   ]
