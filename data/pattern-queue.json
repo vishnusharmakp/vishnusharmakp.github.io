@@ -1,29 +1,6 @@
 {
   "queue": [
     {
-      "id": "triangulation-fraud",
-      "title": "Triangulation fraud",
-      "what": "Triangulation fraud is a three-way scheme where a fraudster sells goods at a discount on a marketplace, then buys them from a real retailer with stolen card details and ships them to the genuine buyer. The buyer gets their item, the fraudster keeps the buyer's payment, and the retailer later takes the chargeback when the real cardholder disputes the charge.",
-      "redFlags": [
-        "Orders where the billing name and the shipping name and address don't match",
-        "Popular, easy-to-resell items such as electronics bought at full price with expedited shipping",
-        "The same shipping address receiving orders paid with many different cards",
-        "Marketplace listings priced far below retail for new, in-demand products"
-      ],
-      "protect": [
-        "Be cautious of marketplace listings priced far below retail, especially for new electronics.",
-        "Pay through the marketplace's own checkout so you keep its buyer protection.",
-        "If an item arrives from a different retailer than the seller you paid, contact the marketplace.",
-        "Check your card statements for purchases shipped to addresses you don't know."
-      ],
-      "detect": [
-        "Compare billing and shipping identities and flag mismatches combined with high-risk items",
-        "Link orders that share shipping addresses, emails, or devices across different cards",
-        "Score orders higher when a new account uses expedited shipping on resellable goods",
-        "Feed confirmed chargebacks back into rules to catch repeat shipping addresses early"
-      ]
-    },
-    {
       "id": "refund-fraud",
       "title": "Refund fraud",
       "what": "Refund fraud is when someone gets money back for an order they shouldn't, for example by claiming an item never arrived, returning an empty box or a different item, or using a paid refund service that manipulates customer support. It often rises after the holidays when return volume is high and teams are stretched.",
