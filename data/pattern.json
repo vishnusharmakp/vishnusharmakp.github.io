@@ -1,29 +1,34 @@
 {
   "current": {
-    "id": "card-testing-2026-12-15",
-    "title": "Card testing",
-    "what": "Card testing is when fraudsters run stolen card numbers through small online purchases or authorizations to find out which ones still work. The valid cards are then used for larger purchases or sold, and the testing itself can create chargebacks, processing fees, and declined-transaction noise for merchants.",
+    "id": "triangulation-fraud-2026-12-21",
+    "title": "Triangulation fraud",
+    "what": "Triangulation fraud is a three-way scheme where a fraudster sells goods at a discount on a marketplace, then buys them from a real retailer with stolen card details and ships them to the genuine buyer. The buyer gets their item, the fraudster keeps the buyer's payment, and the retailer later takes the chargeback when the real cardholder disputes the charge.",
     "redFlags": [
-      "Many small authorizations or $0 or $1 checks in a short window",
-      "High decline rates with mismatched CVV, ZIP, or expiration dates",
-      "Sequential or similar card numbers tried from the same device, IP, or session",
-      "A sudden spike in guest checkouts or donation-page payments at odd hours"
+      "Orders where the billing name and the shipping name and address don't match",
+      "Popular, easy-to-resell items such as electronics bought at full price with expedited shipping",
+      "The same shipping address receiving orders paid with many different cards",
+      "Marketplace listings priced far below retail for new, in-demand products"
     ],
     "protect": [
-      "Check your statements for small charges you don't recognize. They can be a sign your card is being tested.",
-      "Turn on transaction alerts in your banking app so you see every charge as it happens.",
-      "Report unfamiliar charges to your card issuer, even small ones, and ask for a replacement card.",
-      "Use virtual card numbers for one-off online purchases if your bank offers them."
+      "Be cautious of marketplace listings priced far below retail, especially for new electronics.",
+      "Pay through the marketplace's own checkout so you keep its buyer protection.",
+      "If an item arrives from a different retailer than the seller you paid, contact the marketplace.",
+      "Check your card statements for purchases shipped to addresses you don't know."
     ],
     "detect": [
-      "Measure authorization velocity per device, IP, and session, and alert on bursts of attempts",
-      "Track decline rates by reason code and flag sudden increases in CVV or AVS mismatches",
-      "Look for many distinct cards tried from one device fingerprint or one checkout session",
-      "Watch low-value, high-volume traffic on pages that accept payments without login"
+      "Compare billing and shipping identities and flag mismatches combined with high-risk items",
+      "Link orders that share shipping addresses, emails, or devices across different cards",
+      "Score orders higher when a new account uses expedited shipping on resellable goods",
+      "Feed confirmed chargebacks back into rules to catch repeat shipping addresses early"
     ],
-    "date": "2026-12-15"
+    "date": "2026-12-21"
   },
   "past": [
+    {
+      "id": "card-testing-2026-12-15",
+      "title": "Card testing",
+      "date": "2026-12-15"
+    },
     {
       "id": "gift-card-scams-2026-12-08",
       "title": "Gift card scams",
