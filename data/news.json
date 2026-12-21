@@ -1,48 +1,83 @@
 {
-  "updated": "2026-12-20T17:26:16+00:00",
+  "updated": "2026-12-21T21:12:02+00:00",
   "source": "Google News RSS",
   "items": [
     {
-      "title": "Chargebacks: The case for coordination",
-      "source": "Mastercard",
-      "date": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbDdpaGNRRVIxZ2VzbnMwSDlUNHdSSUgyZGw3R3A3TWNmTldmT0FWMjB6WU5CSjVOdTNVb1E2dy1OMkROZWVVbG80ejZzUkpJakk0Mkp2UUp0aW1EWFNOWlZoUUlzbnhpLWxBYnhQZzktOG80N2k1YUtVLThSMmV6ZWQ5Uy16aE1mVTJvZ19TOW9CcjBla1hvUHg5eHZReDBwNWpUbzQ1X0s?oc=5",
-      "topic": "Chargebacks"
-    },
-    {
-      "title": "Identity Theft Prevention During the Holiday Season",
-      "source": "KFIZ",
-      "date": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pR3pGdVp4cjA5UkM5X1hCcUhRLWdiVTE5a190QUtzZVZjbWkxSHhLdU5DaGcycG1tTjB6cnhGM0xsZFVkSHp2ZmV2cWlwWkloSkhObUJxTUEzamR4akRoemRBV3lDU3VENnJtTnB5Y0FFbGRRNnJjLQ?oc=5",
+      "title": "FinCEN Reports Identity Fraud Doubled Since 2019 to Hit $243 Billion",
+      "source": "PYMNTS.com",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSTNhcTgzdEUxdWt2VFNzam1kdnNGRW9aRUZVdFFEZWpybTdRb3NQS01hR3ZvaHFtdUlZbDZQRUR2TVc1bGJ6bXp1REQ4dG1hMnZJRERERjB6VWxsQzgxS01mSVA4aVotSXB1UTdKb3g2TEtHbnkwbldNUjVHTFZRUTRPU1RPR3U3UGc1VWt5dEZkbmNoWTRaM0ROclNJT2FjQ0Q3WnFNRHlTZmQ0dVgzcjhvNTU0V25iUEoxcHlRVnQ0anJjTHc?oc=5",
       "topic": "Identity & ATO"
     },
     {
-      "title": "Warning: Critical Keycloak Authentication Bypass Leading to Account Takeover (CVE-2026-127227, CVSS 9.6), Patch Immediately!",
-      "source": "CCB Belgium",
-      "date": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdjJNYjh2TDR6Z0docXhISXJTa1NUR29zNEN4R3F2dVR0RDFBTmxyRGNoOXFVZG5OSlhfLWpQV2NmYy1STjNDa3NsVFc2Nkw0VllvVmllVHRHRlV4TnVLYUljMW92VWJEMjZ6WEwzeWpJVUxvOXRVcXh6TnQ1SXFpSXlTOXBBT3N4QUplNXhRbEJ4Y0cza1hET0UzVUpxTmJiQ3F0VDhrV0RobzBsc0VTWEFHU0JUSGIzcm9Vb3Q2Yw?oc=5",
+      "title": "Expecting a Christmas DHL delivery? Make sure you aren't falling victim to this devious phishing scam",
+      "source": "TechRadar",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZVMzUDFwSk9UeVUtd1dRbW9RV1hZb0gzOHFKWDNwVVg2U2phRmJGZGxCaWNnUDZvazYzTmJLVGFyY2F0VkFjdi1FWVlGcmw2OG1ZcUlyNFczdnNOMVZiNUlVWFV2TmxVWE9aS0V5eE5Fbi1SZDVNY1k4eW56bHJFZnBSclpWMU51ZlRCZnM5ZF9EM2N0MkYyMl84WmtqNlNCQUR6TmM0WDNVN1dZOGc4NkdjME4yVzlYcFItVEFxMGplMHVLMno1OXlQUGZ0a0JEZWJfNQ?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "Soldier Convicted of Wire Fraud Over Maduro Polymarket Bets",
+      "source": "DeFi Rate",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHTVNuY2x4MHBQMjVQQXBWNXpiaUUtS29JNlJnSGdudmZXZGRfX2w3S0Q3UHprQzRyb1QzcEh2STdacDZUOHQyTno2Q2FaU2toMlRoWWFqTlV3UVJ5dzBoNWY2dGlFcVltWXRDTk1wYw?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "Banks Face $25 Billion Account Takeover Threat as Identity Risks Grow",
+      "source": "PYMNTS.com",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQzRmVjUyc18wZ3dLUDJMMUFfX1MyRVdQMVhVY0hEQzNlUEJ1TTl2SDlCNXFzRWVSSFc5VUpBdVF0YkNlXzRoYkFvT1NJMkpjMXNGcURGc3F5QVNjeTJPN3pBekRfcDBLamQ4eFdqU2VwLUVRWURpWWZzbzhaQmExTkh3MUFpQWhPbnBkMUV1ZFp2dEZFaTFKUVZ2cnM3cERoaDZMUnZKWFE4MjZBLUFHRkh0VFY5QQ?oc=5",
       "topic": "Identity & ATO"
     },
     {
-      "title": "Army sergeant Gannon Ken Van Dyke convicted of wire fraud over Polymarket Maduro bets",
-      "source": "Crypto Briefing",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IUUhHaG9oVHJ4dEt0MmZIU0w3dUFnQVB4VjF2VEMzZG1rVW8yUUozajFlR1hNRk8wMXRBTkJsTEExQ21Ld3dkZXZFX3ZZN3dNSEI2ZXFUUHhTVG1UQ2JpTmc2MzZydUkyWmN1N3NzbENVQ1Q0NlJj?oc=5",
+      "title": "Identity fraud damaged her credit in 2023 — she’s still fighting to fix it",
+      "source": "CBC",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZzVuRGlGcmtkU3JqeGE1LWx2N21IUkdzX2lVOVdSeWpmdFp4WXNRMEFkWnctbUdPQ0J4eS1QdkJXb3dqU1ZieVdhVy1pRmk4U0tzV0tGbTlCUUtocnhPWm1hN3c1anJ3WVdVbGRWN3FwVkl5SFpwaFNuRG96NGJkbzh6NVJCdw?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "New EU Rules Shift Payment Fraud Liability to Banks",
+      "source": "PaymentsJournal",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOGwwUmY3RWJHckRVd0tWVnY5V1JfdG1JWGRuQ1VLWHZWWlVLckJIVW1mLWZwSHRrX1RxbGxzVEtXeXdRal9XbFdhR0hNc0txeHdnV01zQVZuS1JRX0Z1LVptR3dhRnF5NWp6XzMxeXNXUjdlR0FSM2VLZ3ZKYzBJMElNbTdfWVh1cVp2d9IBkgFBVV95cUxNTDh1QnhKUHcxYzFHcGxJekRwcnFwa3NFZ3RuSDl6anJPS3RNN1hEQnk5b0VSenc1ZUZIWG10ZWJLVGU3dzltcTB2TnJKbXJ1cURCV1U1LXFxZGNyYmJMUmZHaTZqZDVfS2hEV3V1em01emJVUGJhM2twYVItRVlDMkpqR0ctQkppNFRJTVRVcDBTUQ?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Jury Convicts Army Soldier of Wire Fraud in Polymarket Maduro Betting Case",
+      "source": "unchainedcrypto.com",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzE2NFVnRGZRTUdfUkVwTG9meFNBZmphRVVDVy1XOWxCc3JuMHgzcnJDSVZVRGNRd1hpdl9GanJkQURUYmZnTEhOV0tKZTlkOWQ5Ujc1RGxRZUNTd3ZLNzlXczFBTnk1ZGpPSlh0ZWd4a0ttVWpPY0NGVjZBNEc4amFsa0hkU0R0OGlTS1JXWklLY1dRdXhUd0hFdkhUN0RXMzIyczBn?oc=5",
       "topic": "Scams & financial crime"
     },
     {
-      "title": "Soldier Convicted of Wire Fraud in Polymarket Case",
-      "source": "Oz Arab Media",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yRXJ4a2pvSC1qX2dTZ1cxUlBZNUFweERCNnFldWxoaGVGTUxNOHpvOFJOdTNQTzZDeXJpS2xqcjZYa3RYM2F3eGVZM3FfOFBTbWpQNFl5LUd1bjRiVHF0djNDTVJiVVNvbVViWlRnaXFpNjNTVjhQMmpxLW0?oc=5",
-      "topic": "Scams & financial crime"
+      "title": "VIDEO: Canadian broadcaster links Nigerian student to AI-powered crypto scam",
+      "source": "Punch Newspapers",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzMzNS1OSTFheE9SN29adkhua2d0dnZYc1NZMlBTczlqWGZMZ2s2WlNUS2g2M3E0RnVmSUtWQ1hoRVpvd003TGd3VThtaXFyU1RMM1F1d2VKblh2QklwZV9ocEZNWDVFdElHbG9VSi1MeGloSlRORkg4NExCNl9ZOXkydW5hbFVjUFZxM1Q5bXFSSjk5eGx3eFFvcHc?oc=5",
+      "topic": "Data & AI"
     },
     {
-      "title": "Florida man's $5,800 StubHub refund for canceled Aerosmith tickets took nearly 3 years after one chargeback mistake",
-      "source": "Yahoo Finance",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3lLbWdHYzNxeWppaDJsdmNiQVRZc2QxTDA0a3ZEa2V2ajFiN0UwRnViM053bFhNOUJLVmdYaUtEb2lRVExiYmlhenlqX3U2NUJoTHpLS0dTQ0puOVJvQ21iVVp0SWFLY3hpMlRaSTVGVkQwXzhfV2xxMkdiT3FMMjlKSW90cHFTS3JVdnp4c2w1aFZ4M2t2M3BB?oc=5",
-      "topic": "Chargebacks"
+      "title": "Payment Protection: The Hidden Operational Cost of Payment Fraud",
+      "source": "PYMNTS.com",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSThuMTgyUEtwV1BRV19lU3B6Y1k2bzQtczQtLURCSmxaeXIzNGtSRjd5Y3gzdWltNTZ5MW5ZdHBjSGVQVEd2WG9pbmdxYkxRRlBsVXFrbVFWNVNjVHNWVkZpOUJ3RGFxUS1hWmowSzRSbDdaWjhOLS1qTnZMMXREd3pDNEFieUlCYlJOMU01a0VnVm9DNkNDT255U1V2eDJEZVNVUzBB?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "D.C. Residents Report One-Cent Card Fraud Attempts Across Multiple Merchants amid Unverified Payment-System Concerns",
+      "source": "SSBCrack",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVg4MFVOWE5mZlQzVkhZUXAwZkgtTzBuSDZRYlh4TXlkbnc2V05NMV9PNERSVXh3UE1sV0VJNGtIb1VwZUJnYmFaeXVvYXFhbnRpVUdVRFltMllDRHpKYzJPUW83Rk5jWmFXNlhDLXp5Y0dFako4M2Y2Y1QtSTlCazhEclc2T0RvNUZtMkJkSXNNUW1LUTVRdVRZOWFwMDktVWxqdktGVDJ5WGd4ZW1KOUdjam1jYUFZQXFDSjBfaXhBaHhxcy1lam9MSHhUcndQNHRaWDY0SHktZw?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "AI Robert Plant scam goes viral on YouTube with more than 400,000 views in 2 days",
+      "source": "Led Zeppelin News",
+      "date": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMGJBOF93SnI0bk5tcUtuUnlLeEgtSGl1Q1l2WlJxTVhJajNOaXA2TmtaWTR1UVNOQy1WMEhjaGtTdmVKdFo5ekhkZEs2QnZsajZvYXZWLUFGbnJSN3lXb09GVVRQV0FoVWt6bmlhejhkNUVaLW9FTEdqVGkzTURYay1qOVVGQjg2dURlMXptTk12TEJfeEU1ZUpicWFjendMOEpnMnlRd2dQNXM0SVZaREpzS2M3Zw?oc=5",
+      "topic": "Data & AI"
     },
     {
       "title": "Singapore Fintech Festival 2026: IDWise's Baha Arab on GenAI Fraud and Trust",
@@ -50,41 +85,6 @@
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGhUNXhJQU9WUUVtVFhlOF9sZ3hTYUViUWdzMW9DZk1HWE12TTdiYnJBSXNqOWI1WFgyd3RuVXkzVEZ6TnhEcDc2OW1RTHdYSzFiVzVRZFhnWnpGZE5neUROU0hXRi1iZmFrbmtNbjlDUEI0TUlUWGQ0T0JoR1lRY24tM19qTFJ3YlFsaXl0VGJJTWswd2NXNXBMNDdDcWhLRlE?oc=5",
       "topic": "Data & AI"
-    },
-    {
-      "title": "Payment fraud cases jump by 33%, AIB reports shows",
-      "source": "RTE.ie",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlFGV2dMTW1uZjdvVzJTSDlDYlVwOVlCbC0tNFExTmVxUVluRGU4NTctLXhwRy1icG5lZVJRT1diVGozdW1La01NdHByT29iSE5WUnAyek4taVBuZFpNcTljRWVOSmNETUxQSUNNRURRX2x2cVRZdnFvRmREa1JRNjJ2Q1dXUFpmTzYyOV9mWUswMEh1emZZdEdCSTU1QTRzNWc?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Cross-border payment fraud: prevention techniques for global fintechs",
-      "source": "www.marketscreener.com",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONDE3YVladjRrTlMySEh6ZG9sNFZoTkplRTkyNUpaRldENkU4WjExX09Ma0lNZG1QcUtJNWloa1RqalZCVUpEd2FscTFmaXhoZ21jU2RtNnVhbmgzVW9XUUVmajFDQ0o2TWZSYlk5cTdqUms3SUhucXZ4bFBnQUtGMDhrQmNGQmNPLV9GOC1rYmdvMk5STG0wcUxvclpQV1k4R2VtbFhuemJPVlJpSEEycXp2TDhEckJTdjBhOTFn?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "New scam uses AI to impersonate victims through video calls",
-      "source": "radar.ph",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3JPa09seW1DRUpGUEozallTS3BuR0s2ZmE2S1VWWk8xdks1eUVod0hieEFoaTF6VVlsY0pTWTBlZGdZR0VNaDA4MGh5VTRUMHpRMlUzVUxlTGRBVE82aDdFM2U1TnhjcTdtUUY1NThOd0NMTjc2TmtlWXNHTmF2MFFMdw?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "Half the Card Fraud, 3% of the Spending: Australia’s Overseas Merchant Problem",
-      "source": "Kalkine",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY3haYmR4YkFHWEtYOW9lZndFeVdrSnhBUlAyYU1iZHRTQ1FUQXpUanhfZzFIN1l6c2U5TV8tZVNUMDVyM0haUTh0am4wYUZqdlotLXc1VXFaTER3WmtsM0FUaHIwRC1yNWdJMEU3dnN4bHdXR1VCeUZXQy10ZThiSEdWVmNIWGxpSzVTWHE2WTVvZFlaMlhXcVRJUmJCYkVYYUxNY19tanJFM2pjWl9sVmNn?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Chargebacks911 Settlement Highlights FTC And AG Scrutiny Of Chargeback Mitigation Practices",
-      "source": "Legal 500",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVTNpRmh2dk14Nk40ZVFxU1czcnRkTHR3VUVYR2pMT1BnbDdaLTR3X0dYR1pia29YbzFmUzJTVWZPLXNBZTlZSDJWZ2NYenhMbFBNVjNNb0U5NG95TTBkdm9TRHJCUzV4MWlRUGpiQWVhRUtQN3JUajBKQTlwTHAtUThMdDNWM1JzU3dUWDJpNkhMMmRWWnUtelhfd2ZZWmtQSGxmZHVYTUVPMlFDeWlxeTBUdUxwMmNkTi1iNW9qRnBZbjZHQWJrcHVTSDZjZk5GUGdfNTlOTU5KMlplN2FScENKYTlJRndqSUVzbnF4cVNDeWYxajJNWC1IcnkxdGpnOWw1Qk5R?oc=5",
-      "topic": "Chargebacks"
     }
   ]
 }
