@@ -1,89 +1,89 @@
 {
-  "updated": "2026-12-22T19:30:23+00:00",
+  "updated": "2026-12-23T19:11:53+00:00",
   "source": "Google News RSS",
   "items": [
     {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "source": "The Hacker News",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHE1WWE5a0Y1a1FtQzdsUUdHV1NBZ3plbThDZzFVdnJCemtERk11YnpnVXQ4T1Q1NGVKaDNIRWtyTnROdGF4UkNFUGdUMHFUUlp1UHR2ZFNHbm9oZGVHRldDQms1RlEtR1Z0czdpV2tCbkVRbF9WY3JGZHdBQ3dvSXF5VQ?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Veriff Identity Fraud Report 2027: The Rise of the Zombie Identity Economy",
-      "source": "FF News",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWnJyZlRGLTlFcWlraHhVVHVoM2pQX1FVOUpXVGpRN2hVVzBtR01TRW1UcXM2Z2czQ05maTFaYzJmS18wb045ZXNtRXlDakZncGU4Ry1hODlDRjgxaG41dXNtdGRjOURobi10ajB3aTQzVWZTanNOZ0E5azU3NlZOM0FYZXQwWmNEa2R3VW5uRmljRHVFZWdpdG5ra3I3eGoxOVhmZXI2d1pFMEtUQzFMSnZ2bw?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Think your paper shredder protects you from identity theft? AI might change that",
-      "source": "ConsumerAffairs",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU1ZlOFUzdVQ3X0RZMk9UOTlkY1BzQWU5Z0VhYTZwMzNOcFRPcG1FTDQ4VWJYcUMtbXo1NEc5a1pZVVA2Ulk1SlNpMVVLT0drcWRnekVleERUUzhBTjRaNGhuYlBraHJCdHV2R1I4b3NNYkFBdDJxcjB2VU9TVlBEWHcxelRQWHY4SW1KNk5VNm1Kd1N0NjFHTmVpN2F0SnBZWEo3ZFhuNGJzdm11ZWd3dURwZUVDTll6cUFXSzhvNFNZSzJsdVEw?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "UPI Frauds Explained: How to Protect Your Money From Digital Payment Fraud | Spotlight",
-      "source": "Firstpost",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcUQyMkhScFVlRmJBanF2bDBrR2pWQnFvQW9uUWlXaHp1OGZWUVJzNVhHVG1pTVRZWi0wdXpfNDNCZks5azFockJzaldfZkpKNHcxbkQ5ak1LTGF6Vlh1LXZxUFZyd0syU3RKMVQ3WmEzcGtpU1d1VGtLYUFLY2hLLVd0ZGNIX1VSRFJlQ291dHlKTWIyWHBhbmJSVl9sOF8wb2xpYVlicXo4Nm4xU2lfbDZpTVhscFhOcVQtNEktNy15NHFlbW05TlA4azZvVDMxRkU00gHYAUFVX3lxTE0yRUQyWGF3MXBLeWhHai11Z0dmeXNKX2JlQl9ObV8tNk5BUG0zbll4dTQzWlFHLWtNa1FHSEFOTVMwQzllRlE4bHRiZWE2cHJPZmwwWXBXdFhzSzNtZzNONGpnY3JSY0M0dlZLZldwLS1EaGlESS1hNGtzc1hKNU92cVRYY0kxa2ZfU0dOTnFkMGVuZEY2MjBWMGg5WUF1cDg0YVlQcWNPWjkwV0gzVjVvT3RqNkh1eGtLXzd3VDB6Rnc1UWJiSnJQUThYVVJ6Njd0ZWdxaTJjdg?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "AI tool helps merchants recover revenue lost to payment fraud",
-      "source": "Tech in Asia",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjk4dnpuZ1hscHNlVmt1UmFLLUU0T3JBNEJPUVgtci1MNllGX3o0Mm1LcjVaMU1RM0lxNERTS0hfREpOMUhTMVVzTUpsUTdueXZWVFVRVGc2WXNDRzc3eTM5N1dlazhJVFJsUjVHWGlrdGFsNU5ETEFDZmd6T2ktRVZaQTkwdjlKalNsMlpB?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Ecobank and Visa launch card tokenisation in Ghana to minimise payment fraud",
-      "source": "3News",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ETWpoTGNwRjdHaUZYRHpoUlpyN0VaTXRJRkU5UDc0OU84VFR4cklhVzVqYmpOTG9kRWw4anhlZE5RQmZCSlRTLWhLZkQ2RVcyQ1hBMmxMT080ZVEtY0M4cUZXMkZqV296ak5B?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Expecting a Christmas DHL delivery? Make sure you aren't falling victim to this devious phishing scam",
-      "source": "TechRadar",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZVMzUDFwSk9UeVUtd1dRbW9RV1hZb0gzOHFKWDNwVVg2U2phRmJGZGxCaWNnUDZvazYzTmJLVGFyY2F0VkFjdi1FWVlGcmw2OG1ZcUlyNFczdnNOMVZiNUlVWFV2TmxVWE9aS0V5eE5Fbi1SZDVNY1k4eW56bHJFZnBSclpWMU51ZlRCZnM5ZF9EM2N0MkYyMl84WmtqNlNCQUR6TmM0WDNVN1dZOGc4NkdjME4yVzlYcFItVEFxMGplMHVLMno1OXlQUGZ0a0JEZWJfNQ?oc=5",
+      "title": "Manhattan Jury Convicts Soldier Gannon Van Dyke of Wire Fraud Over $400,000 Polymarket Maduro Bets",
+      "source": "Bushwick Daily",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaXMtS09fQVJmaXloa3NHaXBpM1lGYVpaV2w1bTh5UnFWaHJkYWRFRFhRVUx4TzRBdlJvbkVYclZaZVdLT05tX1lacTFvR2RvS1BpT3prZ1dpc2k0SXAxSlAtT3R1STVJOU9nejNIa2xJM2pURWJNVkdDSEphMDZhTG9YRU92cV9aS2FiczZINko5OS1aOUp5ZnphbTRibTAzMGd5OThZbDlJcV82RHgzNUo2N24xSjgtc3ZiM29zQVpKWUx3?oc=5",
       "topic": "Scams & financial crime"
     },
     {
-      "title": "Soldier Convicted of Wire Fraud Over Maduro Polymarket Bets",
-      "source": "DeFi Rate",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHTVNuY2x4MHBQMjVQQXBWNXpiaUUtS29JNlJnSGdudmZXZGRfX2w3S0Q3UHprQzRyb1QzcEh2STdacDZUOHQyTno2Q2FaU2toMlRoWWFqTlV3UVJ5dzBoNWY2dGlFcVltWXRDTk1wYw?oc=5",
+      "title": "AI Has Made It Easier Than Ever For Romance Scammers To Fool Victims Out Of Hundreds Of Millions Of Dollars",
+      "source": "BroBible",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmRsRGJlaXlfVk5mZ19UMGRJbGlmR05MOHVHUk9EaFlTWnFBbVBuS2NTcWlXNDZ4cU1wTUFyM2R0R3lxVlhhTGRpUGhRcWkwNm9oM2xJQmV1Zy03Tmc3c1lzb3lUbC11cDd6Vk0tZFNJYU9MTTdxTzBBOFJzdVFsU1BrZkI2NnNsbVZ3Nk9UbEtTMF9DdXc?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Alberta offers $1M in identity theft protection following cybersecurity incident",
+      "source": "play 103.7",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3hRSEY2Mkd2LTBrQUYwc3F0bkFtOFFpTTJqbjVJZXhEUDhrWVlsU0MwU01yN0h0eC0zdWhCX01ueHpWeFljQ1JWOU9rUks3THU4NFBodGtGRkhxNmVZdFMtUl8teWt5RlB0RldnS0w4ZmE1cUEwcEN3ZlFBNHJLVEV6MXJ0UnBibEdETmFFMVRZVEg3VUV3TU1Od2YzQXl2cThvNDBMTEk0eE9UR0VGWTViZDF4dw?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Chargeback System: Merchants Pay, Shoppers Don't See Bill",
+      "source": "The Cryptonomist",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeThwc3ZHeGltclNfMDhvaWFvdmJGQnNZTE5NX2dfV0tLT0FvbDVUOHJpejktc1JHUFEweGRJb3oxZEtDdFZfMDc1Szl4Yzl6MFlIanEyWV9FTDBPbFlWM3ZSTldTaE5pbWtTcWJJMW1peFlUTmJNYWFPNnR2S1gzLVh3?oc=5",
+      "topic": "Chargebacks"
+    },
+    {
+      "title": "31% of older adults polled cite identity theft or data misuse",
+      "source": "News is My Business",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjRoa1hhVlhOZE9SZDFMMWhSUmtOeFd2YmhqeDJheWxIVjRvM3RRUVA4Q2t2am5mQ1d0T1BYaXhZcU8tbmtya1hsVWI2RGY3bjZYN1NFTGlOUDlNWUhtaGF4cVMxZHdXSHpLckZNYkt0X0EzTEhDS0hUQ2NsTFNGUE5LeHkyaXZaT2ZWUEN1TTNhckk?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Financial Fraud: New Digital Threats to Old Scams",
+      "source": "Telefónica",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRi0zTlVHcGtnUlc0SXlhWnhjb2ZuZG9DZFg5c1BfYWJnTmowNGVENFFjUXNfQzJ0U2QyQ3VicFJxazItYTluZGRKLWpVQnBQUEUteVBua2tKN2V1RUNfQkpwTkl1WFZVTU5NR25TV0VpV3RFX2NJMm10NTltLUhvVkRVUHNwSTdQUEV5RktxUlQ?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Wire Fraud Scams: How Boat Owners Can Protect Their Money",
+      "source": "Southern Boating & Yachting",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lb0FiNW5VYS1WbUQtc1lxeTlETE43Y1lLaEFTN1YxTExDNS01VS15UXgyMXRIZFR1emE2U0dTTHV5WmZGbzl0emRMNjE3M0oxcDRFX0hNczltNFdQQnhmVFpBZTVVZGl0ZEVIdzRRcDV0UFFlZ1Bv?oc=5",
       "topic": "Scams & financial crime"
     },
     {
-      "title": "Jury Convicts Army Soldier of Wire Fraud in Polymarket Maduro Betting Case",
-      "source": "unchainedcrypto.com",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzE2NFVnRGZRTUdfUkVwTG9meFNBZmphRVVDVy1XOWxCc3JuMHgzcnJDSVZVRGNRd1hpdl9GanJkQURUYmZnTEhOV0tKZTlkOWQ5Ujc1RGxRZUNTd3ZLNzlXczFBTnk1ZGpPSlh0ZWd4a0ttVWpPY0NGVjZBNEc4amFsa0hkU0R0OGlTS1JXWklLY1dRdXhUd0hFdkhUN0RXMzIyczBn?oc=5",
-      "topic": "Scams & financial crime"
+      "title": "How Credit Unions Can Spot & Defend Against Emerging Gift Card Fraud Schemes",
+      "source": "Credit Union Daily",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFJDMkNPeG5XSDZsU1ItQmhQN0ppbXhOeFNreS1BaklhZFA4MThIdWRNU0xJTktyVEFTMVM3eHZob1BmOWVCS2ljamZUMV9CMnBPSHZON3k1d0hVcEk4VFhGelJ3cHhaZjdrV3Yxbk8xUExVSldDVzE1aVdobEFpdlBmMC0xSC11WXV2LWN3UU8xaXItV3lVQ1R4djMzN28?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Credit card fraud concerns",
+      "source": "BNN Bloomberg",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY1UzYjZlenRZSzZDOENwTzFpMjVPRE9USHZwRTIwYUVtT3lUbW9IVmxGSE00Y2ZDcGVnUk1hZHVFWERiQ2taSk1PXzE3enZTamNRdVFtZjZTUE56S256cHpnVFVjbk95WDUzTk9VYzhzX0Mxb2FFZFVkSlhZN2t4Ty1Vbw?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Can suppliers turn retailer chargebacks into cash? | Opinion",
+      "source": "Home Accents Today",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3FKTFBrZFViODZDMXdlVDNhYkpsdHFvakx1VTJCd1BrRHh0ZlhMWjBwYm9zV3hyX092VURPWmhNUlR6ckxpbWYwczNtVmxZVjFxaktINnVIT2hNWU91UVRGbDUyWHg4UmpEUGZRYmlqVURwRmt0b0F6UVFUemhVdTBVeFpMZVdOSGg0UE1hTDZCN2xSMGUtSGVOWUh5bS1n?oc=5",
+      "topic": "Chargebacks"
+    },
+    {
+      "title": "Uzbekistan reports 33.1bn soums in card fraud losses in November",
+      "source": "UzDaily.uz",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVThCZ05DQlVtU2ZmQVlOWWU0dmdKc1VGOGcwWm5aS1phRWhEcFp4aU9YdGNYbERuUUxGLWJTNUlaS1BKUVhmSUFOZGlhRjlaLUNlWWE4bkVuTTh2TG54RHc3VEFiZzZ3UDlvOVBlY3l5ekhpbnJBTHlMTjVvRktzdXVSVVRoejRCRWpKVkVfZzVoRHNX?oc=5",
+      "topic": "Payment fraud"
     },
     {
       "title": "Chargebacks: The case for coordination",
       "source": "Mastercard",
       "date": "2026-12-20",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbDdpaGNRRVIxZ2VzbnMwSDlUNHdSSUgyZGw3R3A3TWNmTldmT0FWMjB6WU5CSjVOdTNVb1E2dy1OMkROZWVVbG80ejZzUkpJakk0Mkp2UUp0aW1EWFNOWlZoUUlzbnhpLWxBYnhQZzktOG80N2k1YUtVLThSMmV6ZWQ5Uy16aE1mVTJvZ19TOW9CcjBla1hvUHg5eHZReDBwNWpUbzQ1X0s?oc=5",
-      "topic": "Chargebacks"
-    },
-    {
-      "title": "$5,800 chargeback delayed his StubHub refund",
-      "source": "MoneyWise.com",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblJ4bmJmR1lQenNSZ2dMV2N4WWpMc1g4bXhtOHMwNm5CR29XR3p3QUNVYTZtXzFmbzlCSXprYWJfRlk1QUVGaC1KS3BDTjdQbS1mbllzNWZEdjFTaXlfejduUEdFdUxndk9ITHRIVWdQTk42Sk5VSTNzT0QwaVFoa3lhUFktVGU2cnJQa05oY3Q1Yjhud2ViWVhR?oc=5",
-      "topic": "Chargebacks"
-    },
-    {
-      "title": "Chargebacks911 Settlement Highlights FTC And AG Scrutiny Of Chargeback Mitigation Practices",
-      "source": "Legal 500",
-      "date": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVTNpRmh2dk14Nk40ZVFxU1czcnRkTHR3VUVYR2pMT1BnbDdaLTR3X0dYR1pia29YbzFmUzJTVWZPLXNBZTlZSDJWZ2NYenhMbFBNVjNNb0U5NG95TTBkdm9TRHJCUzV4MWlRUGpiQWVhRUtQN3JUajBKQTlwTHAtUThMdDNWM1JzU3dUWDJpNkhMMmRWWnUtelhfd2ZZWmtQSGxmZHVYTUVPMlFDeWlxeTBUdUxwMmNkTi1iNW9qRnBZbjZHQWJrcHVTSDZjZk5GUGdfNTlOTU5KMlplN2FScENKYTlJRndqSUVzbnF4cVNDeWYxajJNWC1IcnkxdGpnOWw1Qk5R?oc=5",
       "topic": "Chargebacks"
     }
   ]
