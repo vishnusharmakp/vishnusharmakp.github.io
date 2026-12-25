@@ -1,13 +1,34 @@
 {
-  "updated": "2026-12-24T19:01:44+00:00",
+  "updated": "2026-12-25T18:53:33+00:00",
   "source": "Google News RSS",
   "items": [
+    {
+      "title": "Moniepoint chargeback: 120 days, no fee, what is covered",
+      "source": "TheRadar",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWmprY25tY19sMEhqUEdGbW56UlhXZlFaX09QcUY5cmgtQWlZYWNyYWZUNHZtLTlOcURxclk1enlFejRXRG96U0JwWmZtMXdITGtjalhGOFpMc1JkZGJ5a1FpTHZZWkVYaEcxbERSNWp6ZmZoeXJ1X211a0N4YW4weWp2U3RfYmFIM0xseTBFTjV5cnNsTDhYV1RQZXVFTzVLSERn?oc=5",
+      "topic": "Chargebacks"
+    },
+    {
+      "title": "MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs",
+      "source": "CSO Online",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmtpdzA1OEtDaUNjOWlGV3pHVV9BZmRPbXZ4SnlDaC1OVDYybnNzbTVJNmRjb1kteHFGVTJvcFhsUXNLZDZycnRHekZMeFpDeHVMRWxpYWRPd1JEcGY5SmdrV1pBT1huMkZDUXdxcHFtUWw0RWV1OThSY3o1dl9rdFRxZlUwVEJ2cVNBbWkyUGwzZm1sVng1bkt3NG95cEJXN1BMTlFzMEw4cTVnZUtvTUdOVUhVN2UzUmk5MXplRlVBbHVTMk1j?oc=5",
+      "topic": "Identity & ATO"
+    },
     {
       "title": "Samsung Wallet may get car status monitoring, payment fraud protection",
       "source": "SamMobile",
       "date": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYUx4VnRtdU5mSlpjTUhLSW5vd1JkQjRUYTQxLXVlVkp6Q1VucTFmU2JZbnlPNURaYzlTREdWMjAwdUVLZmpucXpMNXdKUWFjR0dWSEN3YkZ0MDBBVTY1cnI4eWVoUWVkYi12MEtIVHEzYjRVd2JjaHVldDEyYzM0bGQ2YmxDRFp1MTdtZmYtVXAxdjBEeFR4Z0RJcW5MMHlYa1dn?oc=5",
       "topic": "Payment fraud"
+    },
+    {
+      "title": "Google Cloud warns on account takeover risks in cloud",
+      "source": "SecurityBrief Australia",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkxWdERHeklQQ3g1S1VjMGhPOWN5U0drRGhRTzZ5WVltZ1A0Z3I3R0pQekJkc0lwYW9ySFBlM1BTRVctT3lQYlMzT3J4d2NLcDdycDRsR2hVNHNuczExeHhuVkpBQ0F0aEhCMXlITjNtR0gxQTd4ZS1xbjlSTU9FNi1oeGljakhxajVxbER3NzRsdw?oc=5",
+      "topic": "Identity & ATO"
     },
     {
       "title": "Rising payment fraud: RBI asks banks, non-banks to run campaigns on safe digital payments",
@@ -45,24 +66,10 @@
       "topic": "Scams & financial crime"
     },
     {
-      "title": "AI Has Made It Easier Than Ever For Romance Scammers To Fool Victims Out Of Hundreds Of Millions Of Dollars",
-      "source": "BroBible",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmRsRGJlaXlfVk5mZ19UMGRJbGlmR05MOHVHUk9EaFlTWnFBbVBuS2NTcWlXNDZ4cU1wTUFyM2R0R3lxVlhhTGRpUGhRcWkwNm9oM2xJQmV1Zy03Tmc3c1lzb3lUbC11cDd6Vk0tZFNJYU9MTTdxTzBBOFJzdVFsU1BrZkI2NnNsbVZ3Nk9UbEtTMF9DdXc?oc=5",
-      "topic": "Data & AI"
-    },
-    {
       "title": "Bill Banning Bets on War Heads to Trump After Army Soldier's Polymarket Wire Fraud Conviction",
       "source": "Military.com",
       "date": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMWg3bUFkTUhudkVBYTBlb3RhMVJtRFFGV05jVTRBQlkzSmNBRTljcnY4bml0M2ZzbFB2Q2x6VHZUTnFyek92bEl6TEFGMExWV1lOMDUyaVlzbXpCaW5pcUFxbmRMRHRiZklkWHRybWFkMTBqUU5LYUd0TjJZTWo1cV9FQVJwRXQ4VjB3eWVpUU4xVWlpVEJ1cnhRYVVQSlJMb015ZzRuMHYxYl9lUnlOTlNKdGpmWlNUQWxhRlZLNmNEVFBWSU1zQm1PRkNOVkNLTUNUb1lwOTduQTBQ?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
-      "title": "Wire Fraud Scams: How Boat Owners Can Protect Their Money",
-      "source": "Southern Boating & Yachting",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lb0FiNW5VYS1WbUQtc1lxeTlETE43Y1lLaEFTN1YxTExDNS01VS15UXgyMXRIZFR1emE2U0dTTHV5WmZGbzl0emRMNjE3M0oxcDRFX0hNczltNFdQQnhmVFpBZTVVZGl0ZEVIdzRRcDV0UFFlZ1Bv?oc=5",
       "topic": "Scams & financial crime"
     },
     {
@@ -77,13 +84,6 @@
       "source": "Mastercard",
       "date": "2026-12-20",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbDdpaGNRRVIxZ2VzbnMwSDlUNHdSSUgyZGw3R3A3TWNmTldmT0FWMjB6WU5CSjVOdTNVb1E2dy1OMkROZWVVbG80ejZzUkpJakk0Mkp2UUp0aW1EWFNOWlZoUUlzbnhpLWxBYnhQZzktOG80N2k1YUtVLThSMmV6ZWQ5Uy16aE1mVTJvZ19TOW9CcjBla1hvUHg5eHZReDBwNWpUbzQ1X0s?oc=5",
-      "topic": "Chargebacks"
-    },
-    {
-      "title": "$5,800 chargeback delayed his StubHub refund",
-      "source": "MoneyWise.com",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblJ4bmJmR1lQenNSZ2dMV2N4WWpMc1g4bXhtOHMwNm5CR29XR3p3QUNVYTZtXzFmbzlCSXprYWJfRlk1QUVGaC1KS3BDTjdQbS1mbllzNWZEdjFTaXlfejduUEdFdUxndk9ITHRIVWdQTk42Sk5VSTNzT0QwaVFoa3lhUFktVGU2cnJQa05oY3Q1Yjhud2ViWVhR?oc=5",
       "topic": "Chargebacks"
     }
   ]
