@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-25T18:53:33+00:00",
+  "updated": "2026-12-26T17:46:14+00:00",
   "source": "Google News RSS",
   "items": [
+    {
+      "title": "Axigen Mail Server Predictable Password Recovery Tokens Can Lead to Account Takeover: Upgrade Now",
+      "source": "Rescana",
+      "date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSE1KTnFVa0g3U19falJEQmtucC1iMkFzd3E4SmxYU3ZUcEd1SldiaUxoMXZUQ1dZcFByc3g5SjJHTlV4dnhXWE94MlZMaGt0cnRVSHA1VWxFc3RMRWQ2UGRGcW9mRnotc3hJVVVZVFBJYkd0dGhCUmhUOWd6a2hMZ0Vnc3FRRlZkQTVZRFF0LUt2dkg4UC02WEVGWHIwdzNKY3dJeHBoaFM2UkFldFlSTlZLRElXaDV1MnFCSnIta3VpVFZqTkV2LQ?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Financial Fraud: How BRICS Uses AI to Protect Payments",
+      "source": "African Times",
+      "date": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5La1lQdkZKVzF4cHR5MkpwZ2JpVXRzNVE0ZUdtOW1MTXJVRVlfWGJ5QjU1MGJtOFUxYU9yb2ZJMDdvQ2swTGR1a0tKeDRsRXZaLThuVWtEMFllbE1uTUNDbm1DZlpWbWFCMzVqSjlGVmZldGw0WHc?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Komodo API Key Authentication Bypass Allows Account Takeover: Upgrade to 2.4.0 Now",
+      "source": "Rescana",
+      "date": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTGhsaDUtQmMzb3lJRXZfNGhzd3VjbTFrZFZhUXV6TVBld2pwdmM0SXVPWVhtSXlSOGxCd253blFRTUQ1N2xTS3lwUzZXN2FtSGNjWXh4TXZGS2c1OGZJUlk0T1JVUWIyTVRtc25iWk1OOHU2NmN0T2laOFJmWUNSUVJXOTR5Mkw0N1pvQXZZSnp6WlNoYTI3TzJmYWNKSThkQnNsLXQzWDJId2VicFQyRHdNZGxHenBtUXU4?oc=5",
+      "topic": "Identity & ATO"
+    },
     {
       "title": "Moniepoint chargeback: 120 days, no fee, what is covered",
       "source": "TheRadar",
@@ -10,25 +31,11 @@
       "topic": "Chargebacks"
     },
     {
-      "title": "MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs",
-      "source": "CSO Online",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmtpdzA1OEtDaUNjOWlGV3pHVV9BZmRPbXZ4SnlDaC1OVDYybnNzbTVJNmRjb1kteHFGVTJvcFhsUXNLZDZycnRHekZMeFpDeHVMRWxpYWRPd1JEcGY5SmdrV1pBT1huMkZDUXdxcHFtUWw0RWV1OThSY3o1dl9rdFRxZlUwVEJ2cVNBbWkyUGwzZm1sVng1bkt3NG95cEJXN1BMTlFzMEw4cTVnZUtvTUdOVUhVN2UzUmk5MXplRlVBbHVTMk1j?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
       "title": "Samsung Wallet may get car status monitoring, payment fraud protection",
       "source": "SamMobile",
       "date": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYUx4VnRtdU5mSlpjTUhLSW5vd1JkQjRUYTQxLXVlVkp6Q1VucTFmU2JZbnlPNURaYzlTREdWMjAwdUVLZmpucXpMNXdKUWFjR0dWSEN3YkZ0MDBBVTY1cnI4eWVoUWVkYi12MEtIVHEzYjRVd2JjaHVldDEyYzM0bGQ2YmxDRFp1MTdtZmYtVXAxdjBEeFR4Z0RJcW5MMHlYa1dn?oc=5",
       "topic": "Payment fraud"
-    },
-    {
-      "title": "Google Cloud warns on account takeover risks in cloud",
-      "source": "SecurityBrief Australia",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkxWdERHeklQQ3g1S1VjMGhPOWN5U0drRGhRTzZ5WVltZ1A0Z3I3R0pQekJkc0lwYW9ySFBlM1BTRVctT3lQYlMzT3J4d2NLcDdycDRsR2hVNHNuczExeHhuVkpBQ0F0aEhCMXlITjNtR0gxQTd4ZS1xbjlSTU9FNi1oeGljakhxajVxbER3NzRsdw?oc=5",
-      "topic": "Identity & ATO"
     },
     {
       "title": "Rising payment fraud: RBI asks banks, non-banks to run campaigns on safe digital payments",
@@ -45,17 +52,10 @@
       "topic": "Payment fraud"
     },
     {
-      "title": "How machine learning fraud detection transforms crypto compliance",
-      "source": "remio",
+      "title": "Briner addresses fraud, local government finances",
+      "source": "Carolina Journal",
       "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZU93NUpKcXloWTBxXzJEZTlnNDJMREdfYnIwbnR1eEhSVWJ3c2NsQUFYYmtDclhxNy12SnE1bnNNWTZfY19Id2hmV2E2dll6UG54SXJMbDZBWWVLYWZkc3FyRlAwR2pDdXpkei1QQl9aWE4zU2NjWkdneTNqM013TDlR?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "Android malware: rise in financial fraud and AI threats",
-      "source": "KarloBag.eu",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQek45a1hOX05JZ2U2U0hlLVk4WFhwSXBoUHF2c2pYa0tFUGZ0Q2lDRnktNl9qcHhkcVdxVjhaNWc0WkVuTEQyekJoRDBOTVJPY0hGY3Bkc2VPNjFhX0t0b1B5U1dXYW40M1VxMDlrMHZ4ZlR6UUVEeEFnRU9yTEMwN0IwUXJQNkZoUUozSWt6UkxvVDdYVEhLWEl3VGx0Uk5KUExESmdjdk5GcTl3OXFfdzBXQ0ZXVXl3MjdDdQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVBxN3ZEcXI4dnJTZXNGQTVCTEhUa1l5T0pxS0sySG13bVJWdVVla3dZODl0VWRsQ0NFaUhrbVo3Mlc0djEtMDNFVk1sYnRnWU1VQjI0MS1mSW5xR2xQVm04SVl2WEZIa05Fdy1MSHlRamlNMXFzRzFUTm96OFppdWFCN196N3ZQ?oc=5",
       "topic": "Data & AI"
     },
     {
@@ -66,10 +66,10 @@
       "topic": "Scams & financial crime"
     },
     {
-      "title": "Bill Banning Bets on War Heads to Trump After Army Soldier's Polymarket Wire Fraud Conviction",
-      "source": "Military.com",
+      "title": "Judge allows former UK basketball player to play abroad, delays sentencing in wire fraud case",
+      "source": "WKYT",
       "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMWg3bUFkTUhudkVBYTBlb3RhMVJtRFFGV05jVTRBQlkzSmNBRTljcnY4bml0M2ZzbFB2Q2x6VHZUTnFyek92bEl6TEFGMExWV1lOMDUyaVlzbXpCaW5pcUFxbmRMRHRiZklkWHRybWFkMTBqUU5LYUd0TjJZTWo1cV9FQVJwRXQ4VjB3eWVpUU4xVWlpVEJ1cnhRYVVQSlJMb015ZzRuMHYxYl9lUnlOTlNKdGpmWlNUQWxhRlZLNmNEVFBWSU1zQm1PRkNOVkNLTUNUb1lwOTduQTBQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVJ0NW9RWEs4UTFjQncwWms1NEZpU0EwMlZGTHVEWUpNdzdWa1UycVQ4aXd2cXU1eG9NWTJrM19yd1VUZnNWbDd2YkR4TnpDYXFuM3pXRmx0VjY4akRHNF84d181V3ZqWnJBZFNEVDFkT0kzRzlpVWJFZThJc3NueDZpcUFzalBCUHdkcFN6cFJtNTVQWVNwTEMzWnEyOU80c0NOWjgzb0ViVkJBNjh4bkhZZjFUNEE0RFZqSTVBSHdXY1E?oc=5",
       "topic": "Scams & financial crime"
     },
     {
