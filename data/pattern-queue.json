@@ -1,29 +1,6 @@
 {
   "queue": [
     {
-      "id": "refund-fraud",
-      "title": "Refund fraud",
-      "what": "Refund fraud is when someone gets money back for an order they shouldn't, for example by claiming an item never arrived, returning an empty box or a different item, or using a paid refund service that manipulates customer support. It often rises after the holidays when return volume is high and teams are stretched.",
-      "redFlags": [
-        "Customers with an unusually high rate of item-not-received or damaged claims",
-        "Returns where the weight or contents don't match the original item",
-        "Scripted support chats that push for an immediate refund before a return is received",
-        "Multiple accounts that share addresses, devices, or payment methods and all file claims"
-      ],
-      "protect": [
-        "Keep order confirmations and delivery photos so you can resolve real problems quickly.",
-        "Never pay a third party who offers to get refunds for you. Those services commit fraud in your name.",
-        "If a package truly didn't arrive, check with neighbors and the carrier before filing a claim.",
-        "Be wary of anyone asking to log into your account to handle a refund for you."
-      ],
-      "detect": [
-        "Track claim rates per customer, address, and device, and compare them with normal baselines",
-        "Compare carrier delivery scans and return-package weights against what was claimed",
-        "Link accounts by shared attributes to find refund rings spread across many profiles",
-        "Review agent overrides and refund approvals for patterns that bypass normal checks"
-      ]
-    },
-    {
       "id": "friendly-fraud",
       "title": "Friendly fraud",
       "what": "Friendly fraud, also called first-party fraud, is when the real cardholder disputes a legitimate purchase with their bank instead of asking the merchant for a refund. Sometimes it's a genuine mistake, such as not recognizing a charge or a family member's purchase, and sometimes it's deliberate, but either way it ends up as a chargeback.",
