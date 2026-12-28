@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-27T18:09:34+00:00",
+  "updated": "2026-12-28T22:49:01+00:00",
   "source": "Google News RSS",
   "items": [
+    {
+      "title": "Doja Cat says sorry to Square Enix after a phishing scam",
+      "source": "GGRecon",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJNkR0VjJ6MU9jM0FIT3pKaTVRUVRoMGxfVUppd0RzMk1XeXo4WEwyX05xaXJCcXhEaGt2MWlHaEZLQ2xxOVBLMzZ1ZGtLdjFtUEk2eTBIMVhMYmZvNThkYmQ2YVpuR05wcWlPQWd4cnNIZmNhTDBXd25COA?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "AI Makes Medicare Identity Theft More Convincing, New York Advocates Warn",
+      "source": "Radio Catskill",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRzE3NXBtUERZLVE2MUhsS25qWjdDTEdUbTJLOEw0Z3ZYUklxUHhSVmFQZUc5Um1XTHhIQzROTzFGQmZVczdJa0tHY2lLZ1FMNTA0Sll0ME4xTjU2VlFxdzFtbEc1eXI4UlRDQWdCLWVKZzRKeU1tbW9sX1lDWDhRVXllU3lqR2t1Vl9odVVtS0xHTDhLRWRpSnZCQ2toVlI5?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Nigeria’s fintechs fight fraud with AI. Criminals adapt",
+      "source": "Businessamlive",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1RGR2JLcnQ4T2Z4bDh6dFRnODhsbTBlRVo1ZHpka1kyWUFHRTFwOUpteXpILUprSUdCYXd3RnJDZFdvYThaSGlxWUtXbzY3UTBpRnRtU19aOVM5b3V3NXk5X3dhUVYyT3BxaUdhWk5EeFIyZXcxZkY1Zjg0VmtrNWdJbmx0Vy0z?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Ex-Sports Talker Gets 10-Year Sentence for Second Wire Fraud Scam",
+      "source": "Radio Ink",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2dFdFhGNWRnSWQybWJTNmdIa3IycG1pczZGRWV4NkctdGJSUi1GenlDVU0wZkhaOWM2YlQ3dFZLY0pHTERBTTFiSFh2enUxVTNvYVIyZTVka1NwX0l4RzhhZl9hNHJGSEJNWmw2bVJPVkY1TmN6OVh3N01sSDZiTGNNbjg5cnpQdVQ2bVV3OE1xUzA2cGd0VXFiTUtncml5X3lHVGdlYw?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "AI, darknet complicate digital loan fraud control as mule accounts keep re-emerging: FM Sitharaman",
+      "source": "ANI News",
+      "date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMkxVVEFmRE9LdmlZU3Fmb0ZlX210MmExa1R1WV83eXFiZlVyUTRaUFdlOXc2d2Z0NVh3V0hWOE5DZW5iOTNnazgtTjU1Qlc2ME9RaWp1YU1URmppNV9DdDloTjdRbURDS2tGNFVYMURGYjBkZmtodFpxUm1sM1Nod3VrOHV3VmMzT21CY1VaMTJRUldFY25NVFQ4TVBjZ3o2WHlicjhwa2h1SUttUVlwNlVIcGZyQ3UzSWpGMHY5dlhTUGplSkJReEJtbnV4TFN2WnRTSGxWb2Zya1Jsd3NESHh3?oc=5",
+      "topic": "Data & AI"
+    },
     {
       "title": "Six identity fraud shifts expected to reshape businesses in 2027, report says",
       "source": "Businessamlive",
@@ -10,25 +45,11 @@
       "topic": "Identity & ATO"
     },
     {
-      "title": "Deepfake fraud expands despite declining fraud rates in African markets",
-      "source": "Businessamlive",
-      "date": "2026-12-27",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNGFGajlURmozVi0tQVQtM1hwZjIwaDFtM0FVTVhZMUxzR3d6dXhoODNTelVmdHFwNDREcFRCc05QYlIyT0tQS3dLbnhqcGR4ZmFfNlpNRFBnLTZZRDNJZ2E3SFJNdGxNR0pMX0NKZExsQTRDY2dISDA2N0RQUF94WnZGa0lfbG55RXFHbUd5Ylh0NDZKdzgtQkdZYVhWVHZ6?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "MyChart Phishing Scam Uses Fake Results and Medicare Kits",
-      "source": "Gridinsoft",
-      "date": "2026-12-27",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEcmppNThFU2gtSWZPam9mUlZoM1lMVkdRTnk0bFdRMVlJOXhSYVBNc3NBWHM5UTRBUTdXdHlReVpRN2J4c2xleDhiNC1yVmFEakRZVHQzcnFFRGlEbENZ?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
-      "title": "Gravitee API Management Stored XSS in Developer Portal Descriptions Enables Admin Account Takeover: Upgrade Now",
-      "source": "Rescana",
+      "title": "AI Agent Tool OpenClaw Exposes Security Flaw, User Credit Card Fraud Prompts Regulatory Warning",
+      "source": "finance.biggo.com",
       "date": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdFQzMWY3NFdDbklGeGd3ZjlaWkZLMUdTcFp6YnVvbm5Oc3gtTTc1M2FodzhWYlI3cDVFcUdCcG9GLWcwUDBhQVhPUU5sWlVNTk9waVZTNXhIQXNOR3hBNm8xRUV1c0RBaTkzbVVadUkyekVKUmJtY3B3cDVhS3dRMWYxeXd3T0lON0hhVGpwX1RyckpmZGkxR0FXUC1yODN5MUhNSVlKNFkyUQ?oc=5",
-      "topic": "Identity & ATO"
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RTHZnV2Nzdm82UmNveVA0SEduUVJvOWNrVUlCYjNpVmdLQ2pFcVEwTko2TjFYUl9xejVUQkQ3QzRnVmFucWRtcTB3ZmcyRGJ5eDZFTXVxVGVmcUEycmM1SQ?oc=5",
+      "topic": "Payment fraud"
     },
     {
       "title": "Samsung Wallet may get car status monitoring, payment fraud protection",
@@ -45,27 +66,6 @@
       "topic": "Payment fraud"
     },
     {
-      "title": "Season’s Greetings and Suspicious Wires: Preventing Payment Fraud During the Holiday Rush",
-      "source": "The National Law Review",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlR6RXJSa3NCMU52MWpoRGFGbTVvSEZkd1ZvOWpkVndyYVJoaEVsMDUzQ3JvbUNUa1FZck91bzZROXdnM3pXNkFrbTl3TXA3VW1SSllkM3U3Q0FtV0xncHlrdW5oZEdVeGVuWHBUQjNVbVFDY1NMSmVWUmV0djQydk1YeVZXWloySjlzaGNOYS1nLWtVVGxmMzZpTFhkRllETzNUeFRjcmNtZjdBeVJxNkFZb2ZOU0XSAbwBQVVfeXFMTWhhLVY2eVVXN2M2cWhhc2VBN09ETVRFVWpIUDFucU1oUDBKdmhSR0JhTXB4YV9HUDRnYnNNT1JEUVVBYUYxTkdVVFc3aGhBUWd5ZmNyakE5aHFHbXBXb3M4c1ExaVc5QmpSTlU3bHFZT2N3bmgzd3JkanR3NXNIRVk2QnJ2WUFFQXZ2WDYtZDFCMnY4d1RPNlBrcUpJTGE0VTdnV1VoSmc5aFhqT0pTNDc1dlZyNkluakk1YWc?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Briner addresses fraud, local government finances",
-      "source": "Carolina Journal",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVBxN3ZEcXI4dnJTZXNGQTVCTEhUa1l5T0pxS0sySG13bVJWdVVla3dZODl0VWRsQ0NFaUhrbVo3Mlc0djEtMDNFVk1sYnRnWU1VQjI0MS1mSW5xR2xQVm04SVl2WEZIa05Fdy1MSHlRamlNMXFzRzFUTm96OFppdWFCN196N3ZQ?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "Manhattan Jury Convicts Soldier Gannon Van Dyke of Wire Fraud Over $400,000 Polymarket Maduro Bets",
-      "source": "Bushwick Daily",
-      "date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaXMtS09fQVJmaXloa3NHaXBpM1lGYVpaV2w1bTh5UnFWaHJkYWRFRFhRVUx4TzRBdlJvbkVYclZaZVdLT05tX1lacTFvR2RvS1BpT3prZ1dpc2k0SXAxSlAtT3R1STVJOU9nejNIa2xJM2pURWJNVkdDSEphMDZhTG9YRU92cV9aS2FiczZINko5OS1aOUp5ZnphbTRibTAzMGd5OThZbDlJcV82RHgzNUo2N24xSjgtc3ZiM29zQVpKWUx3?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
       "title": "Can suppliers turn retailer chargebacks into cash? | Opinion",
       "source": "Home Accents Today",
       "date": "2026-12-22",
@@ -73,17 +73,17 @@
       "topic": "Chargebacks"
     },
     {
-      "title": "Chargebacks: The case for coordination",
-      "source": "Mastercard",
-      "date": "2026-12-20",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbDdpaGNRRVIxZ2VzbnMwSDlUNHdSSUgyZGw3R3A3TWNmTldmT0FWMjB6WU5CSjVOdTNVb1E2dy1OMkROZWVVbG80ejZzUkpJakk0Mkp2UUp0aW1EWFNOWlZoUUlzbnhpLWxBYnhQZzktOG80N2k1YUtVLThSMmV6ZWQ5Uy16aE1mVTJvZ19TOW9CcjBla1hvUHg5eHZReDBwNWpUbzQ1X0s?oc=5",
-      "topic": "Chargebacks"
-    },
-    {
       "title": "Florida man's $5,800 StubHub refund for canceled Aerosmith tickets took nearly 3 years after one chargeback mistake",
       "source": "Yahoo Finance",
       "date": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3lLbWdHYzNxeWppaDJsdmNiQVRZc2QxTDA0a3ZEa2V2ajFiN0UwRnViM053bFhNOUJLVmdYaUtEb2lRVExiYmlhenlqX3U2NUJoTHpLS0dTQ0puOVJvQ21iVVp0SWFLY3hpMlRaSTVGVkQwXzhfV2xxMkdiT3FMMjlKSW90cHFTS3JVdnp4c2w1aFZ4M2t2M3BB?oc=5",
+      "topic": "Chargebacks"
+    },
+    {
+      "title": "$5,800 chargeback delayed his StubHub refund",
+      "source": "MoneyWise.com",
+      "date": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblJ4bmJmR1lQenNSZ2dMV2N4WWpMc1g4bXhtOHMwNm5CR29XR3p3QUNVYTZtXzFmbzlCSXprYWJfRlk1QUVGaC1KS3BDTjdQbS1mbllzNWZEdjFTaXlfejduUEdFdUxndk9ITHRIVWdQTk42Sk5VSTNzT0QwaVFoa3lhUFktVGU2cnJQa05oY3Q1Yjhud2ViWVhR?oc=5",
       "topic": "Chargebacks"
     }
   ]
