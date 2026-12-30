@@ -1,0 +1,16 @@
+{
+  "name": "Skypoint",
+  "short_name": "Skypoint",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d2748",
+  "theme_color": "#0d2748",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
