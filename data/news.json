@@ -1,26 +1,61 @@
 {
-  "updated": "2026-12-29T20:14:44+00:00",
+  "updated": "2026-12-30T19:46:38+00:00",
   "source": "Google News RSS",
   "items": [
     {
-      "title": "Security researcher exposes identity theft risk in Germany’s d-you wallet ahead of launch",
-      "source": "Biometric Update",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWkVVLVRtSEZjNW90cm4xNl9QbWtrT3hsR1NLclRqaDdqM2NaMG80S0d5YnNEN185c1NZNjYtQzVhNnNZT2FHZnItQlB2QllKUGFTYTJnLUpNY2NWR0taaEVKQWQybGJDTzlmVFFBOGM4RC1pZW5pS1BYa3hMOEFFLTBZVF9rVW8yZ1VKUkhnb1pyanhXSE5nLUpGeC15NWI4cXlaRkdhVlNsNjY5S25lS0lhd1V2MEd5TWtSWlhnZk9kZ2JVc3c?oc=5",
+      "title": "Daily Decision Recap: Identity Theft, HOA Fines, and More",
+      "source": "ACA International",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamdsUnBHWURTZ2pRaVhzZFp6SFl1V0Y5QVJld3RuMnIzcXI5WFNVeHVhZmh6a1RyXzNqd081bExIR3NadGh2SUFnQ1pmV1hDNWZCZUt1MHBmVzdGVW8yWmdsOGJpZGdLUFpnd3ItcWNMb0hvczZJcWk0ZnlNYl8xbUdTSXY4NklBTHQ1ald4TFptb0wyRi00Wg?oc=5",
       "topic": "Identity & ATO"
     },
     {
-      "title": "Don’t take the bait: FMCSA warns truckers of MCS-150 phishing scam",
-      "source": "TheTrucker.com",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLUtlN2dwc3hVcm9Cbm50d0NLeGxuZHozS0FHMGczSU56ak00UndsNkJfOXljc2hLSmRxY1ppaG52NVZzYWFmUldxSlR1ZzNZVkpGU09teG4ta0pnT3RjQlowVnVWSmxmSms4LUlWOU1qVGF5c3g1RmhvbTc0QTByVnRBUTBDMTlyUTZ2MDdITExmT2kwWHRYOXAyMk9YZWhkQ2t4MGU2UVBWdUItRDQ2RnRhWFI?oc=5",
+      "title": "Senior citizen reports credit card fraud in 7 minutes, bank still demanded Rs 2.33 lakh",
+      "source": "The Financial Express",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd1IxT2FqT29iQjh4QlNDUWQwVnVRR3FZSnBDQVhkdk9sNlJJc0hBUDR3QkV1TkhsZG5vLW5nRXFyTkgySC1HX3c2STRVZlRzdGVsMFJoN0Faem5hTGxqNHF5VFAtcTdGVnVCeWZDQjJRVXVXT2dDU0NMT00ySFBJNjduMW9aUTNfdjFyV1BoODJ6TVlFaUVxNGRrRVdNd2hhcWVWVzI0MDR4bFp3SFlaM2JoTVdBdm5UbEkwNENOMmxyYVExeUs5MWlRSnBOY1HSAdYBQVVfeXFMTllwTERCckVvMnpkZW5VM3hkeUpSd0g4Uy10QU9hTTUyTmtUUmctZUZNT1JEaEhldjRfMnRYeExXeDdLanRWWE0zLVQzNkNpbURvZ0tGMXlncW1rd2lOU3RuRndvZnhpX0tVX1hKUjNIRk5iak9MSTBONWtXSmJYV1lDeF9KbVEzYXplbzVRQmE3X0FNdkFXZ1hxQ3FKdm8xTDFEdEhCNVIwYndwR19ZdU1SMDZBQ080OXVFdVdFYlpnM1dpRkZoWFBpU1dhSkRJRG54SVJzdw?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Poll: Identity Theft Concerns Rise With Agents Making Purchases",
+      "source": "MediaPost",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQmFnNFI0aEVvbHVzcWNCbWtPenR0OG9RZUc5aU13LU1YVGRGVEh5bE1WWE80b1ppRXZJWWtlT3pEQmpjdlJpdHZxRkxvQUxUMXhGb2NqcFlIQmZQSnBtVFRGaG9vU0pxS3JKR3k3a3NMMDFoUjQ3TFp6TXU3N2w0QlhPQnd2OHpwREVlZFYtMkwwX0t1ZFBwckhuZDVYTFY4SlBKeHNFUExoMVZCVnpveGNsVUZMV3F6?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "A 76-year-old man reported a Rs 2.91 lakh credit card fraud within 7 minutes, but Axis Bank demanded Rs 2",
+      "source": "The Times of India",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOcjNyVHNhUldMa2pWVmhTbWVXSEJTZ2RtR0h0MkFjYldRb3BnQXAwbllGU0UydWJQOHp6NXZJNzhlLVdhX0xuWE44MzZLam5OTnJkZlFRY2VwVWdmYjJTQ2FQcnBFTUZMNmRLUUJyUnhlc1BNTmRNX1k1Y0R4a3hKQmxXSmdMM2psVXhQTlNqLThVa3htYkwzLUgyZDdwTWd4OUtraXZTUnBfREN5UDBEenl4cVRhX2wtUWNnNEQ1aGpOalI2U1RoU3VxTkM0SG82NkJBQWZyRHNyekg5ckhMZjJnQzdRQ2RKUTFpRjZKRGtGXy1ybi1XUFJ0R0FMd1djNk1PT2VvalFXNVZiMDYzeVBBSUcycGhEUDZudUFqX1dXdUxmbW9kS0N2cC1qempUVzFON2Zxc1F0cTBKWEhHT1FoRjhtOVV6eXpQT1Bfdms0clVyeGNmdTBkcUY5TmJHZnZETU1jN3g5VEN4V3ZPTC1GY2NpYlR1a3RmNXFPLXNRSUpPV0NNUFBBdF8zVG01U0U4SzFNSjVLUdIBnwNBVV95cUxPVVR2LTZoSzAtS0E0N0dLNjcxenJRcEVXOHNkR2o4c1BNc092aWo2WnFobHhYV0VXMkQ0bU5INGdCUEw2SXRjdk9wVURScFpoS2MzQTd3VEY4VnJ4enFzYkFNQmhvSE5FTHZyNzhSdkI3WUdpUXNTcTJLbWp3Sm9oRzd6QW1FQjdqLWh4blJqZThvZkdhNHJYM0prUW5wbXdJNkRRcUxKLVg1aUdqVkExSktoUTR4Wm12QU9lcXFseHFtQlZsR3VJYlBmb0lvYXR5amVjWVRGN2psV0RZRnF2cEpGVGNKMktUM1BreE55R182VFkwWkdoanpFYm0wSWZDWUFoMnR5T0tkMUVKWDlVM1NDNzZDRU9vWTUxcVM1dlZndWJWOFgzd0lwUDBwVkpqTXd3N0JFTENXekZfNHRwV05RSzdXX1hIejliTGFTUjRNY2ZPUzlFa2thdHV5X3hyZHAtSVZFZDNrbUNrSFVveUZ3MllDWW0td09ySGVXcWxRNHNCb2FaQVNONndIUE1YeklKTmcwQ2MyZXJmWXZZ?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Soldier who bet on Maduro raid found guilty of wire fraud",
+      "source": "Modern Ghana",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BbzU4QzlrR0NYVGlPbm5kcmVrbkhmQko0Z05idlBBUGlXRy1uQ2dOZW5qNWx2azhuQmE1dGlpWjAwSzdRM3ptVlE5Yzhtc3hOUmQ4OE1ERVd5Q3N0SjQw0gFcQVVfeXFMTnZZZ0QzaWlzVEtSZi1Ycy1Qd2gwRjluR1lxTlZjNUZCRzlCYk9tLUJGUGRfS1dSaENmYTRvT3FvT2sydjVjc1ZpOXlrZ2lPRkJwTFFuU3lEdU1NVEk?oc=5",
       "topic": "Scams & financial crime"
     },
     {
-      "title": "Doja Cat Apologises for Blaming Square Enix Over Phishing Scam, Then Gamers Say Keep Complaining",
-      "source": "International Business Times UK",
+      "title": "AI uncovers mind-blowing ‘research’ fraud — and university fakers stealing billions",
+      "source": "New York Post",
       "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZGt4NjJtbjdtdGhlR1pRVnNOeXNkV1V6RW54dVpuVVZOcG9pMlRRVlJrcEE3S1F5OW0xWEt1WU1xdU1SRTUtN2tPS1VobmVTWGdIankyNmJkSDFKQl9YLVNjcEx3U0NWcnBXOFp1TktHeUpvOHdCbzQzZW1MY0dGeldaa2JsQnp0dTFXbUZWZVA5Qi13ZXdoS3dabVVaS042dDZyM2hrZ190clp4WlE4RXRmWFM5bUhCcWVOY0NCakxuM3M?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1h5emNNVFpSd3lmYTZaMVlSS1RaakhBMWtLb293YUdPN0dXQ2tzMXJvMDZxYUI4U2p5ekNrZnNXUnhXM0d1YW5iMWdYV2JzM0I2X005bmY2RnJVNUV0cHdlSUt5Ny02a3E2VmU4UEVPR3FvcV9meEd6eTZ0Xy1qckI2amxheklEeXFjLXZNTV9UWW1ZRTdkbHFqQ3ZZREVIYTJTdXRhdF9EMURkMGlvSg?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "AhnLab warns against year-end phishing attacks",
+      "source": "The Korea News Plus",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RG5JbjVPcnFrMGRaZkNFcHNFNHFDYUV5VWhLenIzV3JiYmlSUXF5bHlJdVNJeW9XdWVad3c3QzFMX2R5dTgzclhXaXJlVGF5eEZXVmt3X19lbmdwSTlzdHo4QlE3WWdPaVhuZlE1eko2RE5RbWRN?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "The Atlantic suffers phishing scam; at least 50 job seekers targeted",
+      "source": "CISO Mag",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM25PUzdLNmNOVzdUN3M2ckxzUkZrbFdjWU42Nkg0bGpuMGh1bUlRaFphOFdoZm1oT0w1ZGxQdWNYS0FJMW5GdW4wX3oxb3J0T3RBXzNjaVc3ODdxLVoxVUk1cGg2Z2V2NE96bG1iekhpcm1ibDdwTVlNQ1JxcmlRS0swdGNtRnIw0gGIAUFVX3lxTFAzbk9TN0s2Y05XN1Q3czZyTHNSRmtsV2NZTjY2SDRsam4waHVtSVFoWmE4V2hmbWhPTDVkbFB1Y1hLQUkxbkZ1bjBfejFvcnRPdEFfM2NpVzc4N3EtWjFVSTVwaDZnZXY0T3psbWJ6SGlybWJsN3BNWU1DUnFyaVFLSzB0Y21GcjA?oc=5",
       "topic": "Scams & financial crime"
     },
     {
@@ -31,46 +66,11 @@
       "topic": "Payment fraud"
     },
     {
-      "title": "Tech, joint action target mobile fraud",
-      "source": "Daily News",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QenNYS3pfS0dSblMzNTY1bm5rc2trZjNUTkJQU3RBR2FIcUdTbHVuX2dydHViMm1XZER5b0N5NzVTSGtWeHBhMDdBLVN6NlZoeEhYVGxGSlJPcDB2SFpDQlR5Zy1Zb19WMG9QVEh2RQ?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "NIH chief Jay Bhattacharya flags ‘avalanche’ of research fraud uncovered using AI",
-      "source": "Firstpost",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcE9KOXRYcEtSeFg5a180djVfZkNLRkZTWkgyQ1dqdUQyX3JtNFFQYUt1dXZTRVpYb2RHMWVNOTJEYzYyVDBmOUVDZXFKMWN6a0thTXdEczhVQWxlMjlFM21YOW10cXB1bXZfbEpIbTliWWNuVWcxVWdnRVRxUDJjVmlZOWpsWGpra0NJT2VCVThwZG83SW9hM0Z0ck0wX0RqUHE1WnlwYWdvT1hsUU0yTWxIRUZaQlUzNlpQTF9jYTdwZ9IBxwFBVV95cUxNRDNPVXBxcnlCRW00VzJDZWRQVmR6N3dxblV0ZVZ2RHZJUTM2VDluSlhrM2l3dnZwR1dBQ3o5TFVvT3hyampockp6c19nUmJjMk51clV5b002OGw2c215SGZmb2E1OU1iX3pZZUZ1VzNQWG5iYWVtX2NORWNRMUxYQU44OGdraWZxS1k3dGxOOTJzSWJfZ3Jfc0dWSU52S1hCQ3Y1NEJTYXdkRTJPdVFDdjRrSkJ5bWFickNfbkE0MExuaHlyVlMw?oc=5",
-      "topic": "Data & AI"
-    },
-    {
       "title": "Chargeback Debt Collection Services For Small Businesses: Recovery Guide Release",
       "source": "WBOC TV",
       "date": "2026-12-29",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQa2xRenV1dzFmcHd5dEUxTUhYRENkODdWQWVTSFFLeDFnV3g1RndWTG5mdWwwR3FXT2l4cWF6X0RQbG1LZGkteXh5VjVtZzFvWWdsX0hVMFFxRHhYc2lnUlpCTS1rajdBeTRJdkFROWlBejJrUTR2NjNvdWlqNUdKMkVjdV9qelktTGRnazRDd1oxRTIwS2pOY3JPSEJYRUUtVjJZNkMxV2t0VU43cWVRTzBXUlZmRHR6YnpBVHRRaEh2WUpZNGN2d1dmb2RjVENHelBNT1haVWgtWjF0aXowMWdzZy1BNjBLUUV5amZOd3UyLW41TXJ2TGRDd1kzVG5rU2dIRmFPUEpVeWZlLXc?oc=5",
       "topic": "Chargebacks"
-    },
-    {
-      "title": "AI Makes Medicare Identity Theft More Convincing, New York Advocates Warn",
-      "source": "Radio Catskill",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRzE3NXBtUERZLVE2MUhsS25qWjdDTEdUbTJLOEw0Z3ZYUklxUHhSVmFQZUc5Um1XTHhIQzROTzFGQmZVczdJa0tHY2lLZ1FMNTA0Sll0ME4xTjU2VlFxdzFtbEc1eXI4UlRDQWdCLWVKZzRKeU1tbW9sX1lDWDhRVXllU3lqR2t1Vl9odVVtS0xHTDhLRWRpSnZCQ2toVlI5?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Rising payment fraud: RBI asks banks, non-banks to run campaigns on safe digital payments",
-      "source": "BusinessLine",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQjl6ajBoRHdwQWFlbG1oelVIY2V1emxrWENBdzVqNzh1N2NqT1pzdFpnSTJHYTNmYXJZU212M3Z4bVd6SVoybVI3OXJiNUFhR1pXQWdSWmZRZV8wck05VDdQZHdlVFpzRVEzUVN0NGVyVnZMTlJESDRwTm41d29sSkl4dnowc01fNlN2S2duUHlaNktCLXA2Z0lhbDA5Z2Q5aDYyQ19KNVF2VEhhT1FaeElqSkZlQkNneE1LbkpnQjBDdEszTlRZTzF6aHRxdGVvWkw1cTlmNGhYVmR2a0V2VDk5cko4TEhPRURfN2liTi1oOUVR0gH7AUFVX3lxTE1OS0syYTlmejZjVkN2Y0ZUSVZhcmFNUWY0Z1k5Q0NXM2s0N090ZXBwY1IxTUJNVVZidVhrbzRYTmtQTlNicDlSNEVWLTl4MjNlWG1tclYwTTgtZ2ltVHZpR2htOWtrcVlqY05qVzRDUXpYekRqWmYtZ0tXZXhxWk5QTkdnelpZZGJmQ2QxNXh4U21CR0NfaFZ5WTZMTkZTUmx5YXN3WXZyeVkwTXhfajEtWU5hNmdTZk9lSUI5enJjTnJ2UDBQVTFVNUx1UzNLU051Z2o2R3MyeWo1czZSVHRNNTVISEpwV25valR6Si1sdzZLbV9JNktOeGZV?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Season’s Greetings and Suspicious Wires: Preventing Payment Fraud During the Holiday Rush",
-      "source": "The National Law Review",
-      "date": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlR6RXJSa3NCMU52MWpoRGFGbTVvSEZkd1ZvOWpkVndyYVJoaEVsMDUzQ3JvbUNUa1FZck91bzZROXdnM3pXNkFrbTl3TXA3VW1SSllkM3U3Q0FtV0xncHlrdW5oZEdVeGVuWHBUQjNVbVFDY1NMSmVWUmV0djQydk1YeVZXWloySjlzaGNOYS1nLWtVVGxmMzZpTFhkRllETzNUeFRjcmNtZjdBeVJxNkFZb2ZOU0XSAbwBQVVfeXFMTWhhLVY2eVVXN2M2cWhhc2VBN09ETVRFVWpIUDFucU1oUDBKdmhSR0JhTXB4YV9HUDRnYnNNT1JEUVVBYUYxTkdVVFc3aGhBUWd5ZmNyakE5aHFHbXBXb3M4c1ExaVc5QmpSTlU3bHFZT2N3bmgzd3JkanR3NXNIRVk2QnJ2WUFFQXZ2WDYtZDFCMnY4d1RPNlBrcUpJTGE0VTdnV1VoSmc5aFhqT0pTNDc1dlZyNkluakk1YWc?oc=5",
-      "topic": "Payment fraud"
     },
     {
       "title": "Can suppliers turn retailer chargebacks into cash? | Opinion",
@@ -80,10 +80,10 @@
       "topic": "Chargebacks"
     },
     {
-      "title": "Florida man's $5,800 StubHub refund for canceled Aerosmith tickets took nearly 3 years after one chargeback mistake",
-      "source": "Yahoo Finance",
+      "title": "$5,800 chargeback delayed his StubHub refund",
+      "source": "MoneyWise.com",
       "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3lLbWdHYzNxeWppaDJsdmNiQVRZc2QxTDA0a3ZEa2V2ajFiN0UwRnViM053bFhNOUJLVmdYaUtEb2lRVExiYmlhenlqX3U2NUJoTHpLS0dTQ0puOVJvQ21iVVp0SWFLY3hpMlRaSTVGVkQwXzhfV2xxMkdiT3FMMjlKSW90cHFTS3JVdnp4c2w1aFZ4M2t2M3BB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblJ4bmJmR1lQenNSZ2dMV2N4WWpMc1g4bXhtOHMwNm5CR29XR3p3QUNVYTZtXzFmbzlCSXprYWJfRlk1QUVGaC1KS3BDTjdQbS1mbllzNWZEdjFTaXlfejduUEdFdUxndk9ITHRIVWdQTk42Sk5VSTNzT0QwaVFoa3lhUFktVGU2cnJQa05oY3Q1Yjhud2ViWVhR?oc=5",
       "topic": "Chargebacks"
     }
   ]
