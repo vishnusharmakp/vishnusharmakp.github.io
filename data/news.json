@@ -1,34 +1,55 @@
 {
-  "updated": "2026-12-30T19:46:38+00:00",
+  "updated": "2026-12-31T20:01:50+00:00",
   "source": "Google News RSS",
   "items": [
     {
-      "title": "Daily Decision Recap: Identity Theft, HOA Fines, and More",
-      "source": "ACA International",
-      "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamdsUnBHWURTZ2pRaVhzZFp6SFl1V0Y5QVJld3RuMnIzcXI5WFNVeHVhZmh6a1RyXzNqd081bExIR3NadGh2SUFnQ1pmV1hDNWZCZUt1MHBmVzdGVW8yWmdsOGJpZGdLUFpnd3ItcWNMb0hvczZJcWk0ZnlNYl8xbUdTSXY4NklBTHQ1ald4TFptb0wyRi00Wg?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "Senior citizen reports credit card fraud in 7 minutes, bank still demanded Rs 2.33 lakh",
-      "source": "The Financial Express",
-      "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd1IxT2FqT29iQjh4QlNDUWQwVnVRR3FZSnBDQVhkdk9sNlJJc0hBUDR3QkV1TkhsZG5vLW5nRXFyTkgySC1HX3c2STRVZlRzdGVsMFJoN0Faem5hTGxqNHF5VFAtcTdGVnVCeWZDQjJRVXVXT2dDU0NMT00ySFBJNjduMW9aUTNfdjFyV1BoODJ6TVlFaUVxNGRrRVdNd2hhcWVWVzI0MDR4bFp3SFlaM2JoTVdBdm5UbEkwNENOMmxyYVExeUs5MWlRSnBOY1HSAdYBQVVfeXFMTllwTERCckVvMnpkZW5VM3hkeUpSd0g4Uy10QU9hTTUyTmtUUmctZUZNT1JEaEhldjRfMnRYeExXeDdLanRWWE0zLVQzNkNpbURvZ0tGMXlncW1rd2lOU3RuRndvZnhpX0tVX1hKUjNIRk5iak9MSTBONWtXSmJYV1lDeF9KbVEzYXplbzVRQmE3X0FNdkFXZ1hxQ3FKdm8xTDFEdEhCNVIwYndwR19ZdU1SMDZBQ080OXVFdVdFYlpnM1dpRkZoWFBpU1dhSkRJRG54SVJzdw?oc=5",
+      "title": "Pre-Payment Fraud Checks Become Law, Treasury Data Access Pared",
+      "source": "Legis1",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjYjJ0b1d3MVBtdUh3OXFWMEFZU1NPWjE1bVl2SkZaRUxoU2ZWTy1fSVJPVXdKZHR0TVItN1NrRFNLbjRuZnZLQml6Y2ZCOUtGaWpER2tFN0pGVVJSTlhBUWktTFpOQ0pSUUNJdHZldVlFSDRobWl5M0pnWEhJUQ?oc=5",
       "topic": "Payment fraud"
     },
     {
-      "title": "Poll: Identity Theft Concerns Rise With Agents Making Purchases",
-      "source": "MediaPost",
-      "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQmFnNFI0aEVvbHVzcWNCbWtPenR0OG9RZUc5aU13LU1YVGRGVEh5bE1WWE80b1ppRXZJWWtlT3pEQmpjdlJpdHZxRkxvQUxUMXhGb2NqcFlIQmZQSnBtVFRGaG9vU0pxS3JKR3k3a3NMMDFoUjQ3TFp6TXU3N2w0QlhPQnd2OHpwREVlZFYtMkwwX0t1ZFBwckhuZDVYTFY4SlBKeHNFUExoMVZCVnpveGNsVUZMV3F6?oc=5",
+      "title": "AI-Powered Payment Fraud: 9 Ways Cybercriminals Could Exploit Digital Payments",
+      "source": "Artificial Intelligence News & Cryptocurrency News: Latest Trends | Analytics Insight",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNX3JiNk9nakxVUnRrY2FfT1d3RUNTOHF3Y0RPUWhYNzhVM01LSGpBTnlmamlnN0pXbkhYLUtNM09ROHl6aFhkaVM2c1dwQ1BFZU1NMGNMbHA1bUQ0QnlDUmFsRnUybTlTT2pOYVZIbWx3YUJfTmlGNGpZcHcwTGRkaGRvZEZJdWxVcEdaRmxTZDJKbFlKQU9GZDNGTXdtNkRMMEVya01GTDBwbzNtT0N5OTBWVXJnQ3FPRWYteU5TcEc1aVg2ajBDMi1qWEQ4QTRNWEVLb3lISkhCdE1KMFHSAd4BQVVfeXFMTV9yYjZPZ2pMVVJ0a2NhX09Xd0VDUzhxd2NET1FoWDc4VTNNS0hqQU55ZmppZzdKV25IWC1LTTNPUTh5emhYZGlTNnNXcENQRWVNTTBjTGxwNW1ENEJ5Q1JhbEZ1Mm05U09qTmFWSG1sd2FCX05pRjRqWXB3MExkZGhkb2RGSXVsVXBHWkZsU2QySmxZSkFPRmQzRk13bTZETDBFcmtNRkwwcG8zbU9DeTkwVlVyZ0NxT0VmLXlOU3BHNWlYNmowQzItalhEOEE0TVhFS295SEpIQnRNSjBR?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Credit card fraud reported at East Shoreline Drive, Holland OH",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORm1aSEYzNDJwX2w0czdFbFJlY0U0Y1FHWWw4cjN3MHJqSHd3TFdBZS1fSUJkNzQzWmw4Uzd4WHhQSGFsOG10OWJtZS1va0JROWg2UXRqNkV6TXVqOTVaaW4ta0h2MjFJUUNQRTJJMHpPbE94TDdwSjFSOWl2MWctT0lfUXBlaUdpSVBxZ0lXblo0b1VkZzNlaVBKbkxDUTNqS0h0Xzl2czlmbVZlNlJTYXRDLTJrTk1DZFcybFpSZ0Njdw?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "Best Identity Theft Protection Services for 2027: Compared",
+      "source": "Computer Crime Research Center",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aUE1EX3N4ZEl6RzlOb2lGYTBveGtpbDQzU1JvMFJqdERhM3otcG9zT05wb1VfYmY0UlhWdUcwZS1DUDBiVUpXcVBWallVVmh3Ml9EQkRTbGVCVDh3eHJ2YmQwZzl1TXZXWkxtUUR6Y3JsVk5ibUtVWg?oc=5",
       "topic": "Identity & ATO"
     },
     {
-      "title": "A 76-year-old man reported a Rs 2.91 lakh credit card fraud within 7 minutes, but Axis Bank demanded Rs 2",
-      "source": "The Times of India",
-      "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOcjNyVHNhUldMa2pWVmhTbWVXSEJTZ2RtR0h0MkFjYldRb3BnQXAwbllGU0UydWJQOHp6NXZJNzhlLVdhX0xuWE44MzZLam5OTnJkZlFRY2VwVWdmYjJTQ2FQcnBFTUZMNmRLUUJyUnhlc1BNTmRNX1k1Y0R4a3hKQmxXSmdMM2psVXhQTlNqLThVa3htYkwzLUgyZDdwTWd4OUtraXZTUnBfREN5UDBEenl4cVRhX2wtUWNnNEQ1aGpOalI2U1RoU3VxTkM0SG82NkJBQWZyRHNyekg5ckhMZjJnQzdRQ2RKUTFpRjZKRGtGXy1ybi1XUFJ0R0FMd1djNk1PT2VvalFXNVZiMDYzeVBBSUcycGhEUDZudUFqX1dXdUxmbW9kS0N2cC1qempUVzFON2Zxc1F0cTBKWEhHT1FoRjhtOVV6eXpQT1Bfdms0clVyeGNmdTBkcUY5TmJHZnZETU1jN3g5VEN4V3ZPTC1GY2NpYlR1a3RmNXFPLXNRSUpPV0NNUFBBdF8zVG01U0U4SzFNSjVLUdIBnwNBVV95cUxPVVR2LTZoSzAtS0E0N0dLNjcxenJRcEVXOHNkR2o4c1BNc092aWo2WnFobHhYV0VXMkQ0bU5INGdCUEw2SXRjdk9wVURScFpoS2MzQTd3VEY4VnJ4enFzYkFNQmhvSE5FTHZyNzhSdkI3WUdpUXNTcTJLbWp3Sm9oRzd6QW1FQjdqLWh4blJqZThvZkdhNHJYM0prUW5wbXdJNkRRcUxKLVg1aUdqVkExSktoUTR4Wm12QU9lcXFseHFtQlZsR3VJYlBmb0lvYXR5amVjWVRGN2psV0RZRnF2cEpGVGNKMktUM1BreE55R182VFkwWkdoanpFYm0wSWZDWUFoMnR5T0tkMUVKWDlVM1NDNzZDRU9vWTUxcVM1dlZndWJWOFgzd0lwUDBwVkpqTXd3N0JFTENXekZfNHRwV05RSzdXX1hIejliTGFTUjRNY2ZPUzlFa2thdHV5X3hyZHAtSVZFZDNrbUNrSFVveUZ3MllDWW0td09ySGVXcWxRNHNCb2FaQVNONndIUE1YeklKTmcwQ2MyZXJmWXZZ?oc=5",
-      "topic": "Payment fraud"
+      "title": "AI versus financial fraud: how BRICS countries protect digital payments",
+      "source": "Awani International",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbk1UT0lnZ1BEOEdHaGVUVHFvREdkOUE3QVVNTFFSdGNDb1FhbjRmdkdmUGpZS2lPclB3ZjhKMXRTbkZ2aXBkeC0ycVJDb05MTkhsR3JsaVRXZmQ3aVoyYUswTGc1ZXhKODhrek1zcmcxcy1MdEU2b2N5cVpsQkFmYUdzV0pBdkp0MkRfeUdheWJCbEVqaWdNdG1QamFUSVZWTGhzekpUcXBJVFFjaTBwREx0a0lVMWVTOGxnTmNRSVo?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "AI Detects Potential Scientific Research Fraud",
+      "source": "Greek City Times",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2E2UzdHcG5GNy05S0ZDQUhtSzBOTWNRNVp4Q0dIcXE3TEZKcjlSWEM1OVdzVXNmS09tbnE4MkhPYnJudUNHLXFYNTl6U2RMSzFSQWd0aDh3M01wT1oxX3ltZzktaXQwX19hMktmWFJDRTBDMklncllZaU1sRGkyQ2lDOWFzcnNhVDU3N0Rn?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Kansas unemployment system cyberattack raises identity theft concerns",
+      "source": "KSN.com",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOFVCZ2pLM0tmcko2aTJrX1BqWS12QkxSVEZKYjBEQ3BYZENWNEN3UHRpXzdOdmJxMnJidDM1Vm9QeDc2ejBNdXNybHZULTJ5MG9uNjQ0Yml2dUdRLTRxenZMYkhYd1hMb3pDVHQwMl9IWk9SWjFhakF4V09MZzZ0Y0RQTVdwaEJ6NGs4NGE1S1MzYjhHd3Vkc1VROS1WbE94NFhuZ041UTc?oc=5",
+      "topic": "Identity & ATO"
     },
     {
       "title": "Soldier who bet on Maduro raid found guilty of wire fraud",
@@ -38,32 +59,11 @@
       "topic": "Scams & financial crime"
     },
     {
-      "title": "AI uncovers mind-blowing ‘research’ fraud — and university fakers stealing billions",
-      "source": "New York Post",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1h5emNNVFpSd3lmYTZaMVlSS1RaakhBMWtLb293YUdPN0dXQ2tzMXJvMDZxYUI4U2p5ekNrZnNXUnhXM0d1YW5iMWdYV2JzM0I2X005bmY2RnJVNUV0cHdlSUt5Ny02a3E2VmU4UEVPR3FvcV9meEd6eTZ0Xy1qckI2amxheklEeXFjLXZNTV9UWW1ZRTdkbHFqQ3ZZREVIYTJTdXRhdF9EMURkMGlvSg?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "AhnLab warns against year-end phishing attacks",
-      "source": "The Korea News Plus",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RG5JbjVPcnFrMGRaZkNFcHNFNHFDYUV5VWhLenIzV3JiYmlSUXF5bHlJdVNJeW9XdWVad3c3QzFMX2R5dTgzclhXaXJlVGF5eEZXVmt3X19lbmdwSTlzdHo4QlE3WWdPaVhuZlE1eko2RE5RbWRN?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "The Atlantic suffers phishing scam; at least 50 job seekers targeted",
-      "source": "CISO Mag",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM25PUzdLNmNOVzdUN3M2ckxzUkZrbFdjWU42Nkg0bGpuMGh1bUlRaFphOFdoZm1oT0w1ZGxQdWNYS0FJMW5GdW4wX3oxb3J0T3RBXzNjaVc3ODdxLVoxVUk1cGg2Z2V2NE96bG1iekhpcm1ibDdwTVlNQ1JxcmlRS0swdGNtRnIw0gGIAUFVX3lxTFAzbk9TN0s2Y05XN1Q3czZyTHNSRmtsV2NZTjY2SDRsam4waHVtSVFoWmE4V2hmbWhPTDVkbFB1Y1hLQUkxbkZ1bjBfejFvcnRPdEFfM2NpVzc4N3EtWjFVSTVwaDZnZXY0T3psbWJ6SGlybWJsN3BNWU1DUnFyaVFLSzB0Y21GcjA?oc=5",
+      "title": "Fact Check: Email from irs@service.govdelivery.com Is REAL IRS Address -- Not a 'Trump Accounts' Scam",
+      "source": "Lead Stories",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWXRmV0JKY1F0YmNmR0FqWVdZRVk5ZlM1LTBqM1huZUZvZnJaTWQ4Q1VzNGhfWXpJVHFqNlVzWlB2amk1SUgxYjRlZlZIRVladUNyOEJWaGpXZWFlTUJHMTRrT05vdGdTYS00WVBrbktwVjhkdEtCZkkta2lSVkp6WEFZMF9nUWRGT194UkUtdnpINmJYN25hbHVvcjlseXhlZ0JUcDFBeWYzc3RURjFDelNMeERTMmdmR3NuLUsyYWo0NDFKNER2TnlVMnd2Z00zeFA0OUktMA?oc=5",
       "topic": "Scams & financial crime"
-    },
-    {
-      "title": "Credit card fraud complaint near Oaks Lane, Pompano Beach FL",
-      "source": "NewsBreak: Local News & Alerts",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOV9jY0lhSkVSVk14NWE2UmMwZVJERW5IUVpFaE5GcVFUTW94WXFWVndBREEzUllzNkdadjNfT1FBRHRmZ0pfX2VQTUtBNDBQdFR4ZTNnLUVaVXA4NElKaFBIQ3ZXa2JoT0Z6cnVLNEVDYU95YUQ5S1JnMU4wRGNjX21KbXB4YldiQ1pla3BlMTB6VE1lWDVtcWR4NjFPb2pNWnFtYVpsTFY4eXpQclZVS0FWaTRSX0tUa0pGY2xhZmY?oc=5",
-      "topic": "Payment fraud"
     },
     {
       "title": "Chargeback Debt Collection Services For Small Businesses: Recovery Guide Release",
