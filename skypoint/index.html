@@ -20,6 +20,8 @@ h1,h2,p,dl,dd,ul{margin:0;padding:0}ul{list-style:none}
 .glass{background:linear-gradient(rgba(var(--glow),.2),rgba(var(--glow),.05)),var(--glass);-webkit-backdrop-filter:blur(24px) saturate(1.5);backdrop-filter:blur(24px) saturate(1.5);border:1px solid var(--edge);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 8px 32px rgba(4,14,32,.28)}
 .main{min-height:56px;padding:0 24px;border-radius:28px;background:var(--mark);color:#12233c;font-weight:700}
 .quiet{min-height:48px;padding:0 16px;border-radius:24px;background:var(--glass2)}
+.icon{flex:none;width:48px;min-height:48px;height:48px;padding:0!important;border-radius:24px;display:grid;place-items:center}
+.main,.quiet,.icon,#tools button,#list button,.seg span{transition:transform .12s,background-color .12s}.main:active,.quiet:active,.icon:active,#tools button:active{transform:scale(.96)}#list button:active{background:rgba(255,255,255,.2)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <canvas id="sky" tabindex="0" role="img" aria-label="Sky view. Drag, or use the arrow keys, to look around."></canvas>
@@ -27,7 +29,7 @@ h1,h2,p,dl,dd,ul{margin:0;padding:0}ul{list-style:none}
 <style>
 #start{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;padding-bottom:calc(32px + env(safe-area-inset-bottom));background:linear-gradient(transparent 30%,rgba(8,24,48,.82) 72%)}
 #start>div{width:100%;max-width:480px;display:grid;gap:16px}
-#start h1{font-size:clamp(40px,12vw,56px);line-height:1.1;letter-spacing:-.02em}
+#start h1{text-wrap:balance;font-size:clamp(40px,12vw,56px);line-height:1.1;letter-spacing:-.02em}
 #start p{color:var(--soft)}#start .note{font-size:14px}
 #start .quiet{background:rgba(255,255,255,.16)}
 </style>
@@ -45,16 +47,16 @@ h1,h2,p,dl,dd,ul{margin:0;padding:0}ul{list-style:none}
 #top>*{pointer-events:auto}
 #dir{padding:8px 16px;border-radius:16px}
 #dir b{display:block;white-space:nowrap;font-size:28px;line-height:32px;font-variant-numeric:tabular-nums}
-#dir span{font-size:14px;color:var(--soft)}
+#dir span{display:block;font-size:14px;line-height:20px;color:var(--soft)}#dir.guide b{font-size:20px;line-height:28px;color:var(--mark)}#dir.guide span{color:var(--ink)}
 #tools{display:flex;gap:8px}
 #tools button{min-height:48px;padding:0 16px;border-radius:24px}
-@media(max-width:360px){#dir{padding:8px 12px}#dir b{font-size:20px}#tools button{padding:0 12px}}
-#tip{position:fixed;left:16px;right:16px;top:calc(96px + env(safe-area-inset-top));margin:auto;max-width:448px;padding:16px;border-radius:16px;display:grid;gap:16px}
-#tip .main{min-height:48px}
+@media(max-width:360px){#dir{padding:8px 12px}#dir b{font-size:20px}#tools button{padding:0 12px}#dir.guide b{font-size:16px}}
+#tip{position:fixed;left:16px;right:16px;top:calc(96px + env(safe-area-inset-top));margin:auto;max-width:448px;padding:12px 12px 12px 16px;border-radius:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px 16px}#tipT{flex:1 1 200px}
+#tip .main{min-height:48px;padding:0 20px}
 </style>
 <header id="top" hidden>
 <div id="dir" class="glass"><b id="az">0° N</b><span id="el">Level</span></div>
-<div id="tools"><button class="glass" id="alignB">Align</button><button class="glass" id="setB">Settings</button></div>
+<div id="tools"><button class="glass" id="alignB">Align</button><button class="glass icon" id="setB" aria-label="Settings"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button></div>
 </header>
 <div id="tip" class="glass" role="status" hidden><p id="tipT"></p><button class="main" id="tipB">Done</button></div>
 
@@ -63,35 +65,36 @@ h1,h2,p,dl,dd,ul{margin:0;padding:0}ul{list-style:none}
 #panel header{padding:16px 16px 8px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 #panel h2{font-size:20px;line-height:24px}#src{font-size:14px;color:var(--soft);text-align:right}
 #list{overflow-y:auto;padding:0 8px 8px;overscroll-behavior:contain}
-#list button{width:100%;min-height:64px;padding:8px;display:grid;grid-template-columns:1fr auto;gap:0 16px;text-align:left;border-radius:16px;align-items:center}
+#list button{width:100%;min-height:64px;padding:8px;display:grid;grid-template-columns:40px 1fr auto;gap:0 12px;text-align:left;border-radius:16px;align-items:center}#list canvas{grid-row:1/4;width:40px;height:40px}#list .what{display:none}#list li+li{border-top:1px solid rgba(255,255,255,.1)}#list li:first-child+li{border-top:0}
 #list b{font-size:16px}#list span{font-size:14px;color:var(--soft);line-height:20px}
 #list .d{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
 #list .where{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#list li:first-child button{background:var(--glass2);padding:16px;margin-bottom:8px}
+#list li:first-child button{background:var(--glass2);padding:12px 16px 12px 8px;margin-bottom:8px}#list li:first-child .what{display:block;grid-column:2/4;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#list .what:empty{display:none!important}
 #list li:first-child b{font-size:28px;line-height:32px}
 #list li:first-child .where{font-size:16px;line-height:24px;color:var(--ink)}
 #none{padding:0 16px 24px;color:var(--soft)}
 #detail{overflow-y:auto;padding:16px;overscroll-behavior:contain}
-#detail .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
-#turn{color:var(--mark);font-size:14px}
-#detail h2{font-size:40px;line-height:48px;letter-spacing:-.02em;outline:none}
+#detail .bar{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+#detail h2{font-size:32px;line-height:48px;letter-spacing:-.02em;outline:none}
 #copy{display:flex;align-items:center;gap:8px;min-height:48px;padding:0;font-weight:700;letter-spacing:inherit;text-align:left}
 #copy svg{flex:none;color:var(--soft);margin-left:4px}#copy small{font-size:14px;line-height:24px;font-weight:400;letter-spacing:0;color:var(--soft)}
 #copy.done svg,#copy.done small{color:var(--mark)}
 .time b{font-size:20px;line-height:24px}#clock{margin-bottom:8px}
 #mapBox{position:relative;margin:0 0 24px;height:208px;border-radius:16px;overflow:hidden;background:#0c2747}
-#map{display:block;width:100%;height:100%}#mapB{position:absolute;right:8px;bottom:8px;min-height:48px;padding:0 16px;border-radius:24px;font-size:14px}
-#times{margin-bottom:24px}#times table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-#times th{font-size:14px;font-weight:400;color:var(--soft);text-align:left;padding:4px 8px 4px 0}#times tbody td{padding:4px 8px 4px 0;font-size:16px}#times td small{font-size:14px;color:var(--soft)}
-#times #rowT td,#times #rowG td{font-weight:700}#timesN{font-size:14px;line-height:20px;color:var(--soft);margin-top:8px}
+#map{display:block;width:100%;height:100%}#mapB{position:absolute;inset:0;width:100%;border-radius:16px}#mapB:focus-visible{outline-offset:-3px}#mapB span{position:absolute;right:8px;bottom:8px;width:40px;height:40px;border-radius:20px;display:grid;place-items:center}
+#late{display:inline-block;margin:0 0 16px;padding:4px 12px;border-radius:16px;font-size:14px;line-height:24px;font-weight:700;background:rgba(120,230,170,.18);color:#b5f5d0}#late.slow{background:rgba(255,160,90,.2);color:#ffc9a0}
+#live{display:grid;grid-template-columns:1.2fr 1fr 1fr;margin-bottom:16px;padding:12px 0;border-radius:16px;background:var(--glass2)}#live div{padding:0 4px 0 12px}#live div+div{border-left:1px solid rgba(255,255,255,.16)}#live dt,#live small{display:block;font-size:14px;line-height:20px;color:var(--soft)}#live dd{font-size:20px;line-height:28px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+#times{margin-bottom:24px;padding:12px 16px 16px;border-radius:16px;background:var(--glass2)}#times table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#times th{font-size:14px;font-weight:400;color:var(--soft);text-align:left;padding:4px 8px 4px 0}#times tbody td,#times tbody th{vertical-align:top;padding-top:8px;line-height:24px}#times tbody td{font-size:16px}#times td small{display:block;font-size:14px;line-height:20px;font-weight:400;color:var(--soft)}
+#times #rowT td,#times #rowG td{font-weight:700;font-size:20px}#timesN{font-size:14px;line-height:20px;color:var(--soft);margin-top:8px}
 #mapD{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;background:#0c2747;overflow:hidden}
 #big{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
 #mapD .tools{position:absolute;left:16px;right:16px;top:calc(16px + env(safe-area-inset-top));display:flex;gap:8px;flex-wrap:wrap}
 #mapD .tools button{min-width:48px;min-height:48px;padding:0 16px;border-radius:24px}#mapD .tools button:first-child{margin-right:auto}
-#who{color:var(--soft)}.brand{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:40px}#side{flex:none;width:120px;height:40px}
+#who b,#who span{display:block}#who span{font-size:14px;line-height:20px;color:var(--soft)}.brand{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:40px}#side{flex:none;width:120px;height:40px}
 #shot{display:flex;gap:16px;align-items:center;margin-bottom:24px;color:inherit;text-decoration:none;border-radius:16px;overflow:hidden;background:var(--glass2)}#shot img{display:block;width:168px;height:112px;object-fit:cover;flex:none}
 #shot span span,#shot b{display:block}#shot b{font-size:20px;line-height:24px;margin-bottom:4px}#shot span span{font-size:14px;line-height:20px;color:var(--soft);overflow-wrap:anywhere}#shot>span{padding-right:8px}#shot.bare{padding:16px}#shot.bare b{text-decoration:underline;font-size:16px}
-#trip{margin:24px 0}
+#trip{margin:16px 0}
 .ends{display:grid;grid-template-columns:1fr 1fr;gap:16px}.ends div:last-child{text-align:right}
 .code{min-height:48px;margin:-8px 0;padding:0;font-size:28px;line-height:32px;font-weight:700;text-decoration:underline dotted 2px;text-underline-offset:6px;text-decoration-color:var(--mark)}.code:disabled{text-decoration:none;cursor:default}
 .ends b{display:block;font-size:28px;line-height:32px}.ends span{font-size:14px;line-height:20px;color:var(--soft);display:block}
@@ -107,22 +110,23 @@ h1,h2,p,dl,dd,ul{margin:0;padding:0}ul{list-style:none}
 #grip::before{content:'';position:absolute;left:50%;top:8px;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:rgba(255,255,255,.45)}
 #grip::after{content:'';position:absolute;inset:0 30% -8px}
 #panel.small #list,#panel.small #detail{overflow:hidden;touch-action:none}
-#panel.open{max-height:68%}
+#panel.open{max-height:62%}
 @media(min-width:800px),(max-height:480px){#grip{display:none}}
 @media(min-width:800px){#panel,#panel.open{left:auto;right:24px;bottom:24px;width:384px;max-height:calc(100% - 128px)}#top{left:24px;right:24px;top:24px}}
 @media(max-height:480px){#panel{left:auto;width:360px;max-height:calc(100% - 88px)}#panel.open{max-height:calc(100% - 16px)}}
 </style>
+<style>@media(max-width:360px){#live dd{font-size:16px}#live div{padding-left:8px}#times{padding:12px 12px 16px}#times #rowT td,#times #rowG td{font-size:16px}#clock b{font-size:20px;line-height:28px}#panel h2#count{font-size:16px}}@media(min-height:481px) and (max-height:620px) and (max-width:799px){#panel.open{max-height:54%}}</style>
 <section id="panel" class="glass" aria-label="Flights" hidden>
 <button id="grip" type="button" aria-expanded="true" aria-label="Shrink the panel"></button>
 <div id="listV" style="display:contents"><header><h2 id="count">Looking for flights</h2><span id="src"></span></header>
 <ul id="list"></ul><p id="none" hidden></p></div>
 <div id="detail" hidden>
-<div class="bar"><button class="quiet" id="back">Back to list</button><span id="turn"></span></div>
-<h2 id="dHead" tabindex="-1"><button id="copy" type="button"><span id="dName"></span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg><small id="copyT" role="status">Copy</small></button></h2><div class="brand"><p id="who"></p><canvas id="side" width="120" height="40" role="img" aria-label="Drawing in the airline's colours" hidden></canvas></div>
+<div class="bar"><button class="quiet icon" id="back" aria-label="Back to list"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="dHead" tabindex="-1"><button id="copy" type="button"><span id="dName"></span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg><small id="copyT" role="status">Copy</small></button></h2></div><div class="brand"><p id="who"><b id="whoA"></b><span id="whoB"></span></p><canvas id="side" width="120" height="40" role="img" aria-label="Drawing in the airline's colours" hidden></canvas></div>
 <div id="trip"><div class="ends"><div><button class="code" id="oC" type="button" aria-haspopup="dialog"></button><span id="oN"></span></div><div><button class="code" id="tC" type="button" aria-haspopup="dialog"></button><span id="tN"></span></div></div>
 <div class="line"><i id="prog"></i></div>
 <div class="ends time" id="clock"><div><b id="cE"></b><span id="cEn"></span></div><div><b id="cL"></b><span id="cLn"></span></div></div><p id="tripN"></p></div>
-<div id="mapBox" hidden><canvas id="map" role="img" aria-label="Map of the path flown so far"></canvas><button class="glass" id="mapB" type="button">Expand map</button></div>
+<p id="late" hidden></p><dl id="live"></dl>
+<div id="mapBox" hidden><canvas id="map" role="img" aria-label="Map of the path flown so far"></canvas><button id="mapB" type="button" aria-label="Open the map full screen"><span class="glass"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></span></button></div>
 <a id="shot" target="_blank" rel="noopener" hidden><img id="shotI" alt="" referrerpolicy="strict-origin"><span><b id="shotR"></b><span id="shotB"></span><span>airport-data.com</span></span></a>
 <div id="times" hidden><table><thead><tr><td></td><th scope="col" id="hA">Take-off</th><th scope="col" id="hB">Landing</th></tr></thead><tbody><tr id="rowS"><th scope="row">Scheduled</th><td></td><td></td></tr><tr id="rowG"><th scope="row">Actual</th><td></td><td></td></tr><tr id="rowU"><th scope="row">Usual</th><td></td><td></td></tr><tr id="rowT"><th scope="row">Today</th><td></td><td></td></tr></tbody></table><p id="timesN"></p></div>
 <dl id="facts"></dl>
@@ -138,9 +142,10 @@ dialog::backdrop{background:rgba(6,18,38,.5)}
 #apW{display:flex;gap:16px;margin-top:24px}#apT{font-size:40px;line-height:48px;flex:none}#apS{font-size:20px;line-height:24px}#apV,#apO{font-size:14px;line-height:20px;color:var(--soft)}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}.facts dt{font-size:14px;color:var(--soft)}.facts dd{font-size:20px;line-height:24px;font-variant-numeric:tabular-nums}.facts .wide{grid-column:1/-1}
 #apK{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:16px}
-@media(max-width:600px){#apD{width:calc(100% - 16px);max-width:none;margin:auto 8px calc(8px + env(safe-area-inset-bottom));max-height:86%}}
+#set{--glass:rgba(11,31,58,.95);padding:16px 24px 24px}#set .bar{display:flex;justify-content:space-between;align-items:center;position:sticky;top:-16px;margin:-16px -24px 16px;padding:16px 16px 8px 24px;background:#173556;z-index:1}#set .bar h2{margin:0}#set summary{min-height:48px;display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none}#set summary::-webkit-details-marker{display:none}#set summary::after{content:'';width:8px;height:8px;border:solid;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px)}#set details[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}#set details small{margin:8px 0 0}#set>small{margin-bottom:8px}
+@media(max-width:600px){#set,#apD{width:calc(100% - 16px);max-width:none;margin:auto 8px calc(8px + env(safe-area-inset-bottom));max-height:86%}}
 dialog h2{font-size:28px;line-height:32px;margin-bottom:24px}
-fieldset{border:0;margin:0 0 24px;padding:0}legend{padding:0;margin-bottom:8px;font-size:14px;color:var(--soft)}
+fieldset{border:0;margin:0 0 24px;padding:0}legend{padding:0;margin-bottom:8px}
 .seg{display:flex;background:var(--glass2);border-radius:16px;padding:4px}
 .seg label{flex:1;position:relative;text-align:center}
 .seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
@@ -152,15 +157,14 @@ dialog .main{width:100%}
 </style>
 <dialog id="mapD" aria-label="Flight path map"><canvas id="big"></canvas><div class="tools"><button class="glass" id="mX" type="button">Close map</button><button class="glass" id="mO" type="button" aria-label="Zoom out">−</button><button class="glass" id="mI" type="button" aria-label="Zoom in">+</button><button class="glass" id="mF" type="button">Fit</button></div></dialog>
 <dialog id="apD" class="glass" aria-labelledby="apC apN">
-<div class="bar"><h2 id="apC"></h2><button class="quiet" id="apX" type="button">Close</button></div>
+<div class="bar"><h2 id="apC"></h2><button class="quiet icon" id="apX" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 <p id="apN"></p><p id="apL"></p>
 <div id="apR" hidden><canvas id="apM" role="img"></canvas></div>
 <div id="apW" hidden><b id="apT"></b><div><p id="apS"></p><p id="apV"></p><p id="apO"></p></div></div>
 <dl id="apF" class="facts" hidden></dl><div id="apK" hidden></div></dialog>
-<dialog id="set" class="glass" aria-labelledby="setH"><h2 id="setH">Settings</h2><div id="opts"></div>
+<dialog id="set" class="glass" aria-labelledby="setH"><div class="bar"><h2 id="setH">Settings</h2><button class="quiet icon" id="setX" type="button" aria-label="Close settings"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="opts"></div>
 <small>© 2026 Skypoint. Flight data, photos and maps belong to their owners, credited below. A personal, non-commercial project, not affiliated with any airline. Not for navigation.</small>
-<small>Flight positions and recent routes: <a href="https://flyitalyadsb.com" target="_blank" rel="noopener">FlyItalyADSB</a> (CC BY-SA 4.0). Backup positions: <a href="https://adsb.lol" target="_blank" rel="noopener">adsb.lol</a> (ODbL 1.0). Airports: OurAirports. Map: Natural Earth. Airport weather: US National Weather Service. Photos: airport-data.com and the photographers named. Plane colours are simplified drawings, not official artwork. Schedules, when switched on: AeroDataBox. Routes: <a href="https://github.com/vradarserver/standing-data" target="_blank" rel="noopener">Virtual Radar Server</a> contributors, through adsb.lol. Routes and aircraft: <a href="https://www.adsbdb.com" target="_blank" rel="noopener">adsbdb</a>, with route data by David Taylor, Edinburgh and Jim Mason, Glasgow, and aircraft data from <a href="https://planebase.biz" target="_blank" rel="noopener">PlaneBase</a>.</small>
-<button class="main" id="setX">Close settings</button></dialog>
+<details><summary>Data and photo credits</summary><small>Flight positions and recent routes: <a href="https://flyitalyadsb.com" target="_blank" rel="noopener">FlyItalyADSB</a> (CC BY-SA 4.0). Backup positions: <a href="https://adsb.lol" target="_blank" rel="noopener">adsb.lol</a> (ODbL 1.0). Airports: OurAirports. Map: Natural Earth. Airport weather: US National Weather Service. Photos: airport-data.com and the photographers named. Plane colours are simplified drawings, not official artwork. Schedules, when switched on: AeroDataBox. Routes: <a href="https://github.com/vradarserver/standing-data" target="_blank" rel="noopener">Virtual Radar Server</a> contributors, through adsb.lol. Routes and aircraft: <a href="https://www.adsbdb.com" target="_blank" rel="noopener">adsbdb</a>, with route data by David Taylor, Edinburgh and Jim Mason, Glasgow, and aircraft data from <a href="https://planebase.biz" target="_blank" rel="noopener">PlaneBase</a>.</small></details></dialog>
 
 <script>
 {
@@ -257,7 +261,9 @@ const tripOf=p=>trips.get(p.call||p.hex);
 function where(p,now){const s=clamp((now-p.t)/1000,0,60),q=p.gs&&p.track!=null?travel(p,p.track,p.gs*.5144*s):p;return look(me,q,p.m+(p.vr||0)*.00508*s)}
 function match(now){const cone=+cfg.cone,max=+cfg.range*NM,out=[];
   for(const p of planes.values()){p.v=where(p,now);p.off=apart(aim,p.v);if(p.off<=cone&&p.v.d<=max&&p.v.el>-1)out.push(p)}
-  return out.sort((a,b)=>a.off+a.v.d/2e4-b.off-b.v.d/2e4)}
+  const rank=p=>p.off+p.v.d/2e4-(p.hex===lead?2:0);out.sort((a,b)=>rank(a)-rank(b));lead=out[0]?.hex;return out}
+/* The flight at the top keeps its place until another is clearly closer to the middle, so the list does not flicker. */
+let lead=null,nearest=null;
 
 /* ---------- words ---------- */
 const MODEL={A19N:'Airbus A319neo',A20N:'Airbus A320neo',A21N:'Airbus A321neo',A318:'Airbus A318',A319:'Airbus A319',A320:'Airbus A320',A321:'Airbus A321',A332:'Airbus A330-200',A333:'Airbus A330-300',A339:'Airbus A330-900',A343:'Airbus A340-300',A346:'Airbus A340-600',A359:'Airbus A350-900',A35K:'Airbus A350-1000',A388:'Airbus A380',BCS1:'Airbus A220-100',BCS3:'Airbus A220-300',B712:'Boeing 717',B734:'Boeing 737-400',B737:'Boeing 737-700',B738:'Boeing 737-800',B739:'Boeing 737-900',B37M:'Boeing 737 MAX 7',B38M:'Boeing 737 MAX 8',B39M:'Boeing 737 MAX 9',B744:'Boeing 747-400',B748:'Boeing 747-8',B752:'Boeing 757-200',B753:'Boeing 757-300',B762:'Boeing 767-200',B763:'Boeing 767-300',B764:'Boeing 767-400',B772:'Boeing 777-200',B77L:'Boeing 777-200LR',B77W:'Boeing 777-300ER',B788:'Boeing 787-8',B789:'Boeing 787-9',B78X:'Boeing 787-10',E170:'Embraer 170',E75L:'Embraer 175',E75S:'Embraer 175',E190:'Embraer 190',E195:'Embraer 195',E290:'Embraer E190-E2',E295:'Embraer E195-E2',CRJ7:'Bombardier CRJ700',CRJ9:'Bombardier CRJ900',CRJ2:'Bombardier CRJ200',DH8D:'Dash 8 Q400',AT72:'ATR 72',AT75:'ATR 72-500',AT76:'ATR 72-600',C172:'Cessna 172',C152:'Cessna 152',C208:'Cessna Caravan',PC12:'Pilatus PC-12',SR22:'Cirrus SR22',P28A:'Piper PA-28',C130:'C-130 Hercules',C17:'C-17 Globemaster',R44:'Robinson R44',EC35:'Airbus H135',EC45:'Airbus H145'};
@@ -335,15 +341,15 @@ function flight(p,r){const s=pathOf(p),now=Date.now()/1000,known=!!r?.fits,off=s
   $('clock').hidden=!(known||off);put($('cE'),off?span(now-off):s?.state==='wait'?'Loading':'Not known');
   put($('cEn'),off?`in the air, ${far(lengthOf(s.pts))} flown`:'time in the air');
   put($('cL'),left?span(left):known?'Not known':'');put($('cLn'),known?`left, ${far(r.left)} to go`:'');
-  $('times').hidden=!known;
+  $('times').hidden=!known;$('late').hidden=true;
   if(known){const plan=(weeks.get(p.call)?.plan||[]).filter(f=>f.dep.planned&&f.arr.planned&&f.dep.code===r.from.code&&f.arr.code===r.to.code&&f.dep.planned<now+7200&&f.arr.planned>now-21600).sort((a,b)=>Math.abs(a.dep.planned-(off||now))-Math.abs(b.dep.planned-(off||now)))[0];
     const set=(id,a,b,na,nb,show)=>{$(id).hidden=!show;if(show){cell($(id).children[1],a,r.from.tz,na);cell($(id).children[2],b,r.to.tz,nb)}},door=x=>x.gate?'gate '+x.gate:'';
     set('rowS',plan?.dep.planned,plan?.arr.planned,plan?door(plan.dep):'',plan?door(plan.arr):'',!!plan);set('rowG',plan?.dep.actual,plan?.arr.actual,'','expected',!!(plan&&(plan.dep.actual||plan.arr.actual)));
     set('rowU',u?.off,u?.off&&u.off+u.took,'','',!plan&&!!u?.off);set('rowT',off,left&&now+left,'',left?'estimate':'',true);
     $('rowT').firstChild.textContent=plan?'Runway':'Today';put($('hA'),plan?'Departure':'Take-off');put($('hB'),plan?'Arrival':'Landing');
     const d=plan?.dep.actual?plan.dep.actual-plan.dep.planned:!plan&&u?.off&&off?off-u.off:null,m=d==null?0:Math.round(Math.abs(d)/60),than=plan?'schedule':'usual';
-    put($('timesN'),[d==null?'':m<3?(plan?'Left on schedule.':'Took off about when it usually does.'):`${plan?'Left':'Took off'} ${span(Math.abs(d))} ${d<0?'earlier than':'later than'} ${than}.`,
-      !plan&&u?.off?`Usual times come from ${u.n} flights in the last week, not the airline timetable.`:'',plan?'Runway times come from the plane\'s own track, and landing is an estimate.':'These are runway times, and landing is an estimate.'].filter(Boolean).join(' '))}
+    if(d!=null){$('late').hidden=false;$('late').classList.toggle('slow',d>0&&m>=15);put($('late'),m<3?(plan?'Left on schedule':'Took off at its usual time'):`${plan?'Left':'Took off'} ${span(Math.abs(d))} ${d<0?'earlier than':'later than'} ${than}`)}
+    put($('timesN'),[!plan&&u?.off?`Usual times come from ${u.n} flights in the last week, not the airline timetable.`:'',plan?'Runway times come from the plane\'s own track, and landing is an estimate.':'These are runway times, and landing is an estimate.'].filter(Boolean).join(' '))}
   $('mapBox').hidden=!ok;
   if(ok){const k=[picked,s.pts.length,known&&r.to.code,Math.floor(now/3),$('map').clientWidth,!!world].join();if(k!==mapKey){mapKey=k;loadWorld();chart($('map'),null,p,s,r);if($('mapD').open)chart($('big'),eye,p,s,r)}}}
 
@@ -431,11 +437,11 @@ $('copy').onclick=async()=>{const t=$('dName').textContent;try{await navigator.c
 /* ---------- panel ---------- */
 const rows=new Map();
 function row(hex){const li=document.createElement('li'),b=document.createElement('button');b.type='button';
-  b.append(...['b','span','span','span'].map((t,i)=>{const e=document.createElement(t);e.className=['','d','where','d'][i];return e}));
+  b.append(...['canvas','b','span','span','span','span'].map((t,i)=>{const e=document.createElement(t);e.className=['','','d','where','d','what'][i];return e}));
   b.onclick=()=>open(hex);li.append(b);return li}
 const put=(e,s)=>{if(e.textContent!==s)e.textContent=s};
 function draw(){if(!running)return;const now=Date.now();hits=match(now);
-  put($('az'),`${Math.round(aim.az)%360}° ${wind(aim.az)}`);const e=Math.round(aim.el);put($('el'),Math.abs(e)<2?'Level':`${Math.abs(e)}° ${e>0?'up':'down'}`);
+  const e=Math.round(aim.el),head=`${Math.round(aim.az)%360}° ${wind(aim.az)}`,aimed=picked&&planes.get(picked);$('az').dataset.v=head;const say=aimed?.v?guide(aimed):[head,Math.abs(e)<2?'Level':`${Math.abs(e)}° ${e>0?'up':'down'}`];$('dir').classList.toggle('guide',!!aimed);put($('az'),say[0]);put($('el'),say[1]);nearest=null;
   if(picked)return detail();
   if(held)return;
   const n=hits.length,show=hits.slice(0,20);
@@ -443,16 +449,19 @@ function draw(){if(!running)return;const now=Date.now();hits=match(now);
   put($('src'),demo?'Sample flights':!feedOK&&loaded?'Reconnecting':source);
   $('none').hidden=n>0;
   if(!n){let s='Finding aircraft around you.';if(!feedOK&&!loaded)s='The flight feeds are not answering. Trying again every few seconds.';
-    else if(loaded){const near=[...planes.values()].filter(p=>p.v&&p.v.el>0&&p.v.d<=+cfg.range*NM).sort((a,b)=>a.off-b.off)[0];s=near?`Closest is ${title(near)}. ${steer(near)}.`:'Nothing is being tracked in range. Try a longer range in Settings.'}put($('none'),s)}
+    else if(loaded){const near=[...planes.values()].filter(p=>p.v&&p.v.el>0&&p.v.d<=+cfg.range*NM).sort((a,b)=>a.off-b.off)[0];nearest=near?.hex;s=near?`Closest is ${title(near)}. ${steer(near)}.`:'Nothing is being tracked in range. Try a longer range in Settings.'}put($('none'),s)}
   const ul=$('list'),keep=new Set(show.map(p=>p.hex));for(const[h,li]of rows)if(!keep.has(h)){li.remove();rows.delete(h)}
   show.forEach((p,i)=>{if(i<4)findTrip(p);let li=rows.get(p.hex);if(!li)rows.set(p.hex,li=row(p.hex));
-    const c=li.firstChild.children,r=route(p);put(c[0],title(p));put(c[1],far(p.v.d));put(c[2],r&&r.fits?`${r.from.city} to ${r.to.city}`:r?.g?.to?`Landing at ${r.g.to.city}`:r?.g?.from?`Left ${r.g.from.city}`:model(p));put(c[3],high(p.alt));
+    const c=li.firstChild.children,r=route(p);badge(c[0],p);put(c[1],title(p));put(c[2],far(p.v.d));const kindOf=[tripOf(p)?.airline,model(p)].filter(Boolean).join(', ');put(c[3],r&&r.fits?`${r.from.city} to ${r.to.city}`:r?.g?.to?`Landing at ${r.g.to.city}`:r?.g?.from?`Left ${r.g.from.city}`:model(p));put(c[4],high(p.alt));put(c[5],c[3].textContent===model(p)?tripOf(p)?.airline||'':kindOf);
     if(ul.children[i]!==li)ul.insertBefore(li,ul.children[i]||null)})}
+/* The same little plane as in the sky, so a row and its plane can be matched by eye. */
+function badge(c,p){const k=p.type+paint(p).join();if(c.dataset.k===k)return;c.dataset.k=k;const q=Math.min(devicePixelRatio||1,3);c.width=c.height=40*q;c.setAttribute('aria-hidden','true');const g=c.getContext('2d');g.setTransform(q,0,0,q,20*q,20*q);g.rotate(45*D);g.scale(1.2,1.2);plane(g,p,false)}
+function guide(p){const a=Math.round(diff(p.v.az,aim.az)),b=Math.round(p.v.el-aim.el),s=[];if(Math.abs(a)>4)s.push(`Turn ${a>0?'right':'left'} ${Math.abs(a)}°`);if(Math.abs(b)>4)s.push(`Tilt ${b>0?'up':'down'} ${Math.abs(b)}°`);return s.length?[s[0],s[1]||$('az').dataset.v]:['Straight ahead',$('az').dataset.v]}
 function steer(p){const a=Math.round(diff(p.v.az,aim.az)),b=Math.round(p.v.el-aim.el),s=[];if(Math.abs(a)>4)s.push(`Turn ${a>0?'right':'left'} ${Math.abs(a)}°`);if(Math.abs(b)>4)s.push(`${s.length?'tilt':'Tilt'} ${b>0?'up':'down'} ${Math.abs(b)}°`);return s.join(', ')||'Straight ahead'}
 let sideFor='';
 function detail(){const p=planes.get(picked);if(!p){close();return}
   findTrip(p);findPath(p);findWeek(p);const k=p.call||p.hex,t=tripOf(p),r=route(p);
-  put($('turn'),steer(p));put($('dName'),title(p));put($('who'),t?.airline||t?.aircraft?.owner||(t===null?'Looking up this flight':'Operator not listed'));
+  put($('dName'),title(p));put($('whoA'),t?.airline||t?.aircraft?.owner||(t===null?'Looking up this flight':'Operator not listed'));put($('whoB'),model(p));
   const known=!!r?.fits;for(const s of document.querySelectorAll('#trip .ends,#trip .line'))s.hidden=!known;
   if(known){put($('oC'),r.from.code);put($('oN'),r.from.city);put($('tC'),r.to.code);put($('tN'),r.to.city);$('prog').style.width=r.part*100+'%';
     put($('tripN'),`${r.split?`Not certain: another source says ${r.split.from.code} to ${r.split.to.code}.`:''}`)}
@@ -460,12 +469,18 @@ function detail(){const p=planes.get(picked);if(!p){close();return}
     put($('tripN'),g.to?`Looks like it is landing here, judging by its descent. ${far(dist(p,g.to))} to go.`:pathOf(p)?.origin?'It took off from here. Where it is going is not listed.':'Looks like it took off from here, judging by its climb.')}
   else put($('tripN'),t===null?'Looking up the route.':r?'Route not known. The listed one does not match where this plane is or where it is heading.':'No route is listed for this flight.');
   for(const i of['oC','tC'])$(i).disabled=$(i).textContent==='?';photo(p);const sk=p.hex+p.call+p.type,jet=!['prop','heli','turbo'].includes(kind(p.type));$('side').hidden=!jet||!branded(p);if(sideFor!==sk){sideFor=sk;if(jet)side($('side'),p)}flight(p,r);
-  const f=[['Altitude',high(p.alt)],['Speed',fast(p.gs)],['Distance from you',far(p.v.d)],['Heading',p.track==null?'Unknown':`${Math.round(p.track)}° ${wind(p.track)}`],['Climb',climb(p.vr)],['Registration',p.reg||'Unknown'],['Aircraft',model(p),1],['Callsign',p.call||'None',1]];
+  const lv=$('live');if(!lv.children.length)for(const n of['Altitude','Speed','From you']){const d=document.createElement('div');d.append(...['dt','dd','small'].map(x=>document.createElement(x)));d.firstChild.textContent=n;lv.append(d)}
+  [[high(p.alt),p.vr==null||Math.abs(p.vr)<150?'Level':p.vr>0?'Climbing':'Descending'],[fast(p.gs),p.track==null?'':'Heading '+wind(p.track)],[far(p.v.d),'To the '+wind(p.v.az)]].forEach((x,i)=>{put(lv.children[i].children[1],x[0]);put(lv.children[i].children[2],x[1])});
+  const f=[['Registration',p.reg||'Unknown'],['Callsign',p.call||'None'],['Climb rate',climb(p.vr)],['Heading',p.track==null?'Unknown':`${Math.round(p.track)}° ${wind(p.track)}`]];
   const dl=$('facts');if(!dl.children.length)for(const x of f){const d=document.createElement('div');if(x[2])d.className='wide';const a=document.createElement('dt'),b=document.createElement('dd');a.textContent=x[0];d.append(a,b);dl.append(d)}
   f.forEach((x,i)=>put(dl.children[i].lastChild,x[1]));
   $('more').hidden=demo;$('fa').hidden=demo||!/^[A-Z0-9]{3,8}$/i.test(p.call);$('fa').href='https://www.flightaware.com/live/flight/'+encodeURIComponent(p.call);$('more').href='https://adsb.lol/?icao='+encodeURIComponent(p.hex)}
-function open(hex){const keep=small&&!!picked;picked=hex;$('listV').style.display='none';$('detail').hidden=false;$('panel').classList.add('open');$('detail').scrollTop=0;copied(false);mapKey='';draw();$('dHead').focus({preventScroll:true});if(small&&!keep)snap(false,false)}
-function close(){const h=picked;if(small)snap(false,false);picked=null;held=false;$('listV').style.display='contents';$('detail').hidden=true;$('panel').classList.remove('open');draw();(rows.get(h)?.firstChild||$('sky')).focus({preventScroll:true})}
+/* The phone's back swipe returns to the list instead of leaving the page. */
+let stepped=false,skip=0;
+addEventListener('popstate',()=>{if(skip){skip--;return}if(!stepped)return;stepped=false;for(const d of document.querySelectorAll('dialog[open]'))d.close();if(picked)shut()});
+function close(){if(stepped){stepped=false;skip++;history.back()}shut()}
+function open(hex){if(!stepped&&!PREVIEW)try{history.pushState({flight:1},'');stepped=true}catch{}const keep=small&&!!picked;picked=hex;$('listV').style.display='none';$('detail').hidden=false;$('panel').classList.add('open');$('detail').scrollTop=0;copied(false);mapKey='';draw();$('dHead').focus({preventScroll:true});if(small&&!keep)snap(false,false)}
+function shut(){const h=picked;if(small)snap(false,false);picked=null;held=false;$('listV').style.display='contents';$('detail').hidden=true;$('panel').classList.remove('open');draw();(rows.get(h)?.firstChild||$('sky')).focus({preventScroll:true})}
 $('back').onclick=close;
 $('list').addEventListener('pointerdown',()=>held=true);for(const x of['pointerup','pointercancel'])addEventListener(x,()=>setTimeout(()=>held=false,350));
 addEventListener('keydown',e=>{if(e.key==='Escape'&&picked&&!document.querySelector('dialog[open]'))close()});
@@ -544,11 +559,12 @@ async function photo(p){const box=$('shot');if(shotFor===p.hex)return;shotFor=p.
   if(!shots.has(p.hex)){shots.set(p.hex,null);try{const r=await fetch(API+'/api/photo?hex='+p.hex);if(r.ok)shots.set(p.hex,await r.json())}catch{shots.delete(p.hex)}}
   const s=shots.get(p.hex);if(shotFor!==p.hex||!s?.image)return;const i=$('shotI');const show=ok=>{if(shotFor!==p.hex)return;i.hidden=!ok;box.classList.toggle('bare',!ok);$('shotR').textContent=ok?p.reg||'This aircraft':`See a photo of ${p.reg||'this plane'}`;box.hidden=false};i.onload=()=>show(true);i.onerror=()=>show(false);i.alt=`${p.reg||'This aircraft'}, photographed by ${s.by}`;i.src=s.image;box.href=s.link;$('shotB').textContent='Photo by '+s.by}
 
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let sun={az:220,el:20},sunT=0,glowKey='';
 function frame(){requestAnimationFrame(frame);if(document.hidden)return;const now=Date.now();
   if(now-sunT>20000){sunT=now;const s=me&&!demo?me:{lat:40,lon:-new Date().getTimezoneOffset()/4};sun=sunAt(now,s.lat,s.lon)}
-  const wide=W>=800,pan=$('panel');ppd=clamp(Math.min(W,H)/52,6,13);
-  if(running){const r=pan.getBoundingClientRect();mid=wide||H<480?[(r.left||W)/2,H*.5]:[W/2,Math.max(200,88+((r.top||H)-88)*(.5+.16*clamp((22-aim.el)/22,0,1)))]}else mid=[W/2,H*(H<700?.24:.38)];
+  const wide=W>=800,pan=$('panel');const base=clamp(Math.min(W,H)/52,6,13);
+  if(running){const r=pan.getBoundingClientRect(),top=(r.top||H)-96,want=wide||H<480?base:clamp(Math.min(base,(top/2-8)/+cfg.cone),2.4,13);ppd+=Math.abs(want-ppd)<.02||calm?want-ppd:(want-ppd)*.18;mid=wide||H<480?[(r.left||W)/2,H*.5]:[W/2,Math.max(picked?0:200,88+((r.top||H)-88)*(.5+(picked?0:.16)*clamp((22-aim.el)/22,0,1)))]}else ppd=base,mid=[W/2,H*(H<700?.24:.38)];
   const[zen,mids,hor,gnd]=light(sun.el),key=mids.join();if(key!==glowKey){glowKey=key;document.documentElement.style.setProperty('--glow',key)}
   /* sky gradient, fixed to the real horizon */
   const y=e=>{const q=view(aim.az,e);return q?q[1]:e>aim.el?-4000:4000},y0=y(0),y1=Math.min(y(75),y0-60),g=cx.createLinearGradient(0,y1,0,y0);
@@ -565,6 +581,9 @@ function frame(){requestAnimationFrame(frame);if(document.hidden)return;const no
   cx.textAlign='center';cx.textBaseline='top';for(let a=0;a<360;a+=15){if(Math.abs(diff(a,aim.az))>60)continue;const q=view(a,0);if(!q)continue;const big=a%45===0;cx.fillStyle='rgba(255,255,255,.7)';cx.fillRect(q[0]-.5,q[1],1,big?10:6);if(big&&running){cx.font='700 16px B612,Verdana,sans-serif';cx.fillStyle='#fff';cx.fillText(wind(a),q[0],q[1]+14)}}
   /* where you are pointing */
   if(running){const rad=ppd*+cfg.cone;cx.save();cx.beginPath();cx.arc(mid[0],mid[1],rad,0,7);cx.fillStyle='rgba(255,255,255,.07)';cx.fill();cx.strokeStyle='rgba(255,255,255,.6)';cx.lineWidth=1.5;cx.stroke();cx.fillStyle='#fff';cx.beginPath();cx.arc(mid[0],mid[1],2.5,0,7);cx.fill();cx.restore()}
+  /* an arrow from the middle toward the chosen flight, or toward the closest one when none are in the circle */
+  {const p=running&&planes.get(picked||nearest);if(p?.v&&(p.off=apart(aim,p.v))>4){const q=view(p.v.az,p.v.el),a=q&&q[2]>.3?Math.atan2(q[1]-mid[1],q[0]-mid[0]):Math.atan2(aim.el-p.v.el,diff(p.v.az,aim.az)),rim=ppd*+cfg.cone,len=q&&q[2]>.3?Math.hypot(q[0]-mid[0],q[1]-mid[1])-30:1e4,end=Math.min(rim-10,len);
+    if(end>18){cx.save();cx.translate(mid[0],mid[1]);cx.rotate(a);cx.strokeStyle=cx.fillStyle=picked?'#ffc933':'#fff';cx.lineWidth=2.5;cx.lineCap='round';cx.setLineDash([1,7]);cx.beginPath();cx.moveTo(10,0);cx.lineTo(end-10,0);cx.stroke();cx.setLineDash([]);cx.beginPath();cx.moveTo(end+4,0);cx.lineTo(end-8,-8);cx.lineTo(end-5,0);cx.lineTo(end-8,8);cx.fill();cx.restore()}}}
   /* aircraft */
   seen=[];if(me){const list=running?[...planes.values()]:hero(now),inCone=new Set(hits.map(p=>p.hex)),labels=hits.slice(0,small?8:4).map(p=>p.hex),boxes=[];
   for(const p of list.map(p=>{p.v=where(p,now);return p}).sort((a,b)=>b.v.d-a.v.d)){if(running&&(p.v.d>+cfg.range*NM||p.v.el<-1))continue;const q=view(p.v.az,p.v.el);if(!q||q[0]<-60||q[0]>W+60||q[1]<-60||q[1]>H+60)continue;
@@ -578,7 +597,7 @@ function frame(){requestAnimationFrame(frame);if(document.hidden)return;const no
     /* Try below, above and either side; take the first spot that covers no other plane, or the least crowded one. */
     let best=null;for(const[X,Y]of[[q[0],q[1]+o],[q[0],q[1]-o],[q[0]+w/2+16*sc+4,q[1]],[q[0]-w/2-16*sc-4,q[1]],[q[0],q[1]+o+26],[q[0],q[1]-o-26]]){const n=fit(X,Y);if(n>=0&&(!best||n<best[0]))best=[n,clamp(X,w/2+8,W-w/2-8),Y];if(n===0)break}
     if(!best||(best[0]&&!m))continue;const[,x,y]=best;used.push([x,y,w]);if(Math.abs(y-q[1])>o+9){cx.strokeStyle='rgba(255,255,255,.7)';cx.lineWidth=1;cx.beginPath();cx.moveTo(q[0],q[1]+Math.sign(y-q[1])*15*sc);cx.lineTo(q[0],y);cx.stroke()}
-    cx.fillStyle=m?'#ffc933':'rgba(11,31,58,.78)';cx.beginPath();cx.roundRect(x-w/2,y-12,w,24,12);cx.fill();cx.fillStyle=m?'#12233c':'#fff';cx.fillText(t,x+ink/2,y+1);if(ink){const[a,b,c]=paint(p),l=x-w/2+7;cx.save();cx.beginPath();cx.arc(l+6,y,6,0,7);cx.fillStyle=b;cx.fill();cx.clip();cx.fillStyle=c;cx.fillRect(l,y+1.5,12,5);cx.restore();cx.lineWidth=1;cx.strokeStyle='rgba(255,255,255,.8)';cx.beginPath();cx.arc(l+6,y,6,0,7);cx.stroke()}}}
+    const top=!picked&&p.hex===lead;cx.fillStyle=m?'#ffc933':top?'#fff':'rgba(11,31,58,.78)';cx.beginPath();cx.roundRect(x-w/2,y-12,w,24,12);cx.fill();cx.fillStyle=m||top?'#12233c':'#fff';cx.fillText(t,x+ink/2,y+1);if(ink){const[a,b,c]=paint(p),l=x-w/2+7;cx.save();cx.beginPath();cx.arc(l+6,y,6,0,7);cx.fillStyle=b;cx.fill();cx.clip();cx.fillStyle=c;cx.fillRect(l,y+1.5,12,5);cx.restore();cx.lineWidth=1;cx.strokeStyle='rgba(255,255,255,.8)';cx.beginPath();cx.arc(l+6,y,6,0,7);cx.stroke()}}}
 }
 /* start screen: three planes crossing the evening, day or night sky */
 function hero(now){return[[0,190,9,11000,460,62],[1,232,17,10600,440,118],[2,205,30,9800,430,300]].map(([i,az,km,m,gs,tr])=>{const c=travel(me,az,km*1000),s=((now-T0)/1000+i*20)%90-45;return{hex:'h'+i,...travel(c,tr,gs*.5144*s),m,gs,track:tr,vr:0,t:now}})}
@@ -599,7 +618,8 @@ $('tipB').onclick=()=>{$('tip').hidden=true;tipDone?.();tipDone=null};
 $('alignB').onclick=()=>{if(!sensor)return tip('Aligning corrects your phone compass. This device has no motion reading, so drag the sky to look around.','Got it');
   aligning=true;tip('Point at a plane you can see, then drag the sky sideways until that plane sits in the middle.','Save alignment',()=>{aligning=false;store.set('align',alignOff)})};
 $('opts').innerHTML=OPTS.map(([k,l,o])=>`<fieldset><legend>${l}</legend><div class="seg">${o.map(([v,t])=>`<label><input type="radio" name="${k}" id="${k}-${v}" value="${v}"${cfg[k]===v?' checked':''}><span>${t}</span></label>`).join('')}</div></fieldset>`).join('');
-$('opts').onchange=e=>{cfg[e.target.name]=e.target.value;store.set('cfg',cfg);draw();if(e.target.name==='range')poll()};
+const ranges=()=>{for(const[v,mi,km]of[['25',30,45],['50',60,90],['100',115,185]])$('range-'+v).nextSibling.textContent=air()?`${mi} miles`:`${km} km`};ranges();
+$('opts').onchange=e=>{cfg[e.target.name]=e.target.value;store.set('cfg',cfg);ranges();draw();if(e.target.name==='range')poll()};
 $('setB').onclick=()=>$('set').showModal();$('setX').onclick=()=>$('set').close();$('set').onclick=e=>{if(e.target===$('set'))$('set').close()};
 
 /* ---------- start ---------- */
