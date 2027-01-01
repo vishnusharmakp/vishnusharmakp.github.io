@@ -490,6 +490,10 @@ h1 {
 .prose p:last-child { margin-bottom: 0; }
 
 .about-portrait { margin: 0; }
+/* Makes casual copying of the photo harder: no right-click save, long-press save, drag or print. Screenshots cannot be blocked by a web page. */
+.about-portrait, .about-portrait img { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.about-portrait img { pointer-events: none; -webkit-user-drag: none; }
+@media print { .about-portrait { display: none !important; } }
 
 .about-portrait img {
   display: block;

@@ -25,6 +25,7 @@ USER_AGENT = "VishnuSharmaPortfolio/1.0 (+https://www.vishnusharmakp.com)"
 TARGET = 12
 MAX_PER_TOPIC = 3
 MIN_ITEMS = 8
+MAX_FEED_BYTES = 5_000_000
 
 # Every kept headline must name one of these in the title. "fraud" also covers
 # "payment fraud". "account takeover" is the spelled-out form of ATO.
@@ -145,7 +146,10 @@ def fetch_xml(query: str) -> bytes:
     )
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=25) as response:
-        return response.read()
+        body = response.read(MAX_FEED_BYTES + 1)
+    if len(body) > MAX_FEED_BYTES:
+        raise OSError("feed is unexpectedly large")
+    return body
 
 
 def clean_title(title: str, source: str) -> str:
@@ -168,7 +172,7 @@ def parse_feed(xml_bytes: bytes, topic: str) -> list[dict[str, str]]:
         source = (node.findtext("source") or "").strip()
         published = (node.findtext("pubDate") or "").strip()
         title = clean_title(raw_title, source)
-        if len(title) < 24 or not url.startswith("http") or not title_ok(topic, title):
+        if len(title) < 24 or not url.startswith("https://news.google.com/") or not title_ok(topic, title):
             continue
         try:
             published_at = parsedate_to_datetime(published).astimezone(timezone.utc)
