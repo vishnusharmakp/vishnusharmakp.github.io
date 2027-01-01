@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-31T20:01:50+00:00",
+  "updated": "2027-01-01T20:11:57+00:00",
   "source": "Google News RSS",
   "items": [
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "source": "The Hacker News",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzdXR3ZvaERKek5hYkRmLTlkeHhxakdIaldnNGY0eERzeDN6d09vU2JGQzZqUkpZY0xDVy1rMFdaSHg2VGtGNUR2MDhVRnNiUFRobXNBZEU3THVweFRqMWFfR28zbFB0YllwcDhxVjlBcXpqSTlfaVBzajdCbF9qRA?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Seven best chargeback management solutions for omnichannel retailers",
+      "source": "Retail Technology Innovation Hub",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRTJwblZnMHZ5aWdhMWc2enh4ZzU2SHB6Y3hON1JpeTZ2eVBLTkM4QjNIOHZHbFpicFFKYTFkWC1mTnBqUkRJVFAxeDJGQzVEZFdOSzRXVWY1UG9IQmhON2VIT0Z5Q0x2NW5WMTFsNTVBSG9WU3YwNGpTSzB1eFZlTTcwNWZJMmVwSGs4S29PUWJjMERscXkySy1FYUxUcnN2UUd5SXlleV9kbXlseXVRX2tkYi05RTMtQUVLbUJOMA?oc=5",
+      "topic": "Chargebacks"
+    },
+    {
+      "title": "Scams, Fraud & Identity Theft: Protecting Seniors and Their Families — Aug 17, 2027",
+      "source": "Community Impact",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN000Q0xGT3pDUVQ3T0xwRUsxQ1NrUnluN2xuN21tU1kwbEpsTVdsREoyYzJMVEZtRVdiclkyVWstNVU0OF9DRTI3MGxRR3g5LW1fWVJlVnNCR1U0TnhYYVRpYnVjeUx2c2IwN0RzYmVVV2hqd0xBcW1Tc2JrMTB4a3VYbXBoajJBYjM5bmFaenlRNTgxblNFSDdjVjFUNkc4VHdmekplVGpodXBoT2tjUGF0X3lOTmpYUFV4YWYzdHVUd2RqSHo3cjFNUW9Ib0xwZDY5aGZsTUJzeDRmS3E2cHFqeTM?oc=5",
+      "topic": "Identity & ATO"
+    },
+    {
+      "title": "Cambodia Scam Factories Used ChatGPT And Gemini To Identify Vulnerable Social Media Users, AP Probe Reveals",
+      "source": "News Mobile",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbUhXN0liV3lISGJtQkdRNTRwaFJTVVk4M09pczFxVW5mRmVaRk1nMFJ4WjNGd0djX1pYX2UwY0h1TU1kckdGdGVpSXVSZG5DYTViZWlSc25DaUlCV3RpVTZHbE8zSlN0eVFnanRxaXEtM0VHSjNieGlWa1l3U0stTm94VjlzY0JoZ3ZNem1PcjhpMTZORzZsNUlnSHlVU3QwdkhwWWtwS09zYWJ6TUxTRlpTZ0ZHYk5MV2JnZTZUMnZMa296VXRUb2JCcjF6akFtRnhtMHpfRnVVNllHVUVlcDNn?oc=5",
+      "topic": "Data & AI"
+    },
     {
       "title": "Pre-Payment Fraud Checks Become Law, Treasury Data Access Pared",
       "source": "Legis1",
@@ -38,32 +66,11 @@
       "topic": "Data & AI"
     },
     {
-      "title": "AI Detects Potential Scientific Research Fraud",
-      "source": "Greek City Times",
-      "date": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2E2UzdHcG5GNy05S0ZDQUhtSzBOTWNRNVp4Q0dIcXE3TEZKcjlSWEM1OVdzVXNmS09tbnE4MkhPYnJudUNHLXFYNTl6U2RMSzFSQWd0aDh3M01wT1oxX3ltZzktaXQwX19hMktmWFJDRTBDMklncllZaU1sRGkyQ2lDOWFzcnNhVDU3N0Rn?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "Kansas unemployment system cyberattack raises identity theft concerns",
-      "source": "KSN.com",
-      "date": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOFVCZ2pLM0tmcko2aTJrX1BqWS12QkxSVEZKYjBEQ3BYZENWNEN3UHRpXzdOdmJxMnJidDM1Vm9QeDc2ejBNdXNybHZULTJ5MG9uNjQ0Yml2dUdRLTRxenZMYkhYd1hMb3pDVHQwMl9IWk9SWjFhakF4V09MZzZ0Y0RQTVdwaEJ6NGs4NGE1S1MzYjhHd3Vkc1VROS1WbE94NFhuZ041UTc?oc=5",
+      "title": "From deepfakes to digital identity theft: What Malaysia’s new Cybercrimes Act covers from Jan 1",
+      "source": "Newswav",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOazduQ0ZEZ0JtUTUzRXBzMGk2a0k5T3Yza0ZUb1VXbENqdnpndTRpV2FxOXNxa1VwTTl4OHpPVmVMbU9nOXRyZHpEU2U2WV9Ia0p4Tm9DTHNfWU16NUw3eGdzWmJ5b0k0WmtkNF81QjU0aml2ZWlTWHhHdDZpVXZ2aVd0YlBLSWo1R2N6ZVJzdlhHaV9fZE9ocC0xWERRODg0b2lTRUo2bGtUdXJPVHhpVVBESFJ4SmM?oc=5",
       "topic": "Identity & ATO"
-    },
-    {
-      "title": "Soldier who bet on Maduro raid found guilty of wire fraud",
-      "source": "Modern Ghana",
-      "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BbzU4QzlrR0NYVGlPbm5kcmVrbkhmQko0Z05idlBBUGlXRy1uQ2dOZW5qNWx2azhuQmE1dGlpWjAwSzdRM3ptVlE5Yzhtc3hOUmQ4OE1ERVd5Q3N0SjQw0gFcQVVfeXFMTnZZZ0QzaWlzVEtSZi1Ycy1Qd2gwRjluR1lxTlZjNUZCRzlCYk9tLUJGUGRfS1dSaENmYTRvT3FvT2sydjVjc1ZpOXlrZ2lPRkJwTFFuU3lEdU1NVEk?oc=5",
-      "topic": "Scams & financial crime"
-    },
-    {
-      "title": "Fact Check: Email from irs@service.govdelivery.com Is REAL IRS Address -- Not a 'Trump Accounts' Scam",
-      "source": "Lead Stories",
-      "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWXRmV0JKY1F0YmNmR0FqWVdZRVk5ZlM1LTBqM1huZUZvZnJaTWQ4Q1VzNGhfWXpJVHFqNlVzWlB2amk1SUgxYjRlZlZIRVladUNyOEJWaGpXZWFlTUJHMTRrT05vdGdTYS00WVBrbktwVjhkdEtCZkkta2lSVkp6WEFZMF9nUWRGT194UkUtdnpINmJYN25hbHVvcjlseXhlZ0JUcDFBeWYzc3RURjFDelNMeERTMmdmR3NuLUsyYWo0NDFKNER2TnlVMnd2Z00zeFA0OUktMA?oc=5",
-      "topic": "Scams & financial crime"
     },
     {
       "title": "Chargeback Debt Collection Services For Small Businesses: Recovery Guide Release",
@@ -77,13 +84,6 @@
       "source": "Home Accents Today",
       "date": "2026-12-22",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3FKTFBrZFViODZDMXdlVDNhYkpsdHFvakx1VTJCd1BrRHh0ZlhMWjBwYm9zV3hyX092VURPWmhNUlR6ckxpbWYwczNtVmxZVjFxaktINnVIT2hNWU91UVRGbDUyWHg4UmpEUGZRYmlqVURwRmt0b0F6UVFUemhVdTBVeFpMZVdOSGg0UE1hTDZCN2xSMGUtSGVOWUh5bS1n?oc=5",
-      "topic": "Chargebacks"
-    },
-    {
-      "title": "$5,800 chargeback delayed his StubHub refund",
-      "source": "MoneyWise.com",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblJ4bmJmR1lQenNSZ2dMV2N4WWpMc1g4bXhtOHMwNm5CR29XR3p3QUNVYTZtXzFmbzlCSXprYWJfRlk1QUVGaC1KS3BDTjdQbS1mbllzNWZEdjFTaXlfejduUEdFdUxndk9ITHRIVWdQTk42Sk5VSTNzT0QwaVFoa3lhUFktVGU2cnJQa05oY3Q1Yjhud2ViWVhR?oc=5",
       "topic": "Chargebacks"
     }
   ]
