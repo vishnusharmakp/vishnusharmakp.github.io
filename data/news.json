@@ -1,19 +1,47 @@
 {
-  "updated": "2027-01-01T20:11:57+00:00",
+  "updated": "2027-01-02T18:37:37+00:00",
   "source": "Google News RSS",
   "items": [
     {
-      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-      "source": "The Hacker News",
-      "date": "2027-01-01",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzdXR3ZvaERKek5hYkRmLTlkeHhxakdIaldnNGY0eERzeDN6d09vU2JGQzZqUkpZY0xDVy1rMFdaSHg2VGtGNUR2MDhVRnNiUFRobXNBZEU3THVweFRqMWFfR28zbFB0YllwcDhxVjlBcXpqSTlfaVBzajdCbF9qRA?oc=5",
+      "title": "Sellsy CRM and Invoicing Breach Exposed Bank Details and SEPA Mandates: Watch for Payment Fraud Now",
+      "source": "Rescana",
+      "date": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYUNyd01nUDJwVklkQkx3Mkl5OU9IUGtrbHA2bDI5anljNE9RRTY5V3JhRU1fTFBYT0NQbExOYUk1VkwyTEQ0TTYxVk01ODFFSmw0Q2VkbklMRldaSEc5Y29XZFRFYlZpQXFPbWZkLU1SSmVlY0FiN3k2UHVGNzdCTUhfaDk4QUZBa3BWQWpMMVFXZ2NEYUUtS1c4YjE1V0pGV29Ga3FpRlNKSXVJcUE4djB5N2xZME1ReU5ZVUR5cE8?oc=5",
+      "topic": "Payment fraud"
+    },
+    {
+      "title": "IT and Cybersecurity for New York Real Estate Investment Firms: Why Wire Fraud Peaks Over the Holidays",
+      "source": "Eagle-Tribune",
+      "date": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZHd1RGlybXVXU1BYdnpxaTBGLVRUY2MwR3dhR0hCY2VEY2VyU25KZ1l4aFY0MG0xMHBWQ0tLNnlLVGVtOEpqc29RSm02bHd6SmgwZVY4MEtoU0xyYVdrSjI1QVVGSUZGZk5kendjNlhiRHF1NWQ4ZHNFbUI4SHRJUkpTUXFKX09TanY1UWlFVkZjbzM1M3BXNXdtdHRhMThsWGszalBxVF9qRi1pbGN4N2l0NXl6YjU1TXdUUER4VndnVl9uZ3hPei13Ui1QN3dqYmNnejlTMFFfODFkYUtTbHhHb0tfWFViaE9CUmVsVnRHd3ZSaURNRVpGMm1uNndhNGd0LQ?oc=5",
+      "topic": "Scams & financial crime"
+    },
+    {
+      "title": "Phishing 2.0: AI makes online scams more convincing",
+      "source": "SecNews.gr",
+      "date": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fWVc1VnFSc1BOa2tia09oaVROX2RQM21CWHlsMk1XVExIV3ZfSVM3TGd5RHVQbGFHNkRPcUpCMnRPSkFoSG12RUNfQjRTeVlvY1EyMnBIMEVTMjZxZ0ZodWM2UkJGWnBDdU9xSk9idlMwanF5RDhGYQ?oc=5",
       "topic": "Data & AI"
+    },
+    {
+      "title": "Anthropic Says It Sent Claude Chat Titles to Fraud Prevention Company Sift for Over 2 Years",
+      "source": "Thought Catalog",
+      "date": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNakxhdXg2TXowdGc5dlZKRmZGYk9DcXMwSzNVQ3ZjRHBmc3lfNVBjQlpCT1BBSGYzZDdEME5CNXRKVGZvVHQ2ZW93aElnek5wbmtQYTctMWpUc0FmLU9hZW5BNXZ6aGh5ajRFdTV5VlNZLUFxYXk1WjhPckVSVlRNLWpleWxBeGtXS3NMRy02dzBhZnVPMGZaT25hXzhvM3ZCNjdNVnFzMWVTdjVQN2R0WVlpRTU2S21BZy00Ymhwc0h3UERKdUJLUDRJeVkycTlITndXdkN2ODM?oc=5",
+      "topic": "Data & AI"
+    },
+    {
+      "title": "Princess Cruises Phishing Scam Uses Real Booking Details",
+      "source": "Forbes",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOW90cFM0Q2xuc1RGOUQ5SmtobmNjQ0V2MVd3NDZDSlo1ekdETGdOQmEwWF8wMGFiSjZjVk11T2tGLXVDcmtacjc1bWYwQS10bS1UM0hiSjdjSF9Oell0b0pHXzllbU9QQ1NpZW9zeTA3b1Z2REFWWHNKWXNiaFZRb1YwQ2xsR002aVRNaXhHU2lwZ3c0OFBqS0NYT0RkbHNFLU9UVnZUU192QjlQUEY0?oc=5",
+      "topic": "Scams & financial crime"
     },
     {
       "title": "Seven best chargeback management solutions for omnichannel retailers",
       "source": "Retail Technology Innovation Hub",
       "date": "2027-01-01",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRTJwblZnMHZ5aWdhMWc2enh4ZzU2SHB6Y3hON1JpeTZ2eVBLTkM4QjNIOHZHbFpicFFKYTFkWC1mTnBqUkRJVFAxeDJGQzVEZFdOSzRXVWY1UG9IQmhON2VIT0Z5Q0x2NW5WMTFsNTVBSG9WU3YwNGpTSzB1eFZlTTcwNWZJMmVwSGs4S29PUWJjMERscXkySy1FYUxUcnN2UUd5SXlleV9kbXlseXVRX2tkYi05RTMtQUVLbUJOMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRDAydDI1YU0yeE9tRmtqQ0pPeWZ0ZFpKWWpodVdBcWYySXdxZHZRa2lpRUdGeVl3WTlERFNpSXMzeHo0SVVVWmVhdFNWaHdUUFRPOVlraURsRWNmOVljcHlOU1dhQjMzN3lUdHYxSnRKMHlCZVcyLTVNeGxNakJFNnIwbXhwYUJsZFBpS18tZlFWWk1OUUYwdmhWanJ6Mk92MFZQb2YtdVZfY1NlX1BJaEpMRVJ1cklNb3c?oc=5",
       "topic": "Chargebacks"
     },
     {
@@ -22,13 +50,6 @@
       "date": "2027-01-01",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN000Q0xGT3pDUVQ3T0xwRUsxQ1NrUnluN2xuN21tU1kwbEpsTVdsREoyYzJMVEZtRVdiclkyVWstNVU0OF9DRTI3MGxRR3g5LW1fWVJlVnNCR1U0TnhYYVRpYnVjeUx2c2IwN0RzYmVVV2hqd0xBcW1Tc2JrMTB4a3VYbXBoajJBYjM5bmFaenlRNTgxblNFSDdjVjFUNkc4VHdmekplVGpodXBoT2tjUGF0X3lOTmpYUFV4YWYzdHVUd2RqSHo3cjFNUW9Ib0xwZDY5aGZsTUJzeDRmS3E2cHFqeTM?oc=5",
       "topic": "Identity & ATO"
-    },
-    {
-      "title": "Cambodia Scam Factories Used ChatGPT And Gemini To Identify Vulnerable Social Media Users, AP Probe Reveals",
-      "source": "News Mobile",
-      "date": "2027-01-01",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbUhXN0liV3lISGJtQkdRNTRwaFJTVVk4M09pczFxVW5mRmVaRk1nMFJ4WjNGd0djX1pYX2UwY0h1TU1kckdGdGVpSXVSZG5DYTViZWlSc25DaUlCV3RpVTZHbE8zSlN0eVFnanRxaXEtM0VHSjNieGlWa1l3U0stTm94VjlzY0JoZ3ZNem1PcjhpMTZORzZsNUlnSHlVU3QwdkhwWWtwS09zYWJ6TUxTRlpTZ0ZHYk5MV2JnZTZUMnZMa296VXRUb2JCcjF6akFtRnhtMHpfRnVVNllHVUVlcDNn?oc=5",
-      "topic": "Data & AI"
     },
     {
       "title": "Pre-Payment Fraud Checks Become Law, Treasury Data Access Pared",
@@ -45,31 +66,10 @@
       "topic": "Payment fraud"
     },
     {
-      "title": "Credit card fraud reported at East Shoreline Drive, Holland OH",
-      "source": "NewsBreak: Local News & Alerts",
+      "title": "Best identity theft protection services of January 2027",
+      "source": "CNBC",
       "date": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORm1aSEYzNDJwX2w0czdFbFJlY0U0Y1FHWWw4cjN3MHJqSHd3TFdBZS1fSUJkNzQzWmw4Uzd4WHhQSGFsOG10OWJtZS1va0JROWg2UXRqNkV6TXVqOTVaaW4ta0h2MjFJUUNQRTJJMHpPbE94TDdwSjFSOWl2MWctT0lfUXBlaUdpSVBxZ0lXblo0b1VkZzNlaVBKbkxDUTNqS0h0Xzl2czlmbVZlNlJTYXRDLTJrTk1DZFcybFpSZ0Njdw?oc=5",
-      "topic": "Payment fraud"
-    },
-    {
-      "title": "Best Identity Theft Protection Services for 2027: Compared",
-      "source": "Computer Crime Research Center",
-      "date": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aUE1EX3N4ZEl6RzlOb2lGYTBveGtpbDQzU1JvMFJqdERhM3otcG9zT05wb1VfYmY0UlhWdUcwZS1DUDBiVUpXcVBWallVVmh3Ml9EQkRTbGVCVDh3eHJ2YmQwZzl1TXZXWkxtUUR6Y3JsVk5ibUtVWg?oc=5",
-      "topic": "Identity & ATO"
-    },
-    {
-      "title": "AI versus financial fraud: how BRICS countries protect digital payments",
-      "source": "Awani International",
-      "date": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbk1UT0lnZ1BEOEdHaGVUVHFvREdkOUE3QVVNTFFSdGNDb1FhbjRmdkdmUGpZS2lPclB3ZjhKMXRTbkZ2aXBkeC0ycVJDb05MTkhsR3JsaVRXZmQ3aVoyYUswTGc1ZXhKODhrek1zcmcxcy1MdEU2b2N5cVpsQkFmYUdzV0pBdkp0MkRfeUdheWJCbEVqaWdNdG1QamFUSVZWTGhzekpUcXBJVFFjaTBwREx0a0lVMWVTOGxnTmNRSVo?oc=5",
-      "topic": "Data & AI"
-    },
-    {
-      "title": "From deepfakes to digital identity theft: What Malaysia’s new Cybercrimes Act covers from Jan 1",
-      "source": "Newswav",
-      "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOazduQ0ZEZ0JtUTUzRXBzMGk2a0k5T3Yza0ZUb1VXbENqdnpndTRpV2FxOXNxa1VwTTl4OHpPVmVMbU9nOXRyZHpEU2U2WV9Ia0p4Tm9DTHNfWU16NUw3eGdzWmJ5b0k0WmtkNF81QjU0aml2ZWlTWHhHdDZpVXZ2aVd0YlBLSWo1R2N6ZVJzdlhHaV9fZE9ocC0xWERRODg0b2lTRUo2bGtUdXJPVHhpVVBESFJ4SmM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMOHZqU2F5UDZub1Q3cTVPMzB2X1k4LTd5dmxSdjU5d0xienY5eDlfQ3JUZmVxeDYyWkx2akEyYjl4ZW1TR2MtSmJxOFN5UGJGYjFKemY5U3R2eHpCNE1TQk1pRUI0T1RCUmtSeE1admxLNHJEakF30gF8QVVfeXFMTUhoWHlON25ScW01WmVIVXNMNGlFUlZpLUtEZFBLTzNROWVEcFRFZmNtdktUbkFOUUUtN2pQczV6d2pHY0hCby1kVjV4bDhhUzhFX2tTX00zc3A4YUdQNFFYVE80dmZ0NUI0SWdBOTBScEZXb2NGaWwzTW45RQ?oc=5",
       "topic": "Identity & ATO"
     },
     {
